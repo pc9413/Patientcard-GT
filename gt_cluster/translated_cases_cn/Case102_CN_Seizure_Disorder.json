@@ -1,0 +1,94 @@
+{
+  "case_id": "Case007_08",
+  "原始来源": "Neuroaudiology Case Studies - Case 7-8: Seizure Disorder",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "难治性癫痫继发的右顶叶病变",
+      "rationale_short": "MRI和SPECT确认用于胼胝体切开术评估的病变。"
+    },
+    {
+      "rank": 2,
+      "label": "中枢听觉处理障碍 (CAPD)",
+      "rationale_short": "中枢测试组合显示左耳竞争条件双耳分听缺陷，与右顶叶病变一致。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "排除外周听力损失作为测试发现的干扰因素。"
+      },
+      {
+        "action": "中枢听觉处理测试组合",
+        "urgency": "常规",
+        "rationale_short": "评估与右半球病变相关的中枢听觉功能。"
+      },
+      {
+        "action": "SPECT",
+        "urgency": "常规",
+        "rationale_short": "功能成像用于术前评估。"
+      },
+      {
+        "action": "MRI",
+        "urgency": "常规",
+        "rationale_short": "结构成像确认病变位置。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "外周听力正常，但中枢测试组合显示一致的左耳（对侧病变）缺陷。双耳分听测试（SSW、竞争句子）和频率模式测试显示显著左耳缺陷，与右顶叶病变一致。影像学确认右顶叶病理。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "双耳正常（250-8000 Hz: 10-15 dB HL）。"
+          },
+          {
+            "name": "中枢听觉处理测试组合",
+            "category": "中枢",
+            "result_summary": "低通滤波言语：双耳正常。SSW：左竞争条件异常下降（显著错误），右竞争条件正常。竞争句子：左耳显著下降，右耳正常。时域压缩言语：正常。频率模式测试：双耳受损（受损/无反应模式）。"
+          },
+          {
+            "name": "SPECT",
+            "category": "影像",
+            "result_summary": "在右顶区显示异常（用于术前评估）。"
+          },
+          {
+            "name": "MRI",
+            "category": "影像",
+            "result_summary": "确认右顶叶病变（胼胝体切开术前）。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "胼胝体切开术（用于癫痫控制）"
+    ],
+    "counseling_actions": [
+      "解释右半球病变产生的左耳中枢听觉缺陷（对侧效应）",
+      "讨论术后加重右耳竞争条件缺陷的潜在风险（额外左半球断开）",
+      "讨论癫痫发作控制和听觉处理结果的平衡考量"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "难治性癫痫",
+      "局灶性神经系统缺损"
+    ],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "癫痫外科团队",
+      "rationale_short": "为胼胝体切开术进行术前评估。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "术后",
+    "objective": "监测癫痫控制和中枢听觉处理变化。"
+  },
+  "expected_outcome": []
+}

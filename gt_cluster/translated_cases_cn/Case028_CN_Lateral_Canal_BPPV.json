@@ -1,0 +1,119 @@
+{
+  "case_id": "Case028",
+  "原始来源": "Adult Audiology Casebook - Case 28: Lateral Canal BPPV Conundrum",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "右侧水平（外侧）半规管管石症",
+      "rationale_short": "仰卧滚转试验显示向地性眼震右侧更强（135度/秒 vs 50度/秒）；鞠躬倾斜试验显示鞠躬位右向眼震，确认右耳为患侧。"
+    },
+    {
+      "rank": 2,
+      "label": "左侧水平（外侧）半规管管石症",
+      "rationale_short": "根据病史曾被转诊医师怀疑，但眼震强度（右侧更强）和鞠躬倾斜试验结果方向已排除。"
+    },
+    {
+      "rank": 3,
+      "label": "后半规管BPPV",
+      "rationale_short": "本次就诊已排除，眼震为纯水平性，无2年前发作时可见的扭转成分。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "Dix-Hallpike/位置性测试",
+        "urgency": "常规",
+        "rationale_short": "2年前因头部运动触发眩晕进行的初始评估。"
+      },
+      {
+        "action": "位置性测试（临床）",
+        "urgency": "常规",
+        "rationale_short": "医生门诊对复发性眩晕症状的床旁评估。"
+      },
+      {
+        "action": "VNG/VOG - 自发及凝视眼震",
+        "urgency": "常规",
+        "rationale_short": "正式前庭检查的一部分，评估中枢或外周前庭功能障碍。"
+      },
+      {
+        "action": "位置性测试（Dix-Hallpike和仰卧滚转）",
+        "urgency": "常规",
+        "rationale_short": "使用视频眼镜精确测量，识别BPPV涉及的特定半规管和侧别。"
+      },
+      {
+        "action": "鞠躬倾斜试验 (BLT)",
+        "urgency": "常规",
+        "rationale_short": "当滚转试验侧向定位不明确时，区分外侧半规管BPPV的患耳或确认检查结果。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "2年前，患者因眩晕就诊。检测显示左侧后半规管BPPV，通过Epley手法成功治疗。",
+        "tests": [
+          {
+            "name": "Dix-Hallpike/位置性测试",
+            "category": "前庭",
+            "result_summary": "头悬左位出现快速上跳向地扭转眼震；潜伏期2-3秒后持续15-20秒。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "患者因眩晕复发复诊。临床检查显示与外侧半规管BPPV一致的水平眼震。虽然眼球运动在右侧表现更强，但医生根据病史治疗了左侧，导致症状加重。",
+        "tests": [
+          {
+            "name": "位置性测试（临床）",
+            "category": "前庭",
+            "result_summary": "左侧Dix-Hallpike诱发快速向地水平眼震。滚转试验右侧眼球运动更强。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V3",
+        "collective_interpretation": "正式前庭检测证实右侧水平半规管管石症。位置性测试显示向地性眼震右侧更强（135度/秒 vs 50度/秒）。鞠躬倾斜试验确认右侧为患侧（鞠躬右向，倾斜左向）。",
+        "tests": [
+          {
+            "name": "VNG/VOG - 自发及凝视眼震",
+            "category": "前庭",
+            "result_summary": "无固视时1度/秒右向自发眼震；无凝视眼震。"
+          },
+          {
+            "name": "位置性测试（Dix-Hallpike和仰卧滚转）",
+            "category": "前庭",
+            "result_summary": "侧卧位强健向地水平眼震。仰卧体位右侧（135度/秒）强于仰卧体位左侧（50度/秒）。"
+          },
+          {
+            "name": "鞠躬倾斜试验 (BLT)",
+            "category": "前庭",
+            "result_summary": "鞠躬位：97度/秒右向眼震。倾斜位：65度/秒左向眼震。提示右耳受累。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "360度对数滚转手法，从右向左"
+    ],
+    "counseling_actions": [
+      "左侧卧睡眠，头部略抬高以避免复发",
+      "症状复发时复诊"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "常规随访",
+      "rationale_short": "患者在诊所成功治疗，仅在症状复发时复诊。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "按需",
+    "objective": "监测症状复发。"
+  },
+  "expected_outcome": [
+    "患者至今已20个月无症状。"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "case_id": "Case011",
+  "原始来源": "Adult Audiology Casebook 1st edition - Case 11: Gamma Knife Treatment for Acoustic Tumor",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "前庭神经鞘瘤（右侧）",
+      "rationale_short": "非对称性感音神经性听力损失进展、阳性声反射衰减，最终MRI证实桥小脑角病变。"
+    },
+    {
+      "rank": 2,
+      "label": "感音神经性听力损失（老年性聋/遗传性）",
+      "rationale_short": "潜在双侧高频损失和家族史提示遗传或年龄相关成分。"
+    },
+    {
+      "rank": 3,
+      "label": "咽鼓管功能障碍（右侧）",
+      "rationale_short": "第二次就诊时暂时性中耳负压和传导成分。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "评估听阈和构型。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别能力并检查蜗后体征（回跌现象）。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "筛查蜗后病变。"
+      },
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "随访监测听力损失进展。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "随访监测言语理解。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "随访评估中耳状态。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "随访检查蜗后体征。"
+      },
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "治疗后长期监测。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "功能性言语感知长期监测。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "治疗后神经完整性监测。"
+      },
+      {
+        "action": "磁共振成像 (MRI)",
+        "urgency": "较快",
+        "rationale_short": "可视化桥小脑角和内听道以确认肿瘤。"
+      },
+      {
+        "action": "真耳测量 (REM)",
+        "urgency": "常规",
+        "rationale_short": "验证助听器验配和表现。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "初始评估显示轻度至中度双侧感音神经性听力损失伴高频不对称（右侧6-8 kHz较差）。言语识别双耳优异，声导抗测试正常，但不对称提示需监测。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "轻度至中度双侧感音神经性听力损失；右耳6000-8000 Hz较差。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "双耳言语识别率96%；言语识别阈与纯音一致。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳正常A型鼓室图。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "同侧和对侧阈值正常；衰减阴性。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "3-4年后随访显示右耳听力损失显著进展伴因负压导致的轻度传导成分。右耳言语识别率下降，出现蜗后体征（声反射升高、阳性衰减），促成医学转诊。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "右耳听阈显著下降；低频有轻度传导成分（15-20 dB）。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "右耳言语识别率90 dB HL时降至80%，100 dB HL时降至64%；左耳正常。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "右耳负压（-140 daPa）；左耳正常。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "右侧对侧声反射升高；右耳1000 Hz阳性声反射衰减。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V3",
+        "collective_interpretation": "伽玛刀治疗后6年，右耳进展至重度至极重度感音神经性听力损失伴言语识别率极差。左耳保持稳定。该进展与放疗对听神经的长期影响一致。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "右耳重度至极重度感音神经性听力损失；左耳稳定。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "右耳言语识别率95 dB HL时18%；左耳84%。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "声反射消失（同侧/对侧），整体声导抗组合不完整。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "转诊耳科/神经外科",
+      "磁共振成像 (MRI)",
+      "伽玛刀放射外科",
+      "左耳耳背式助听器验配",
+      "真耳测量（验证）",
+      "BiCROS助听器系统（Phonak CROS-LINK）",
+      "连续MRI监测"
+    ],
+    "counseling_actions": [
+      "讨论听神经瘤治疗选择：观察、手术或伽玛刀放疗",
+      "咨询放疗后听力损失可能继续进展",
+      "解释BiCROS技术对单侧重度/极重度听力损失的益处",
+      "回顾鉴于蜗后病变对放大效果的合理预期"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "非对称性感音神经性听力损失",
+      "进行性听力损失",
+      "阳性声反射衰减",
+      "平衡障碍"
+    ],
+    "escalation": {
+      "urgency": "较快",
+      "destination": "耳科/神经外科",
+      "rationale_short": "MRI证实右侧前庭神经鞘瘤的评估和管理。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "年度",
+    "objective": "通过MRI监测肿瘤大小并评估听阈和功能性交流状态。"
+  },
+  "expected_outcome": [
+    "伽玛刀治疗成功控制听神经瘤生长。",
+    "患者成功佩戴无线数字左耳耳背式BiCROS助听器。"
+  ]
+}

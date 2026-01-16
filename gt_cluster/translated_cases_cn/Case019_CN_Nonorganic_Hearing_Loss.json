@@ -1,0 +1,136 @@
+{
+  "case_id": "Case019",
+  "原始来源": "Adult Audiology Casebook - Case 19: Nonorganic Hearing Loss",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "非器质性听力损失",
+      "rationale_short": "行为听阈不一致，言语识别阈/纯音平均阈值显著不符，Stenger测试阳性，尽管行为表现为'听力损失'但畸变产物耳声发射强健，未掩蔽骨导听阈在生理上不可能。"
+    },
+    {
+      "rank": 2,
+      "label": "突发性感音神经性听力损失 (SSNHL)",
+      "rationale_short": "根据初始病史和外院听力图显示重度混合性听力损失曾考虑此诊断，但随后的客观测试和不一致性已排除。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "外院初始听觉敏感度评估。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "外院言语感知和识别评估。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "外院中耳功能评估。"
+      },
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "治疗后随访听力监测评估。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "随访评估，核实与纯音听阈的一致性。"
+      },
+      {
+        "action": "Stenger测试",
+        "urgency": "常规",
+        "rationale_short": "鉴于双耳不对称，评估非器质性听力损失可能性。"
+      },
+      {
+        "action": "畸变产物耳声发射 (DPOAE)",
+        "urgency": "常规",
+        "rationale_short": "客观评估耳蜗外毛细胞功能，与行为结果交叉验证。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "外院初始评估显示右耳轻度平坦型感音神经性听力损失，左耳重度混合性听力损失。双耳言语识别阈与纯音平均阈值一致，鼓室图正常。最初诊断为突发性感音神经性听力损失。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "行为",
+            "result_summary": "右耳：轻度平坦型感音神经性听力损失（纯音平均阈值约30 dB HL）。左耳：重度平坦型混合性听力损失（纯音平均阈值约80 dB HL）。"
+          },
+          {
+            "name": "言语测听",
+            "category": "行为",
+            "result_summary": "言语识别阈：右耳30 dB HL，左耳80 dB HL。言语识别率：右耳100%，左耳72%。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳中耳压力、容积和顺应性正常（A型）。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "随访评估发现显著不一致性，提示非器质性听力损失。可靠性差。重新指导后气导听阈改善，但出现显著言语识别阈/纯音平均阈值不符。Stenger测试阳性。客观畸变产物耳声发射强健，未掩蔽骨导显示缺乏交叉听觉，在生理上不可能。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "行为",
+            "result_summary": "初始左耳纯音平均阈值68 dB HL。重新指导后左耳纯音平均阈值51 dB HL。未掩蔽左耳骨导明显差于右耳，违反耳间衰减原则。"
+          },
+          {
+            "name": "言语测听",
+            "category": "行为",
+            "result_summary": "初始左耳言语识别阈75 dB HL。复测左耳言语识别阈40 dB HL。与纯音平均阈值显著不符（差异11 dB）。言语识别率：左耳88%。"
+          },
+          {
+            "name": "Stenger测试",
+            "category": "行为",
+            "result_summary": "250-8000 Hz纯音Stenger测试阳性。"
+          },
+          {
+            "name": "畸变产物耳声发射 (DPOAE)",
+            "category": "客观",
+            "result_summary": "双耳1600-6300 Hz存在且强健，与言语频率范围内耳蜗功能正常一致。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳中耳压力、外耳道容积和顺应性正常。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "与耳鼻喉科随访讨论听力学检查结果。"
+    ],
+    "counseling_actions": [
+      "解释客观检测（畸变产物耳声发射）表明内耳功能正常。",
+      "讨论行为测试中观察到的不一致性（如可能因疲劳或紧张所致）。",
+      "安慰患者听觉敏感度实际上优于行为测试所显示的结果。",
+      "告知类固醇可能无法改善听力（此前已进行过）。"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "耳鼻喉科",
+      "rationale_short": "回顾非器质性听力损失的发现，防止进一步不必要的医疗干预。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "1天",
+    "objective": "与耳鼻喉科医师回顾综合听力学检查结果。"
+  },
+  "expected_outcome": [
+    "患者取消了与耳鼻喉科的随访预约且未重新预约。",
+    "作者推测患者意识到听力学家怀疑伪聋。"
+  ]
+}

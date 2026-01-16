@@ -1,0 +1,144 @@
+{
+  "case_id": "Case066",
+  "原始来源": "Adult Audiology Casebook 1st edition - Case 66: Recommendation and Verification of Personal FM",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "双侧感音神经性听力损失",
+      "rationale_short": "测听显示轻度渐降至中度感音神经性听力损失；病史为进行性。"
+    },
+    {
+      "rank": 2,
+      "label": "耳蜗畸变或蜗后累及",
+      "rationale_short": "言语识别率与纯音听阈不成比例地差（50-52%），提示显著畸变或神经病变。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "确定听力损失程度、类型和构型。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别阈和言语识别能力，特别鉴于清晰度主诉。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "评估声反射弧并筛查蜗后病变。"
+      },
+      {
+        "action": "不适响度级 (LDLs)",
+        "urgency": "常规",
+        "rationale_short": "测量动态范围并为助听器输出建立上限。"
+      },
+      {
+        "action": "真耳测量 (REM)",
+        "urgency": "常规",
+        "rationale_short": "验证助听器增益和输出匹配处方NAL-NL1目标值。"
+      },
+      {
+        "action": "线圈验证",
+        "urgency": "常规",
+        "rationale_short": "验证线圈响应并确保颈环接收器具有足够敏感度（RSETS）。"
+      },
+      {
+        "action": "FM验证",
+        "urgency": "常规",
+        "rationale_short": "验证FM系统的透明性和线圈响应。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "初始评估显示双侧轻度渐降至中度感音神经性听力损失。言语识别率双耳与听阈不成比例地差（约50%），提示显著耳蜗畸变。中耳功能正常，但对侧声反射升高或消失。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "右耳：轻度感音神经性听力损失（250-6000 Hz）渐降至8000 Hz中度。左耳：轻度感音神经性听力损失（250-500 Hz）渐降至中度（1000-8000 Hz）。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "言语识别阈：右耳40 dB HL，左耳45 dB HL。言语识别率：40 dB感觉级时右耳52%、左耳50%（差）。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳正常A型鼓室图。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "同侧声反射正常；对侧声反射升高或消失。"
+          },
+          {
+            "name": "不适响度级 (LDLs)",
+            "category": "测听",
+            "result_summary": "测量频率特异性不适响度级（如80-90 dB HL）以指导验配。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "新助听器和FM系统验配和验证。真耳测量确认增益匹配NAL-NL1目标值且输出适当。FM验证确认透明性和适当线圈响应。",
+        "tests": [
+          {
+            "name": "真耳测量 (REM)",
+            "category": "验证",
+            "result_summary": "50、65和80 dB SPL输入时REIG匹配NAL-NL1目标值。RESR90曲线与不适响度级对应。"
+          },
+          {
+            "name": "其他",
+            "category": "验证",
+            "result_summary": "FM验证：RSETS右耳0.9 dB、左耳2.4 dB。FM透明性确认（EFMHA65在EHA65可接受范围内）。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "验配双耳Phonak Exelia Art M耳背式助听器配Lucite耳模。",
+      "验配Phonak SmartLink+发射器和MyLink+颈环FM系统。",
+      "按NAL-NL1目标值编程助听器。",
+      "启用线圈和FM程序（仅麦克风、仅线圈、麦克风+线圈）。",
+      "FM发射器与蓝牙手机配对。",
+      "提供电视使用音频输入线。"
+    ],
+    "counseling_actions": [
+      "解释言语识别率差表明单靠增益无法解决的清晰度问题。",
+      "咨询鉴于畸变对放大效果的合理预期。",
+      "指导FM麦克风正确使用（靠近说话者放置）。",
+      "指导助听器程序使用和蓝牙连接。"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "听力学诊所",
+      "rationale_short": "患者需要常规随访监测新放大和FM系统的表现。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "常规",
+    "objective": "监测助听器和FM系统的效果。"
+  },
+  "expected_outcome": [
+    "患者报告新助听器比旧助听器清晰得多，单独使用听力也更好。",
+    "患者报告在教堂、餐厅、看电视和打牌时使用FM系统。",
+    "患者能够在看新闻时关闭电视字幕；FM系统对电影有帮助。",
+    "与丈夫的交流改善，患者恢复外出就餐等社交活动。",
+    "患者表示言语识别率的解释帮助她理解自己的听力挑战。"
+  ]
+}

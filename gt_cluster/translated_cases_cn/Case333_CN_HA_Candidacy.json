@@ -1,0 +1,107 @@
+{
+  "case_id": "Case053",
+  "原始来源": "Adult Audiology Casebook 1st edition - Case 53: Hearing Aid Candidacy and Selection",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "双侧感音神经性听力损失",
+      "rationale_short": "测听显示双侧对称性轻度至中度渐进下降型感音神经性听力损失，气骨导听阈一致，符合老年性聋特征。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "确定听力损失程度、构型和类型。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别阈、言语识别率和不适响度级。"
+      },
+      {
+        "action": "噪声下言语测试",
+        "urgency": "常规",
+        "rationale_short": "量化信噪比损失（QuickSIN）并确定方向性麦克风需求。"
+      },
+      {
+        "action": "鼓室图和声反射",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能并筛查蜗后体征。"
+      },
+      {
+        "action": "需求评估/自评量表",
+        "urgency": "常规",
+        "rationale_short": "评估交流需求、灵活性问题（关节炎）和自我感知残障（HHIE、SAC、SOAC）。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "评估显示双侧轻度至中度渐进下降型感音神经性听力损失，安静环境下言语识别率良好但噪声下信噪比损失显著（+7 dB），提示噪声下困难。中耳功能正常。因关节炎导致的灵活性问题和特定生活方式需求（电视、桥牌、园艺）决定自动化功能和配件选择。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "双侧轻度至中度渐进下降型感音神经性听力损失。右耳：20-25 dB HL渐降至50-55 dB HL。左耳：30 dB HL渐降至50-60 dB HL。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "言语识别阈右耳25 dB HL、左耳30 dB HL；言语识别率40 dB感觉级时右耳86%、左耳82%；双耳不适响度级95 dB HL。"
+          },
+          {
+            "name": "噪声下言语测试",
+            "category": "功能",
+            "result_summary": "QuickSIN显示7 dB信噪比损失，表明需要+7 dB信噪比才能达到正常听者表现。"
+          },
+          {
+            "name": "鼓室图和声反射",
+            "category": "声导抗",
+            "result_summary": "双耳A型鼓室图。声反射在降低感觉级存在（重振），无衰减。"
+          },
+          {
+            "name": "需求评估/自评量表",
+            "category": "问卷",
+            "result_summary": "完成HHIE、SAC、SOAC和选择表。识别灵活性问题（关节炎）、风噪声管理需求和电视流媒体需求。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "验配双耳迷你耳背式助听器配开放式耳塞。",
+      "启用自动和自适应方向性、反馈管理和数字降噪 (DNR)。",
+      "提供兼容电视流媒体器。",
+      "推荐放大电话。",
+      "使用第4程序专门用于风噪声降低（园艺）。"
+    ],
+    "counseling_actions": [
+      "咨询关于7 dB信噪比损失的合理预期和背景噪声下听力。",
+      "讨论因关节炎导致的灵活性策略以操作设备（如遥控器vs自动功能）。",
+      "有患者儿子在场时指导电视流媒体器使用。",
+      "咨询电话使用策略（声耦合vs放大电话）。",
+      "重新指导户外/有风环境的程序选择。"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "听力学科",
+      "rationale_short": "常规随访进行助听器验配、验证和咨询。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "30天",
+    "objective": "评估助听器适应情况，验证效果（COSI），并处理电话使用和风噪声的具体问题。"
+  },
+  "expected_outcome": [
+    "患者报告良好适应新助听器，大多数情况下感到有益。",
+    "电话听力困难通过购买诊所演示的类似放大电话解决。",
+    "园艺时风噪声抱怨通过重新指导患者使用第4程序解决。",
+    "COSI记录确认目标领域改善，包括使用流媒体器观看电视。"
+  ]
+}

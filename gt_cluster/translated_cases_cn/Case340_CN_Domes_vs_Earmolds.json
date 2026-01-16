@@ -1,0 +1,145 @@
+{
+  "case_id": "Case060",
+  "原始来源": "Adult Audiology Casebook 1st edition - Case 60: Effect of Domes versus Custom Earmolds",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "非对称性感音神经性听力损失",
+      "rationale_short": "双侧感音神经性听力损失伴显著不对称和近期右耳下降；声反射和阴性MRI支持蜗性病变部位。"
+    },
+    {
+      "rank": 2,
+      "label": "蜗后病变",
+      "rationale_short": "因听阈不对称和言语识别率显著下降曾考虑，但阴性MRI已排除。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "评估听觉敏感度和构型，特别检查与既往年度评估相比的变化。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别能力，特别量化报告困难并检查蜗后体征。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "鉴于不对称性筛查蜗后病变。"
+      },
+      {
+        "action": "真耳测量",
+        "urgency": "常规",
+        "rationale_short": "验证助听器增益与NAL-NL1目标值。"
+      },
+      {
+        "action": "反馈测试",
+        "urgency": "常规",
+        "rationale_short": "确定反馈前可用增益并评估耦合方式（耳塞vs耳模）适宜性。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "年度评估显示右耳听觉敏感度和言语识别率与前一年相比显著下降，产生不对称。声反射正常提示蜗性累及，但变化需要医学转诊。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "非对称性感音神经性听力损失；右耳1000 Hz下降15 dB、2000 Hz下降10 dB。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "右耳言语识别率显著下降从92%降至76%；左耳稳定。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳在正常范围。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "500和1000 Hz阈值和衰减在正常范围。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "使用开放式耳塞的初始助听器验配。验证显示因反馈限制高频增益不足，确认需要更好的耳道耦合。",
+        "tests": [
+          {
+            "name": "真耳测量",
+            "category": "验证",
+            "result_summary": "因反馈REIG在3000-4000 Hz低于NAL-NL1目标值10-15 dB。"
+          },
+          {
+            "name": "反馈测试",
+            "category": "验证",
+            "result_summary": "显示开放式耳塞反馈前可用增益有限。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V3",
+        "collective_interpretation": "使用定制硅胶耳模的随访验配。更好的密封允许增加增益，成功匹配处方目标而无反馈，患者报告舒适度改善。",
+        "tests": [
+          {
+            "name": "真耳测量",
+            "category": "验证",
+            "result_summary": "REIG在3000-4000 Hz范围匹配NAL-NL1目标值。"
+          },
+          {
+            "name": "反馈测试",
+            "category": "验证",
+            "result_summary": "显示与开放式耳塞验配相比可用增益显著增加。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "验配双耳Widex Clear 440-F受话器入耳式助听器",
+      "初始试用开放式耳塞（不成功）",
+      "改用定制硅胶耳模",
+      "使用RC-DEX遥控器"
+    ],
+    "counseling_actions": [
+      "讨论耳塞与定制耳模的优缺点（舒适度、固位、反馈）",
+      "咨询高频增益（3000-4000 Hz）对言语识别的重要性",
+      "解释开放式耳塞导致反馈并阻止匹配增益目标",
+      "建议因听力和言语识别率显著下降转诊医学评估"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "非对称性感音神经性听力损失",
+      "听阈显著下降",
+      "言语识别率显著下降"
+    ],
+    "escalation": {
+      "urgency": "较快",
+      "destination": "耳科",
+      "rationale_short": "鉴于非对称性进展和言语识别率下降需转诊排除蜗后病变（随后安排MRI）。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "年度",
+    "objective": "监测听阈和言语识别率进一步变化并验证放大持续效果。"
+  },
+  "expected_outcome": [
+    "患者通过结局问卷报告助听器提供显著效果。",
+    "患者对定制耳模的舒适度和固位非常满意。",
+    "患者对助听器和遥控器的表现非常满意。"
+  ]
+}

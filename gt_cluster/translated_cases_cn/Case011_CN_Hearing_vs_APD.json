@@ -1,0 +1,145 @@
+{
+  "case_id": "Case011",
+  "原始来源": "Adult Audiology Casebook - Case 11: Hearing versus APD",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "听觉处理障碍 (APD)",
+      "rationale_short": "外周听觉敏感度正常（仅8kHz轻度下降），但在噪声下言语理解、听觉图形-背景及双耳分听任务中存在显著缺陷。"
+    },
+    {
+      "rank": 2,
+      "label": "外周感音神经性听力损失",
+      "rationale_short": "作为主要病因已排除；250-4000 Hz听力图正常，仅8000 Hz轻度损失，不足以解释噪声下的困难程度。"
+    },
+    {
+      "rank": 3,
+      "label": "蜗后病变",
+      "rationale_short": "既往正常ABR和MRI已排除。"
+    },
+    {
+      "rank": 4,
+      "label": "认知或语言障碍",
+      "rationale_short": "既往正常言语语言病理学评估（包括语言和认知-语言测试）已排除。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "评估外周听觉敏感度以排除显著听力损失。"
+      },
+      {
+        "action": "言语测听（安静环境）",
+        "urgency": "常规",
+        "rationale_short": "评估理想聆听条件下的言语识别能力。"
+      },
+      {
+        "action": "声导抗测试（鼓室图+声反射）",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能和声反射通路。"
+      },
+      {
+        "action": "噪声下言语测试（W-22）",
+        "urgency": "常规",
+        "rationale_short": "评估背景噪声下的言语理解能力。"
+      },
+      {
+        "action": "SCAN-3A（听觉处理测试组合）",
+        "urgency": "常规",
+        "rationale_short": "综合评估中枢听觉处理技能，包括图形-背景和滤波词测试。"
+      },
+      {
+        "action": "交错扬扬格词测试 (SSW)",
+        "urgency": "常规",
+        "rationale_short": "评估双耳分听和听觉整合能力。"
+      },
+      {
+        "action": "音调模式序列测试",
+        "urgency": "常规",
+        "rationale_short": "评估听觉时间处理能力。"
+      },
+      {
+        "action": "音位合成测试",
+        "urgency": "常规",
+        "rationale_short": "评估音位处理能力。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "外周听力基本正常，但综合APD测试显示在听觉整合（双耳分听）和噪声下言语理解（图形-背景）方面存在显著缺陷。时间处理和音位合成能力完整。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "250-4000 Hz在正常范围内；8000 Hz轻度感音神经性听力损失。"
+          },
+          {
+            "name": "言语测听（安静环境）",
+            "category": "言语测听",
+            "result_summary": "言语识别率优异（双耳100%）。"
+          },
+          {
+            "name": "噪声下言语测试（W-22）",
+            "category": "言语测听",
+            "result_summary": "噪声下显著缺陷；+5 dB信噪比时言语识别率降至右耳80%、左耳76%。安静/噪声差异20-24%，异常。"
+          },
+          {
+            "name": "SCAN-3A（听觉处理测试组合）",
+            "category": "APD测试组合",
+            "result_summary": "听觉图形-背景（0和+8 dB）、滤波词和竞争词测试异常。竞争句子和时间压缩句子正常。"
+          },
+          {
+            "name": "交错扬扬格词测试 (SSW)",
+            "category": "APD测试组合",
+            "result_summary": "显著整合缺陷（左耳竞争条件错误：8次）；耳别效应异常（低/高差异5）。"
+          },
+          {
+            "name": "音调模式序列测试",
+            "category": "APD测试组合",
+            "result_summary": "听觉时间处理正常（双耳100%）。"
+          },
+          {
+            "name": "音位合成测试",
+            "category": "APD测试组合",
+            "result_summary": "音位处理正常（25/25正确）。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "听觉训练计划（如双耳起始训练[DOT]、CAPDOTS）",
+      "与言语语言病理师进行噪声下言语（SIN）训练",
+      "停止使用助听器，因其对该APD类型无益"
+    ],
+    "counseling_actions": [
+      "解释正常外周听力结合处理缺陷导致噪声下的困难",
+      "说明为何助听器只是放大了噪声而未改善清晰度",
+      "讨论APD可出现于成人且可通过训练治疗",
+      "建议尽可能改善聆听环境的策略"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "言语语言病理师",
+      "rationale_short": "转诊进行针对已确诊APD缺陷的特定听觉训练（DOT计划和SIN训练）。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "1年",
+    "objective": "复评听觉处理能力以评估训练效果。"
+  },
+  "expected_outcome": [
+    "听觉处理复测显示所有指标均正常。",
+    "噪声下言语识别率（+5 dB信噪比）显示安静/噪声差异为右耳8%、左耳12%，在正常范围内。",
+    "SSW测试显示所有条件正常，左耳竞争条件仅2次错误，无显著耳别效应。",
+    "SCAN-3A所有测试结果正常，量表分9（第37百分位）或更高。",
+    "患者报告在社交场合的参与能力明显改善。"
+  ]
+}

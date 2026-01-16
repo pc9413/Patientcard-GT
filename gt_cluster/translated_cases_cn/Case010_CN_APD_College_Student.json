@@ -1,0 +1,147 @@
+{
+  "case_id": "Case010",
+  "原始来源": "Adult Audiology Casebook - Case 10: APD in College Student",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "听觉处理障碍 (APD)",
+      "rationale_short": "外周听力正常，但在听觉过敏、听觉整合（双耳分听）及序列组织能力方面存在显著缺陷。"
+    },
+    {
+      "rank": 2,
+      "label": "听觉过敏",
+      "rationale_short": "耐受阈值降至65-70 dB HL，强声引发负性情绪及行为反应。"
+    },
+    {
+      "rank": 3,
+      "label": "焦虑障碍",
+      "rationale_short": "既往焦虑病史可能加重情绪反应，但听力学检测证实存在潜在的生理性处理缺陷。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "评估外周听觉敏感度并排除听力损失。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别阈及安静环境下的言语识别率。"
+      },
+      {
+        "action": "声导抗测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能及声反射。"
+      },
+      {
+        "action": "听觉过敏评估",
+        "urgency": "常规",
+        "rationale_short": "鉴于患者主诉声音不耐受，需量化其对调频纯音和窄带噪声的耐受水平。"
+      },
+      {
+        "action": "噪声下言语测试",
+        "urgency": "常规",
+        "rationale_short": "评估背景噪声下的言语理解能力（W-22噪声下测试、SCAN-3A听觉图形-背景测试）。"
+      },
+      {
+        "action": "听觉时间处理测试",
+        "urgency": "常规",
+        "rationale_short": "评估时间排序和分辨能力（音调模式序列测试、时间压缩句子测试）。"
+      },
+      {
+        "action": "听觉音位处理测试",
+        "urgency": "常规",
+        "rationale_short": "评估音位解码和处理能力（音位合成测试、滤波词测试）。"
+      },
+      {
+        "action": "双耳分听测试（整合）",
+        "urgency": "常规",
+        "rationale_short": "评估双耳整合和分离能力（竞争词测试、竞争句子测试、交错扬扬格词测试/SSW）。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "外周听觉敏感度在正常范围内。然而，中枢听觉处理评估显示在听觉过敏（耐受阈值降至65-70 dB HL）和听觉整合（双耳分听缺陷及序列错误）方面存在显著障碍。时间处理和音位处理能力正常。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "外周听力",
+            "result_summary": "双耳250-8000 Hz听阈正常。"
+          },
+          {
+            "name": "言语测听",
+            "category": "言语感知",
+            "result_summary": "双耳安静环境下言语识别率100%。"
+          },
+          {
+            "name": "声导抗测试",
+            "category": "中耳",
+            "result_summary": "外耳道容积、压力及顺应性正常；500-4000 Hz声反射正常。"
+          },
+          {
+            "name": "听觉过敏评估",
+            "category": "APD测试组合",
+            "result_summary": "显著过敏；耐受阈值65-70 dB HL（正常>90 dB HL），伴负性行为反应。"
+          },
+          {
+            "name": "噪声下言语测试",
+            "category": "APD测试组合",
+            "result_summary": "正常。W-22噪声下：右耳88%，左耳92%。SCAN-3A听觉图形-背景测试：量表分9（正常）。"
+          },
+          {
+            "name": "听觉时间处理测试",
+            "category": "APD测试组合",
+            "result_summary": "正常。SCAN-3A时间压缩句子量表分8。音调模式序列：右耳100%，左耳85%。"
+          },
+          {
+            "name": "听觉音位处理测试",
+            "category": "APD测试组合",
+            "result_summary": "正常。音位合成测试：25/25正确。SCAN-3A滤波词测试：量表分8。"
+          },
+          {
+            "name": "双耳分听测试（整合）",
+            "category": "APD测试组合",
+            "result_summary": "异常。SCAN-3A竞争词测试：自由回忆（第5百分位）和指向回忆（第1百分位）均异常。竞争句子：量表分8（第25百分位），正常。SSW：错误和颠倒异常；耳别效应异常。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "声治疗（如聆听训练计划/TLP）以改善处理能力并降低过敏",
+      "整合能力听觉训练（如CAPDOTS）",
+      "语言整合计算机训练（如Fast ForWord）",
+      "书面作业和工作任务使用图形组织器",
+      "课堂录音（如Tegrity）以便复习遗漏信息",
+      "合理便利：笔记员、考试/作业延时",
+      "一对一辅导",
+      "工作中主管提供书面大纲或笔记"
+    ],
+    "counseling_actions": [
+      "解释听力敏感度正常但大脑在声音处理和整合方面存在困难（APD）",
+      "讨论听觉过敏问题，强调需要脱敏而非过度使用耳塞",
+      "建议在教育和职业环境中主动争取合理便利"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "听力学科",
+      "rationale_short": "患者同意在完成治疗后复诊，复评听觉处理能力。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "寒假期间（测试后约2个月）",
+    "objective": "复评听觉处理能力，评估治疗后的进展。"
+  },
+  "expected_outcome": [
+    "患者按计划执行，目前正在完成聆听训练计划（TLP）治疗和Fast ForWord训练。",
+    "患者正在申请具有特殊需求便利的大学，希望获得辅导和录音服务。",
+    "患者同意在寒假期间返回进行听觉处理能力复评。"
+  ]
+}

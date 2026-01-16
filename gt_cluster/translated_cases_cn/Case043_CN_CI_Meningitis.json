@@ -1,0 +1,112 @@
+{
+  "case_id": "Case043",
+  "原始来源": "Adult Audiology Casebook - Case 43: Cochlear Implantation in Meningitis",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "细菌性脑膜炎后双侧极重度感音神经性听力损失",
+      "rationale_short": "确诊猪链球菌脑膜炎感染后突发极重度听力损失。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "确定听力损失的程度和形态。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能（患者因不耐受而拒绝）。"
+      },
+      {
+        "action": "真耳测量 (REM)",
+        "urgency": "常规",
+        "rationale_short": "验证助听器验配（因患者拒绝探管插入而无法进行）。"
+      },
+      {
+        "action": "助听声场阈值",
+        "urgency": "常规",
+        "rationale_short": "评估当前助听器的功能增益。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估有无视觉线索时的言语感知能力。"
+      },
+      {
+        "action": "影像学评估 (CT)",
+        "urgency": "紧急",
+        "rationale_short": "检查耳蜗骨化情况。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "评估证实双侧极重度感音神经性听力损失，大功率助听器言语感知获益微乎其微（助听阈值55-65 dB HL，仅听觉言语得分0-3%）。脑膜炎后1个月CT扫描显示无骨化，表明患者适合紧急人工耳蜗植入。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "双侧极重度感音神经性听力损失；大部分频率在测听仪极限无反应。"
+          },
+          {
+            "name": "言语测听",
+            "category": "言语感知",
+            "result_summary": "香港言语感知测试：仅听觉得分微乎其微（日常句子0%，关键词3%）。视觉线索将日常句子识别提高至41%。"
+          },
+          {
+            "name": "助听声场阈值",
+            "category": "助听测试",
+            "result_summary": "使用Phonak Una SP AZ助听器助听声场阈值为55-65 dB HL（500-4000 Hz），增益不足。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "患者因无法耐受探头插入而拒绝。"
+          },
+          {
+            "name": "影像学评估 (CT)",
+            "category": "影像",
+            "result_summary": "脑膜炎后1个月CT扫描显示无明显耳蜗异常（无骨化）。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "双侧同期人工耳蜗植入",
+      "术后人工耳蜗编程和调机",
+      "听觉康复"
+    ],
+    "counseling_actions": [
+      "告知因脑膜炎后耳蜗骨化（新骨形成）高风险需紧急植入",
+      "讨论人工耳蜗效果的合理预期",
+      "强调康复过程中动机和家庭支持的重要性"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "突发极重度感音神经性听力损失",
+      "细菌性脑膜炎病史（耳蜗骨化风险）"
+    ],
+    "escalation": {
+      "urgency": "紧急",
+      "destination": "人工耳蜗团队",
+      "rationale_short": "需紧急转诊，在潜在耳蜗骨化阻止电极植入前进行手术。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "术后随访",
+    "objective": "激活和调试人工耳蜗并监测言语感知进展。"
+  },
+  "expected_outcome": [
+    "双侧人工耳蜗声场测听：500-4000 Hz阈值在言语香蕉图内（约30-40 dB HL）。",
+    "香港言语感知测试（术后3年）：仅听觉日常句子识别（音节计分）100%。",
+    "香港言语感知测试（术后3年）：开放式句子识别（关键词计分）仅听觉67%。",
+    "香港言语感知测试（术后3年）：开放式句子识别（音节计分）仅听觉79%。",
+    "患者能够在无视觉线索情况下感知开放式句子，在安静和大多数噪声环境中进行言语交流。"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "case_id": "Case016",
+  "原始来源": "Tinnitus & Sound Sensitivity - Ch 16: Military Noise",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "听觉过敏",
+      "rationale_short": "主诉强声致痛（警笛、碗碟声）；不适响度级显著降低（55-65 dB HL）和THS声音耐受分量表评分高证实。"
+    },
+    {
+      "rank": 2,
+      "label": "耳鸣",
+      "rationale_short": "双侧持续性耳鸣存在6-8个月；TFI评分表明问题显著，但根据THS次于声音耐受问题。"
+    },
+    {
+      "rank": 3,
+      "label": "感音神经性听力损失",
+      "rationale_short": "双耳8000 Hz轻度高频感音神经性听力损失，与军事噪声暴露史一致。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "评估听力困难主诉和噪声暴露史的听阈。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估安静环境下言语识别能力。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "评估蜗后病变和神经完整性。"
+      },
+      {
+        "action": "耳鸣和听力调查 (THS)",
+        "urgency": "常规",
+        "rationale_short": "区分耳鸣、听力损失和声音耐受的负担。"
+      },
+      {
+        "action": "不适响度级 (LDLs)",
+        "urgency": "常规",
+        "rationale_short": "量化各频率声音耐受水平用于听觉过敏评估。"
+      },
+      {
+        "action": "耳鸣功能指数 (TFI)",
+        "urgency": "常规",
+        "rationale_short": "测量耳鸣的功能影响和严重程度。"
+      },
+      {
+        "action": "主观量表",
+        "urgency": "常规",
+        "rationale_short": "评估与声音耐受相关的严重程度、生活影响和困扰。"
+      },
+      {
+        "action": "真耳测量（探管麦克风）",
+        "urgency": "常规",
+        "rationale_short": "验证声发生器输出并确保音量相对于本底噪声适当。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "初始评估显示低至中频听力正常渐降至轻度高频感音神经性听力损失。中耳功能正常。THS识别声音耐受为相对于最高分量表分的主要问题，提示转诊专科听觉过敏评估。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "双耳250-3000 Hz听阈正常，8000 Hz渐降至轻度感音神经性听力损失（~35-40 dB HL）。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "安静环境下双耳言语识别率100%。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳鼓膜顺应性和中耳压力正常。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "双耳同侧声反射在正常感觉级存在。"
+          },
+          {
+            "name": "耳鸣和听力调查 (THS)",
+            "category": "问卷",
+            "result_summary": "耳鸣5/16，听力12/16，声音耐受3/4；表明声音耐受是显著问题。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "专科评估证实临床显著听觉过敏，不适响度级降低并与高频听阈趋同。主观量表和TFI表明显著困扰。验配声治疗设备并使用探管麦克风测量验证。",
+        "tests": [
+          {
+            "name": "不适响度级 (LDLs)",
+            "category": "声音耐受",
+            "result_summary": "双耳500-8000 Hz显著降低（55-65 dB HL）。"
+          },
+          {
+            "name": "耳鸣功能指数 (TFI)",
+            "category": "问卷",
+            "result_summary": "评分33.6，表明耳鸣问题显著。"
+          },
+          {
+            "name": "主观量表",
+            "category": "问卷",
+            "result_summary": "声音耐受严重程度7/10，生活影响3/10，困扰3/10。"
+          },
+          {
+            "name": "真耳测量（探管麦克风）",
+            "category": "验证",
+            "result_summary": "验证声发生器输出；音量设为44 dB SPL（舒适但轻柔），后调整至49 dB SPL。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "耳级声治疗使用开放式受话器入耳式助听器配掩蔽电路。",
+      "声发生器编程宽带噪声（500-4000 Hz）。",
+      "音量设为'舒适但轻柔'（验证高于本底噪声5-7 dB）。",
+      "每日使用声发生器至少8小时。",
+      "听觉过敏管理后启用助听器麦克风以处理听力损失。"
+    ],
+    "counseling_actions": [
+      "解释听觉过敏和听觉系统脱敏目标。",
+      "建议避免过度保护（如在正常环境如超市避免使用耳塞）。",
+      "指导音量设置应可听到但不令人烦扰。",
+      "讨论仅在危险噪声环境适当使用听力保护。"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "听力学科",
+      "rationale_short": "通过声治疗持续管理听觉过敏和耳鸣，最终进行放大干预。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "3周，然后5个月，再3个月后",
+    "objective": "监测不适响度级和主观进展；调整声发生器设置；最终引入听力损失放大。"
+  },
+  "expected_outcome": [
+    "不适响度级（LDLs）3周：提升至65-85 dB HL。",
+    "不适响度级（LDLs）5个月：进一步提升至85-105 dB HL。",
+    "主观声音耐受严重程度（5个月）：降至3/10。",
+    "THS声音耐受分量表（5个月）：降至1。",
+    "THS评分（助听器启用后3个月）：耳鸣5/16，听力0/16，声音耐受0.5/4。",
+    "患者报告情境性使用放大并继续声治疗。"
+  ]
+}

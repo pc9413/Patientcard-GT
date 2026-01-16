@@ -1,0 +1,136 @@
+{
+  "case_id": "Case034",
+  "原始来源": "Adult Audiology Casebook 1st edition - Case 34: Right Internuclear Ophthalmoplegia",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "右侧核间性眼肌麻痹 (INO)",
+      "rationale_short": "右侧脑桥卒中病史；视频眼动图显示眼球分离扫视，右眼内收滞后，左眼凝视诱发眼震。"
+    },
+    {
+      "rank": 2,
+      "label": "左侧前庭反应减弱",
+      "rationale_short": "温度试验显示左侧48%减弱；病因可能为外周性或与卒中相关的中枢通路累及。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "颈肌前庭诱发肌源电位 (cVEMP)",
+        "urgency": "常规",
+        "rationale_short": "评估平衡障碍患者耳石功能（球囊）和下前庭神经完整性。"
+      },
+      {
+        "action": "视频眼动图（凝视）",
+        "urgency": "常规",
+        "rationale_short": "评估自发或凝视诱发眼震提示中枢或外周病变。"
+      },
+      {
+        "action": "视频眼动图（扫视）",
+        "urgency": "常规",
+        "rationale_short": "评估中枢眼球运动功能，特别寻找与核间性眼肌麻痹一致的眼球分离运动。"
+      },
+      {
+        "action": "视频眼动图（平滑追踪）",
+        "urgency": "常规",
+        "rationale_short": "评估中枢前庭功能；对中枢病变敏感。"
+      },
+      {
+        "action": "视频眼动图（视动性）",
+        "urgency": "常规",
+        "rationale_short": "使用全视野视觉刺激评估中枢眼球运动功能。"
+      },
+      {
+        "action": "冷热温度试验",
+        "urgency": "常规",
+        "rationale_short": "评估外半规管功能并确定是否存在外周前庭减弱。"
+      },
+      {
+        "action": "计算机动态姿态图",
+        "urgency": "常规",
+        "rationale_short": "评估功能性平衡和感觉整合。"
+      },
+      {
+        "action": "旋转椅测试",
+        "urgency": "常规",
+        "rationale_short": "评估一系列频率的前庭眼反射。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "评估证实与右侧脑桥卒中病史一致的中枢前庭病变。主要发现为持续性右侧核间性眼肌麻痹 (INO)，特征为眼球分离扫视（右眼内收滞后）和左眼凝视诱发眼震。还存在显著左侧前庭反应减弱（48%）和双侧cVEMP消失。姿态图和旋转椅测试正常。",
+        "tests": [
+          {
+            "name": "颈肌前庭诱发肌源电位 (cVEMP)",
+            "category": "前庭",
+            "result_summary": "双耳反应消失。"
+          },
+          {
+            "name": "视频眼动图（凝视）",
+            "category": "前庭",
+            "result_summary": "无固视左向注视时仅左眼（外展眼）出现4°/秒左向凝视眼震。"
+          },
+          {
+            "name": "视频眼动图（扫视）",
+            "category": "前庭",
+            "result_summary": "眼球分离扫视与右侧核间性眼肌麻痹一致；左向移动时右眼（内收眼）滞后。"
+          },
+          {
+            "name": "视频眼动图（平滑追踪）",
+            "category": "前庭",
+            "result_summary": "结果正常。"
+          },
+          {
+            "name": "视频眼动图（视动性）",
+            "category": "前庭",
+            "result_summary": "结果正常。"
+          },
+          {
+            "name": "冷热温度试验",
+            "category": "前庭",
+            "result_summary": "左侧前庭反应减弱48%。无自发眼震。"
+          },
+          {
+            "name": "计算机动态姿态图",
+            "category": "平衡",
+            "result_summary": "结果正常。"
+          },
+          {
+            "name": "旋转椅测试",
+            "category": "前庭",
+            "result_summary": "结果正常。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "尽可能继续体力活动。",
+      "尽量减少暴露于需要快速扫视调整的复杂视觉环境（如拥挤市场）。"
+    ],
+    "counseling_actions": [
+      "解释持续性不平衡是由于双眼协调问题（核间性眼肌麻痹）和左侧前庭减弱所致。",
+      "说明快速头部运动时右眼'滞后'导致视觉扭曲。",
+      "建议更缓慢地移动头部以使双眼能有效协调追踪。",
+      "咨询在繁忙视觉环境中的安全和谨慎。"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "神经内科",
+      "rationale_short": "继续管理卒中后症状包括复视、不平衡和情绪变化。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "卒中后18个月（根据结局）",
+    "objective": "监测核间性眼肌麻痹消退、不平衡情况并管理卒中后合并症。"
+  },
+  "expected_outcome": [
+    "卒中后18个月神经内科随访：患者报告复视和不平衡持续。",
+    "患者经历显著卒中后抑郁和失眠。"
+  ]
+}

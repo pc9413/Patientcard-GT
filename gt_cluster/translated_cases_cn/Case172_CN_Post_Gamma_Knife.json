@@ -1,0 +1,68 @@
+{
+  "case_id": "Case005_21",
+  "原始来源": "The Audiogram Workbook - Case 5.21: Post-Gamma Knife",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "感音神经性听力损失",
+      "rationale_short": "右侧前庭神经鞘瘤伽玛刀放射治疗后病史；听力图显示与该病史一致的稳定非对称性感音神经性听力损失。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "监测前庭神经鞘瘤病史患者听觉敏感度的稳定性。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别能力和功能性听力状态。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "评估显示稳定的非对称性感音神经性听力损失。右耳表现为重度听力损失，无可测量言语识别（既往情况），与前庭神经鞘瘤治疗病史一致。左耳显示正常低频听力渐降至高频感音神经性听力损失，言语识别优异。发现与2012年既往评估相比无变化。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "右耳：轻度（250-500 Hz）渐降至重度（4000-8000 Hz）感音神经性听力损失，纯音平均阈值67 dB HL。左耳：正常（250-500 Hz）渐降至中重度感音神经性听力损失（6000-8000 Hz），纯音平均阈值27 dB HL。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "右耳：未测试（DNT）。左耳：言语识别阈30 dB HL，言语识别率96%@70 dB HL。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "继续使用放大设备（BiCROS）",
+      "使用辅助聆听技术 (HAT)",
+      "年度听力检测",
+      "根据医疗管理需要进行检测"
+    ],
+    "counseling_actions": [
+      "回顾听觉敏感度与既往检测相比的稳定性",
+      "讨论当前BiCROS系统和辅助聆听技术的使用效果"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [],
+    "escalation": {
+      "urgency": "常规",
+      "destination": "耳鼻喉科专家",
+      "rationale_short": "患者按计划返回耳鼻喉科进行前庭神经鞘瘤的持续监测。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "年度",
+    "objective": "监测听觉敏感度。"
+  },
+  "expected_outcome": []
+}

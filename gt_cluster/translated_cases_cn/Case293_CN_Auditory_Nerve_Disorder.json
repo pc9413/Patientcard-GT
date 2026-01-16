@@ -1,0 +1,174 @@
+{
+  "case_id": "Case013",
+  "原始来源": "Adult Audiology Casebook 1st edition - Case 13: Auditory Nerve Disorder",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "2型神经纤维瘤病 (NF2)",
+      "rationale_short": "MRI显示双侧前庭神经鞘瘤及其他颅内肿瘤证实。"
+    },
+    {
+      "rank": 2,
+      "label": "蜗后病变（前庭神经鞘瘤）",
+      "rationale_short": "非对称性感音神经性听力损失、显著言语识别率回跌、声反射消失和异常ABR提示。"
+    },
+    {
+      "rank": 3,
+      "label": "突发性特发性感音神经性听力损失",
+      "rationale_short": "初始表现为突发性起病，但肿瘤识别后已排除。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "鉴于突发性听力损失主诉评估听觉敏感度。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别并检查提示蜗后病变的回跌现象。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "评估反射弧完整性；消失或衰减可提示蜗后病变。"
+      },
+      {
+        "action": "耳声发射 (OAE)",
+        "urgency": "常规",
+        "rationale_short": "区分蜗性和蜗后病变部位。"
+      },
+      {
+        "action": "听性脑干反应 (ABR)",
+        "urgency": "较快",
+        "rationale_short": "鉴于非对称发现评估神经同步性和蜗后功能。"
+      },
+      {
+        "action": "中、晚潜伏期反应",
+        "urgency": "常规",
+        "rationale_short": "评估中枢听觉通路功能。"
+      },
+      {
+        "action": "MRI",
+        "urgency": "紧急",
+        "rationale_short": "确定性成像以可视化内听道或桥小脑角潜在肿瘤。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "患者表现为右耳轻度感音神经性听力损失，左耳听力正常。然而，诊断测试组合强烈提示蜗后病变，尤其右侧（回跌现象、声反射消失、异常ABR）。MRI确诊NF2伴双侧前庭神经鞘瘤。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "行为",
+            "result_summary": "左耳正常（≤15 dB HL）；右耳轻度中高频感音神经性听力损失。"
+          },
+          {
+            "name": "言语测听",
+            "category": "行为",
+            "result_summary": "左耳言语识别率80 dB HL时96%；右耳60 dB HL时96%回跌至80 dB HL时56%（回跌指数0.42）。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳正常A型鼓室图。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "右耳刺激消失（同侧和对侧）；左耳刺激正常。"
+          },
+          {
+            "name": "耳声发射 (OAE)",
+            "category": "生理",
+            "result_summary": "双耳瞬态诱发耳声发射正常且对称，提示尽管存在听力损失耳蜗功能完整。"
+          },
+          {
+            "name": "听性脑干反应 (ABR)",
+            "category": "电生理",
+            "result_summary": "右耳：仅I波存在。左耳：I-V波间期延长（4.8毫秒）。"
+          },
+          {
+            "name": "中、晚潜伏期反应",
+            "category": "电生理",
+            "result_summary": "双耳正常。"
+          },
+          {
+            "name": "MRI",
+            "category": "影像",
+            "result_summary": "双侧前庭神经鞘瘤（右侧2厘米，左侧2.5厘米）、嗅神经脑膜瘤和颈静脉球瘤。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "5年间听觉敏感度和言语识别双侧显著下降。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "行为",
+            "result_summary": "左耳进展至中度中频感音神经性听力损失；右耳进展至中重度高频感音神经性听力损失。"
+          },
+          {
+            "name": "言语测听",
+            "category": "行为",
+            "result_summary": "左耳言语识别率80 dB HL时降至70%；右耳所有强度降至0%。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳正常A型鼓室图。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "右耳刺激消失。左侧同侧声反射消失（提示左面神经受累）；左侧对侧声反射存在。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "放弃手术治疗",
+      "监测病情（等待和扫描方法）",
+      "定期听力学随访",
+      "MRI监测"
+    ],
+    "counseling_actions": [
+      "解释2型神经纤维瘤病 (NF2) 诊断和双侧肿瘤存在。",
+      "讨论'结构与功能'不一致性，肿瘤大小并不总是与听力损失严重程度相关。",
+      "解释右耳言语理解困难（回跌现象）的原因。",
+      "咨询因肿瘤数量和位置选择监测而非手术的决定。"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "突发性听力损失",
+      "非对称性感音神经性听力损失",
+      "单侧耳鸣",
+      "面部麻木（右耳廓）",
+      "显著言语识别率回跌",
+      "轻度听力损失伴声反射消失",
+      "异常ABR"
+    ],
+    "escalation": {
+      "urgency": "紧急",
+      "destination": "耳鼻喉科/神经内科",
+      "rationale_short": "需MRI确认测听和电生理发现提示的蜗后病变。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "密切随访（结局中5年后就诊）",
+    "objective": "监测肿瘤生长和听力损失进展。"
+  },
+  "expected_outcome": []
+}

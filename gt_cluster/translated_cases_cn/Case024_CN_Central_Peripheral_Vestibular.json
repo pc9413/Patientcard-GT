@@ -1,0 +1,178 @@
+{
+  "case_id": "Case024",
+  "原始来源": "Adult Audiology Casebook - Case 24: Central and Peripheral Vestibular Impairment",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "未代偿性左侧外周前庭功能减退合并中枢小脑损害",
+      "rationale_short": "视频眼震图显示左侧温度试验减弱（外周）和下跳性眼震/异常追踪（中枢）。MRI证实小脑萎缩。"
+    },
+    {
+      "rank": 2,
+      "label": "梅尼埃病",
+      "rationale_short": "有该诊断病史，但因无波动性听力损失且症状不符已排除。"
+    },
+    {
+      "rank": 3,
+      "label": "前庭性偏头痛",
+      "rationale_short": "因症状曾考虑，但患者不符合诊断标准。"
+    },
+    {
+      "rank": 4,
+      "label": "良性阵发性位置性眩晕 (BPPV)",
+      "rationale_short": "存在位置性症状，但眼震为持续性下跳性眼震，而非典型BPPV眼震。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "鉴于听力损失病史，评估听觉敏感度。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语理解能力。"
+      },
+      {
+        "action": "鼓室图测试",
+        "urgency": "常规",
+        "rationale_short": "评估中耳功能。"
+      },
+      {
+        "action": "声反射",
+        "urgency": "常规",
+        "rationale_short": "评估蜗后通路。"
+      },
+      {
+        "action": "视频眼震图 (VNG)",
+        "urgency": "较快",
+        "rationale_short": "因眩晕和步态障碍评估前庭功能。"
+      },
+      {
+        "action": "旋转椅测试",
+        "urgency": "较快",
+        "rationale_short": "评估中枢前庭功能和前庭眼反射抑制。"
+      },
+      {
+        "action": "颈肌前庭诱发肌源电位 (cVEMP)",
+        "urgency": "较快",
+        "rationale_short": "评估耳石器官功能。"
+      },
+      {
+        "action": "神经眼科检查",
+        "urgency": "较快",
+        "rationale_short": "调查中枢体征（下跳性眼震）和共济失调。"
+      },
+      {
+        "action": "脑MRI",
+        "urgency": "较快",
+        "rationale_short": "脑结构显像以排除占位性病变或退行性变。"
+      },
+      {
+        "action": "医院焦虑抑郁量表 (HADS)",
+        "urgency": "较快",
+        "rationale_short": "筛查焦虑和抑郁。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "测听显示双耳轻度低频感音神经性听力损失，言语识别率优异。声导抗测试正常，排除中耳病变。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "双耳250-2000 Hz轻度感音神经性听力损失，3000-6000 Hz回升至正常；左耳8000 Hz轻度感音神经性听力损失。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "双耳言语识别阈20 dB HL；言语识别率右耳90%、左耳100%。"
+          },
+          {
+            "name": "鼓室图测试",
+            "category": "声导抗",
+            "result_summary": "双耳正常A型。"
+          },
+          {
+            "name": "声反射",
+            "category": "声导抗",
+            "result_summary": "双耳正常感觉级引出。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "前庭和医学评估显示"双重打击"病理：左侧外周前庭功能减退和中枢前庭损害（下跳性眼震、异常追踪、前庭眼反射抑制失败）。MRI证实小脑萎缩，可能与酒精相关。",
+        "tests": [
+          {
+            "name": "视频眼震图 (VNG)",
+            "category": "前庭",
+            "result_summary": "中央注视位持续性下跳性眼震，侧视/下视时增强；平滑追踪异常；左侧单侧减弱49%；右侧方向优势49%。"
+          },
+          {
+            "name": "旋转椅测试",
+            "category": "前庭",
+            "result_summary": "0.01和0.02 Hz相位超前异常；0.04和0.08 Hz前庭眼反射抑制异常。"
+          },
+          {
+            "name": "颈肌前庭诱发肌源电位 (cVEMP)",
+            "category": "前庭",
+            "result_summary": "双耳N1-P1潜伏期和振幅值正常。"
+          },
+          {
+            "name": "神经眼科检查",
+            "category": "会诊",
+            "result_summary": "证实下跳性眼震、Daroff征阳性和轻微扫描式言语（共济失调性构音障碍）。"
+          },
+          {
+            "name": "脑MRI",
+            "category": "影像",
+            "result_summary": "轻度弥漫性小脑和大脑萎缩。"
+          },
+          {
+            "name": "医院焦虑抑郁量表 (HADS)",
+            "category": "问卷",
+            "result_summary": "焦虑和抑郁阳性。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "处方巴氯芬治疗振动幻视",
+      "前庭和平衡康复治疗 (VRT)",
+      "职业治疗师 (OT) 家访"
+    ],
+    "counseling_actions": [
+      "解释涉及内耳功能减退和小脑处理问题的"双重打击"病理",
+      "告知酒精使用对小脑功能和代偿的影响",
+      "讨论跌倒预防和家庭安全"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "持续性下跳性眼震 (DBN)",
+      "异常平滑追踪和前庭眼反射抑制",
+      "扫描式言语（共济失调性构音障碍）",
+      "MRI显示小脑萎缩"
+    ],
+    "escalation": {
+      "urgency": "较快",
+      "destination": "神经眼科",
+      "rationale_short": "中枢前庭体征（下跳性眼震、共济失调）需专科评估以确认诊断并处理中枢病变。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "持续",
+    "objective": "监测药物和治疗反应，确保家庭安全。"
+  },
+  "expected_outcome": [
+    "患者报告使用巴氯芬后侧视时振动幻视症状减轻。",
+    "患者报告经前庭和平衡康复治疗后症状减轻。",
+    "安全问题（跌倒风险）已处理，已预约职业治疗师家访。"
+  ]
+}

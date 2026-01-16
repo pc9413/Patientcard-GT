@@ -1,0 +1,196 @@
+{
+  "case_id": "Case008",
+  "原始来源": "Adult Audiology Casebook 1st edition - Case 8: Bilateral Vestibular Schwannomas",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "双侧前庭神经鞘瘤的2型神经纤维瘤病 (NF2)",
+      "rationale_short": "MRI证实双侧肿块与前庭神经鞘瘤一致；双侧听力损失病史。"
+    },
+    {
+      "rank": 2,
+      "label": "双侧极重度感音神经性听力损失",
+      "rationale_short": "测听显示设备极限无反应；仅左耳100 dB HL可获得言语觉知阈。"
+    },
+    {
+      "rank": 3,
+      "label": "双侧前庭功能减退",
+      "rationale_short": "VNG和cVEMP显示双侧反应消失。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "评估听力损失程度和构型。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "鉴于极重度损失确定言语觉知阈。"
+      },
+      {
+        "action": "诊断性影像 (MRI)",
+        "urgency": "较快",
+        "rationale_short": "鉴于突发性听力损失和前庭神经鞘瘤病史评估蜗后病变。"
+      },
+      {
+        "action": "噪声下言语测试",
+        "urgency": "常规",
+        "rationale_short": "评估人工耳蜗候选的助听表现（HINT）。"
+      },
+      {
+        "action": "前庭评估",
+        "urgency": "常规",
+        "rationale_short": "评估平衡障碍报告和双侧病变的前庭功能。"
+      },
+      {
+        "action": "心理评估",
+        "urgency": "常规",
+        "rationale_short": "评估人工耳蜗的动机、期望和心理健康适宜性。"
+      },
+      {
+        "action": "X线平片",
+        "urgency": "常规",
+        "rationale_short": "确认术后电极位置。"
+      },
+      {
+        "action": "CT扫描",
+        "urgency": "常规",
+        "rationale_short": "长期随访监测肿瘤生长和内部设备状态。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1 初始评估",
+        "collective_interpretation": "初始测听检测显示双侧极重度感音神经性听力损失。MRI证实双侧前庭神经鞘瘤，与NF2一致。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "双侧极重度感音神经性听力损失；极限无反应。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "左耳言语觉知阈100 dB HL；右耳无反应。"
+          },
+          {
+            "name": "诊断性影像 (MRI)",
+            "category": "影像",
+            "result_summary": "双侧前庭神经鞘瘤；左侧1.8厘米（充满内听道），右侧4.4毫米（管内）。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2 MRI后/人工耳蜗候选评估",
+        "collective_interpretation": "候选评估证实助听效果差和双侧前庭功能减退。心理评估批准手术。",
+        "tests": [
+          {
+            "name": "噪声下言语测试",
+            "category": "功能",
+            "result_summary": "助听安静环境HINT：0%。"
+          },
+          {
+            "name": "前庭评估",
+            "category": "前庭",
+            "result_summary": "双侧cVEMP消失；无可测量温度试验反应（双侧功能减退）。"
+          },
+          {
+            "name": "心理评估",
+            "category": "心理",
+            "result_summary": "抑郁风险小；期望现实；动机适当。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V3 手术",
+        "collective_interpretation": "右耳成功植入。NRT无神经反应，但电极位置确认。",
+        "tests": [
+          {
+            "name": "术中神经反应遥测 (NRT)",
+            "category": "电生理",
+            "result_summary": "无可测量反应。"
+          },
+          {
+            "name": "X线平片",
+            "category": "影像",
+            "result_summary": "确认电极全部植入。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V4 开机后",
+        "collective_interpretation": "尽管缺乏NRT，早期开机后言语识别显著改善。",
+        "tests": [
+          {
+            "name": "言语识别 (HINT)",
+            "category": "功能",
+            "result_summary": "数月内安静环境提升至88%。"
+          },
+          {
+            "name": "调机",
+            "category": "电生理",
+            "result_summary": "阻抗稳定；后期AutoNRT形态正常。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V5 5年随访",
+        "collective_interpretation": "长期随访显示效果持续且无肿瘤生长。",
+        "tests": [
+          {
+            "name": "言语识别 (AzBio)",
+            "category": "功能",
+            "result_summary": "安静环境81%；噪声下（+10 dB信噪比）37%。"
+          },
+          {
+            "name": "CT扫描",
+            "category": "影像",
+            "result_summary": "未见肿瘤生长。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "人工耳蜗（右耳）",
+      "观察方法监测肿瘤生长",
+      "人工耳蜗候选心理评估",
+      "术后使用默认设置调机"
+    ],
+    "counseling_actions": [
+      "讨论右耳35年听觉剥夺对言语识别的合理预期。",
+      "解释左耳因肿瘤较大不适合植入。",
+      "告知肿瘤生长可能影响人工耳蜗功能或需取出。",
+      "说明未考虑听觉脑干植入因未计划肿瘤切除。",
+      "咨询手术风险和效果有限的可能性。"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "突发感音神经性听力损失",
+      "双侧前庭神经鞘瘤"
+    ],
+    "escalation": {
+      "urgency": "较快",
+      "destination": "颅底肿瘤团队（神经耳科、神经外科、放射肿瘤科）",
+      "rationale_short": "回顾肿瘤治疗方案（观察vs手术/放疗）并批准听觉康复。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "长期",
+    "objective": "通过MRI/CT监测肿瘤生长并评估人工耳蜗表现和调机需求。"
+  },
+  "expected_outcome": [
+    "术中神经反应遥测 (NRT)：无可测量反应。",
+    "人工耳蜗助听声场阈值：改善至20-25 dB HL。",
+    "HINT句子安静环境（开机后数月）：88%。",
+    "AzBio句子安静环境（5年随访）：81%。",
+    "AzBio句子噪声下（+10 dB信噪比）（5年随访）：37%。",
+    "CT扫描（5年随访）：未见肿瘤生长。",
+    "患者获得显著开放式言语识别，改善言语调控，有效使用电话。"
+  ]
+}

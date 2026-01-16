@@ -1,0 +1,119 @@
+{
+  "case_id": "Case007_04",
+  "原始来源": "Neuroaudiology Case Studies - Case 7-4: Frontal Abscess",
+  "ranked_differential_diagnosis": [
+    {
+      "rank": 1,
+      "label": "右额叶脓肿",
+      "rationale_short": "X线和手术证实；临床表现为头痛、行为改变和后续神经功能缺损。"
+    },
+    {
+      "rank": 2,
+      "label": "中枢听觉处理障碍",
+      "rationale_short": "术前中枢测试组合缺陷（SSW左竞争条件、频率模式、MLD）表明听觉处理受损。"
+    }
+  ],
+  "investigations_and_interpretations": {
+    "ordered_list": [
+      {
+        "action": "纯音测听",
+        "urgency": "常规",
+        "rationale_short": "评估外周听力。"
+      },
+      {
+        "action": "言语测听",
+        "urgency": "常规",
+        "rationale_short": "评估言语识别。"
+      },
+      {
+        "action": "声导抗/声反射",
+        "urgency": "常规",
+        "rationale_short": "评估中耳和反射通路。"
+      },
+      {
+        "action": "中枢听觉处理测试组合",
+        "urgency": "常规",
+        "rationale_short": "评估与额叶脓肿相关的中枢听觉功能。"
+      },
+      {
+        "action": "影像学（X线/CT）",
+        "urgency": "紧急",
+        "rationale_short": "定位脓肿。"
+      }
+    ],
+    "expected_interpretations_by_visit": [
+      {
+        "visit_id": "V1",
+        "collective_interpretation": "术前评估显示轻微外周听力损失伴显著中枢缺陷。中枢测试组合显示特定缺陷——右额叶病变导致左耳竞争条件缺陷（SSW）、频率模式测试双耳下降和MLD异常——符合额叶对右半球听觉处理通路的影响。",
+        "tests": [
+          {
+            "name": "纯音测听",
+            "category": "测听",
+            "result_summary": "双耳轻度高频听力损失。"
+          },
+          {
+            "name": "言语测听",
+            "category": "测听",
+            "result_summary": "识别得分与外周损失一致。"
+          },
+          {
+            "name": "声导抗/声反射",
+            "category": "声导抗",
+            "result_summary": "正常。"
+          },
+          {
+            "name": "中枢听觉处理测试组合",
+            "category": "中枢",
+            "result_summary": "SSW：右竞争条件正常，左竞争条件显著下降。低通滤波言语：正常。频率模式测试：双耳受损。MLD：异常。"
+          },
+          {
+            "name": "影像学（X线/CT）",
+            "category": "影像",
+            "result_summary": "右额叶脓肿。"
+          }
+        ]
+      },
+      {
+        "visit_id": "V2",
+        "collective_interpretation": "术后评估。脓肿切除后中枢听觉测试组合恢复正常。这表明中枢功能缺陷是由脓肿直接引起的可逆性损害。",
+        "tests": [
+          {
+            "name": "中枢听觉处理测试组合",
+            "category": "中枢",
+            "result_summary": "SSW：双耳正常化。频率模式测试：正常化。MLD：正常化。"
+          }
+        ]
+      }
+    ]
+  },
+  "treatment_and_management": {
+    "proposed_items": [
+      "脓肿手术切除"
+    ],
+    "counseling_actions": [
+      "解释中枢听觉缺陷与脓肿压迫或脑功能中断的关联",
+      "术后告知随着愈合听觉功能恢复的良好预期"
+    ]
+  },
+  "escalation_and_red_flags": {
+    "red_flags_present": [
+      "严重头痛",
+      "行为改变/人格改变",
+      "神经系统缺损",
+      "鼻窦炎病史（感染源）"
+    ],
+    "escalation": {
+      "urgency": "紧急",
+      "destination": "神经外科",
+      "rationale_short": "需手术切除额叶脓肿。"
+    }
+  },
+  "follow_up_plan": {
+    "timeline": "术后",
+    "objective": "再次评估中枢听觉功能以确认恢复。"
+  },
+  "expected_outcome": [
+    "术后中枢听觉测试组合正常化（SSW、频率模式测试、MLD）。",
+    "患者接受成功手术，中枢听觉功能完全恢复。"
+  ]
+}
