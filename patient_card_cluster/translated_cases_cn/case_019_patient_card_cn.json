@@ -1,0 +1,209 @@
+{
+  "case_id": "case19_非器质性听力损失病例研究",
+  "title": "非器质性听力损失：病例研究",
+  "demographics": {
+    "age_years": 45,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我的左耳疼痛、有闷胀感，而且听不清。这是上个月感冒后开始的。",
+  "problem_summary": {
+    "onset": "2016年5月上呼吸道感染后突然发病。",
+    "course": "患者报告感染后接受抗生素治疗。症状持续存在，遂转诊。",
+    "laterality": "左耳",
+    "associated_symptoms": "耳痛、耳闷、左侧外耳道压痛。",
+    "functional_impact": "报告听敏度下降。",
+    "goals_motivation": "寻求治疗；曾选择鼓室内类固醇注射。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2016-06-14",
+      "setting": "外院门诊",
+      "history": {
+        "present_illness": "患者报告上呼吸道感染后出现左耳感染。接受抗生素治疗。转诊至耳鼻喉科/听力科。",
+        "otologic_history": "体格检查除左侧外耳道压痛外无明显异常。",
+        "noise_exposure_history": null,
+        "medical_psych_history": null,
+        "prior_management": "经初级保健医师予抗生素治疗。",
+        "patient_goals": "听力损失评估。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图19.1"
+          ],
+          "key_findings": "右耳轻度平坦型感音神经性听力损失。左耳重度平坦型混合性听力损失。双耳间存在明显不对称。",
+          "numeric_results": {
+            "右耳构型": "轻度平坦型感音神经性听力损失",
+            "左耳构型": "重度平坦型混合性听力损失",
+            "右耳纯音平均听阈": "与言语识别阈一致（约30 dB HL）",
+            "左耳纯音平均听阈": "与言语识别阈一致（约80 dB HL）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图19.1"
+          ],
+          "key_findings": "双耳言语识别阈与纯音平均听阈一致。右耳言语识别率正常，左耳中度困难。",
+          "numeric_results": {
+            "右耳言语识别阈": "30 dB HL",
+            "左耳言语识别阈": "80 dB HL",
+            "右耳言语识别率": "70 dB HL时100%",
+            "左耳言语识别率": "105 dB HL时72%（掩蔽）"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图19.1"
+          ],
+          "key_findings": "双耳中耳压力、外耳道容积和声顺值均正常。",
+          "numeric_results": {
+            "类型": "双耳A型",
+            "右耳静态声导纳": "0.79",
+            "左耳静态声导纳": "1.07"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2016-06-22",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "鼓室内类固醇注射2周后复查，评估对听力的影响。",
+        "otologic_history": "既往诊断为突发性感音神经性听力损失。",
+        "noise_exposure_history": null,
+        "medical_psych_history": null,
+        "prior_management": "已行鼓室内类固醇注射。",
+        "patient_goals": "复评。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "复查（初次尝试）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图19.2"
+          ],
+          "key_findings": "可靠性差；患者表现出持续反应困难。采用升序法。左乳突未掩蔽骨导明显差于右侧（由于骨导耳间衰减为0dB，这在生理上是不可能的），提示非器质性听力损失。",
+          "numeric_results": {
+            "右耳纯音平均听阈": "33 dB HL",
+            "左耳纯音平均听阈": "68 dB HL",
+            "右耳构型": "轻至中度平坦型感音神经性听力损失",
+            "左耳构型": "中重度平坦型感音神经性听力损失"
+          }
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "复查（重新指导后）",
+          "ear": "左耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图19.3"
+          ],
+          "key_findings": "重新指导后气导阈值改善，但言语识别阈与纯音平均听阈不再一致。",
+          "numeric_results": {
+            "左耳纯音平均听阈": "51 dB HL",
+            "左耳言语识别阈": "40 dB HL",
+            "一致性差距": "11 dB（一致性差）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "复查",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图19.2",
+            "图19.3"
+          ],
+          "key_findings": "初次言语识别阈与纯音平均听阈一致。复测显示左耳言语识别阈/纯音平均听阈不匹配。左耳言语识别率轻度下降。",
+          "numeric_results": {
+            "初次右耳言语识别阈": "35 dB HL",
+            "初次左耳言语识别阈": "75 dB HL",
+            "复测左耳言语识别阈": "40 dB HL",
+            "左耳言语识别率": "105 dB HL时88%（图19.2表格）"
+          }
+        },
+        {
+          "name": "Stenger测试",
+          "timepoint_label": "复查",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "250至8000 Hz纯音Stenger测试阳性。提示非器质性听力损失。",
+          "numeric_results": null
+        },
+        {
+          "name": "耳声发射（DPOAE）",
+          "timepoint_label": "复查",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "1600至6300 Hz存在且幅值良好。7100至8000 Hz减弱或缺失。提示双耳听力正常或接近正常，与行为测听图矛盾。",
+          "numeric_results": {
+            "引出范围": "1600-6300 Hz"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者呈现不一致的测听结果，提示非器质性听力损失（伪聋）。虽然初次行为阈值显示左耳重度混合性听力损失，但复查测试发现可靠性差、言语识别阈与纯音平均听阈明显不匹配（11 dB差异）、Stenger测试阳性。关键的是，客观DPOAE测试在言语频率显示良好的发射，表明耳蜗功能正常；未掩蔽骨导测试显示缺乏交叉听力，这在生理上是不可能的。",
+  "counseling_points": [
+    "我们客观测试的结果，特别是耳声发射，非常令人鼓舞。",
+    "这些测试直接测量内耳毛细胞的反应，显示您的内耳在言语频率范围内工作良好。",
+    "由于内耳功能正常，您所经历的听力损失似乎不是由耳器官本身的永久性损伤引起的。",
+    "我们今天在行为测试中看到了一些不一致，这可能是由于紧张或疲劳造成的，但客观测量给了我们信心，您的听敏度比按钮反应测试所显示的要好。"
+  ],
+  "notes_for_actor": [
+    "扮演一位对症状描述模糊但坚持有听力困难的患者。",
+    "在纯音测试过程中，按钮反应要不一致。等待声音相当响亮后再做出反应。",
+    "如果听力师进行Stenger测试（同时在您的'好耳'播放较软的声音，在'差耳'播放较响的声音），完全不要反应。这模拟了非器质性听力损失的'Stenger阳性'征象。",
+    "在重新指导时可以表现出轻度困惑，但不要表现出敌意。"
+  ]
+}

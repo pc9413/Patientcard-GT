@@ -1,0 +1,211 @@
+{
+  "case_id": "case_15",
+  "title": "单一患者的多重病因",
+  "demographics": {
+    "age_years": 60,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "大约3个月前我开始化疗时，左耳出现持续的'嘶嘶'耳鸣。我还感觉双耳听力都下降了。",
+  "problem_summary": {
+    "onset": "3个月前（当前症状）；3年前有突发性听力损失病史。",
+    "course": "与顺铂化疗开始同时急性恶化。",
+    "laterality": "双侧听力损失；左侧耳鸣。",
+    "associated_symptoms": "持续'嘶嘶'耳鸣（左耳）。",
+    "functional_impact": "接收言语困难，尤其是左耳。",
+    "goals_motivation": "担心癌症治疗期间的听力变化。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者因3个月前开始的持续左侧耳鸣和双侧听力下降转诊，与左上胸间皮瘤的顺铂化疗同时发生。",
+        "otologic_history": "3年前诊断左桥小脑角脑膜瘤病史（伽马刀治疗）。治疗后听力曾恢复但现在又恶化。",
+        "noise_exposure_history": "有职业噪声暴露阳性史。以前未使用保护，但自化疗开始以来一直使用。",
+        "medical_psych_history": "左上肺间皮瘤（当前）；左桥小脑角脑膜瘤（3年前）。",
+        "prior_management": "3年前脑膜瘤伽马刀放射外科（GKRS）治疗。",
+        "patient_goals": "评估化疗期间听力状况。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "当前评估",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.1"],
+          "key_findings": "不对称感音神经性听力损失。右耳：250-2k Hz轻度感音神经性听力损失下降至3k-8k Hz中度/中重度。左耳：500-1500 Hz轻度感音神经性听力损失下降至2k-3k Hz中重度。左耳500-3000 Hz明显差于右耳。",
+          "numeric_results": {
+            "右耳250-2000Hz": "轻度感音神经性听力损失",
+            "右耳3000-8000Hz": "中度至中重度感音神经性听力损失",
+            "左耳500-1500Hz": "轻度感音神经性听力损失",
+            "左耳2000-3000Hz": "中重度感音神经性听力损失"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "当前评估",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.1"],
+          "key_findings": "右耳言语识别阈轻度损失，左耳言语识别阈轻度损失。左耳观察到明显回跌。",
+          "numeric_results": {
+            "右耳言语识别率": "98%",
+            "左耳言语识别率最大值": "68%",
+            "左耳高强度言语识别率": "20%（+10 dB HL）",
+            "左耳回跌指数": "0.71"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "当前评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.1"],
+          "key_findings": "右耳同侧正常。左耳同侧500 Hz升高，1k/2k Hz缺失。左耳对侧500-2000 Hz缺失。",
+          "numeric_results": {
+            "左耳同侧1000Hz": "缺失",
+            "左耳同侧2000Hz": "缺失"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "当前评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "双耳鼓室图正常。",
+          "numeric_results": {
+            "类型": "A型"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "历史数据：当前就诊前3年。因持续2个月的左耳突发性感音神经性听力损失就诊。",
+        "otologic_history": "当时无耳鸣或眩晕。",
+        "medical_psych_history": "MRI显示左桥小脑角（CPA）脑膜瘤延伸至内听道。",
+        "prior_management": "当时检查时无。",
+        "patient_goals": "诊断突发性听力损失。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "历史（3年前）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.2"],
+          "key_findings": "右耳：250-3k Hz正常，6k-8k Hz轻度损失。左耳：250-1k Hz正常，1.5k-6k Hz中重度感音神经性听力损失，8k Hz恢复至轻度。",
+          "numeric_results": {}
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "历史（3年前）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.2"],
+          "key_findings": "右耳：言语识别率正常。左耳：识别率很差（8%）。",
+          "numeric_results": {
+            "右耳言语识别率": "正常",
+            "左耳言语识别率": "8%"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "历史数据：V2后2年（当前V1前1年）。伽马刀放射外科（GKRS）后随访。",
+        "otologic_history": "患者自觉与术后恢复相比听力略有下降，但MRI显示肿瘤稳定且缩小。",
+        "noise_exposure_history": "职业噪声暴露明显（切迹）。",
+        "prior_management": "GKRS后。",
+        "patient_goals": "监测。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "历史（1年前）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.3"],
+          "key_findings": "听力阈值基本恢复正常/接近正常。双耳6000 Hz显示'切迹'，归因于噪声暴露。",
+          "numeric_results": {}
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "历史（1年前）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.3"],
+          "key_findings": "言语识别率双耳恢复正常（100%）。",
+          "numeric_results": {
+            "右耳言语识别率": "100%",
+            "左耳言语识别率": "100%"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "历史（1年前）",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图15.3"],
+          "key_findings": "声反射阈恢复正常。",
+          "numeric_results": {
+            "右耳同侧500-2000Hz": "85 dB HL",
+            "左耳同侧500-2000Hz": "80-90 dB HL",
+            "右耳对侧500-2000Hz": "85 dB HL",
+            "左耳对侧500-2000Hz": "90 dB HL"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "历史（1年前）",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["图像"],
+          "figure_refs": ["图15.3"],
+          "key_findings": "正常A型鼓室图。",
+          "numeric_results": {
+            "右耳类型": "A型",
+            "左耳类型": "A型",
+            "右耳容积": "2.4 mL",
+            "左耳容积": "2.3 mL",
+            "右耳静态声导纳": "1.6 mL",
+            "左耳静态声导纳": "1.4 mL",
+            "右耳峰压": "-20 daPa",
+            "左耳峰压": "-25 daPa"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者呈现复杂的混合病因。虽然双侧高频感音神经性听力损失与顺铂耳毒性和噪声暴露一致，但左耳表现出明显不对称、言语识别率极差伴回跌（RI 0.71）和声反射缺失。左耳这些不同于耳毒性预期耳蜗模式的蜗后征象表明既往治疗的桥小脑角脑膜瘤复发或进展。",
+  "counseling_points": [
+    "您的听力测试显示双耳都有变化，可能是由于化疗，但左耳显示的特定征象令人担忧的是药物以外的原因。",
+    "您言语得分的'回跌'（更响的言语更难理解）和反射测试结果表明左耳的问题与神经或既往肿瘤部位有关，而不仅仅是内耳毛细胞。",
+    "获取新的MRI检查脑膜瘤状态至关重要，因为这些结果表明它可能再次压迫听神经。",
+    "继续坚持使用听力保护以防止进一步的噪声损害，尤其是在您的耳朵因化疗而脆弱的时期。"
+  ],
+  "notes_for_actor": [
+    "扮演一位因癌症治疗而疲惫但特别对左耳新出现的'嘶嘶'声感到烦恼的患者。",
+    "您现在对听力保护很认真，所以您可能会对尽管努力保护听力仍在恶化感到沮丧。",
+    "如果听力师说话快或轻声，您可能难以理解，尤其是在左侧。"
+  ]
+}

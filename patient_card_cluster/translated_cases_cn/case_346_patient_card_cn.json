@@ -1,0 +1,162 @@
+{
+  "case_id": "case_66",
+  "title": "个人佩戴FM系统的推荐和验证",
+  "demographics": {
+    "age_years": 68,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我戴现在的助听器听不好，尤其是在群体场合和嘈杂环境中。我经常让别人重复，看电视时用字幕才能跟上对话。",
+  "problem_summary": {
+    "onset": "高中时首次发现听力损失。",
+    "course": "进行性；约15年前开始研究助听器。",
+    "laterality": "双侧",
+    "associated_symptoms": "持续双侧耳鸣（左耳较响）；1年前有位置性眩晕病史（Epley手法后缓解）。",
+    "functional_impact": "噪声和群体中明显困难；听力师之前增加增益未改善交流；经常降低音量以防不适。",
+    "goals_motivation": "改善嘈杂环境和群体场合的交流。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2010-08-12",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告高中以来进行性听力损失。目前佩戴双耳BTE但报告噪声中获益差。",
+        "otologic_history": "否认耳痛。报告进行性听力损失家族史（父亲）。BPPV病史（已缓解）。",
+        "noise_exposure_history": "否认过度噪声暴露。",
+        "medical_psych_history": "未特别说明。",
+        "prior_management": "佩戴助听器约15年。之前调整当前BTE增加增益导致不适但未改善清晰度。",
+        "patient_goals": "噪声中更好听力。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图66.1"],
+          "key_findings": "右耳：250-6000 Hz轻度感音神经性听力损失下降至8000 Hz中度。左耳：250-500 Hz轻度感音神经性听力损失下降至1000-8000 Hz中度。",
+          "numeric_results": {
+            "右耳气导阈值": "低频25-30 dB HL下降至8 kHz约55 dB HL",
+            "左耳气导阈值": "低频30-35 dB HL下降至高频约60-65 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图66.1"],
+          "key_findings": "言语识别阈轻度（右耳）至中度（左耳）受损。尽管在最清晰级呈现，双耳言语识别率差（约50%）。",
+          "numeric_results": {
+            "右耳言语识别阈": "40 dB HL",
+            "左耳言语识别阈": "45 dB HL",
+            "右耳言语识别率": "52%（80 dB HL / 40 dB SL）",
+            "左耳言语识别率": "50%（85 dB HL / 40 dB SL）"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图66.1"],
+          "key_findings": "鼓室图正常（A型）。",
+          "numeric_results": {
+            "右耳外耳道容积": "1.4 mL",
+            "左耳外耳道容积": "1.4 mL",
+            "右耳峰压": "20 daPa",
+            "左耳峰压": "0 daPa"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图66.1"],
+          "key_findings": "同侧声反射正常（500-4000 Hz）。对侧声反射升高或缺失。无法进行衰减测试。",
+          "numeric_results": null
+        },
+        {
+          "name": "响度不适级（LDLs）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["表66.1"],
+          "key_findings": "进行频率特异性响度判断以测量LDLs。",
+          "numeric_results": {
+            "右耳500Hz": "80 dB HL（94.4 dB SPL）",
+            "右耳1000Hz": "90 dB HL（102.0 dB SPL）",
+            "右耳2000Hz": "80 dB HL（95.1 dB SPL）",
+            "右耳4000Hz": "85 dB HL（104.0 dB SPL）",
+            "左耳500Hz": "80 dB HL（95.5 dB SPL）",
+            "左耳1000Hz": "90 dB HL（100.7 dB SPL）",
+            "左耳2000Hz": "85 dB HL（103.2 dB SPL）",
+            "左耳4000Hz": "85 dB HL（96.1 dB SPL）",
+            "右耳3000Hz": "85 dB HL（103.0 dB SPL）",
+            "左耳3000Hz": "75 dB HL（96.1 dB SPL）"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "新放大设备和FM系统验配。",
+        "otologic_history": "不适用",
+        "noise_exposure_history": "不适用",
+        "medical_psych_history": "不适用",
+        "prior_management": "选择Phonak Exelia Art M BTE和Phonak SmartLink+发射器配MyLink+颈圈。",
+        "patient_goals": "验证验配和FM透明度。"
+      },
+      "tests": [
+        {
+          "name": "真耳测量（REM）",
+          "timepoint_label": "验配后",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图66.2", "图66.3"],
+          "key_findings": "助听器按NAL-NL1目标编程。测得的REIG在50、65和80 dB SPL输入时与目标紧密匹配。RESR90曲线与LDLs适当对应。",
+          "numeric_results": null
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "验配后",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图66.5", "图66.6"],
+          "key_findings": "FM验证。电感线圈响应验证（RSETS > 0 dB）。FM透明度验证（EFMHA65与EHA65相差2 dB以内）。",
+          "numeric_results": {
+            "右耳RSETS": "0.9 dB",
+            "左耳RSETS": "2.4 dB",
+            "右耳透明度差值": "4 dB（EFMHA65 > EHA65）",
+            "左耳透明度差值": "1 dB（EFMHA65 > EHA65）"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧轻度至中度平坦至下降型感音神经性听力损失。尽管损失程度有限，言语识别率与程度不成比例地差（双耳50-52%），提示明显的耳蜗失真或蜗后受累（尽管声反射/衰减不确定/缺失）。这解释了之前仅关注增益的放大策略获益有限。",
+  "counseling_points": [
+    "您的听力测试显示轻度至中度听力损失，但更重要的是，您理解词汇的能力明显下降（约50%）。",
+    "由于这个'清晰度'问题，仅用助听器把声音放大不能解决失真——就像把模糊的电台音量调大一样。",
+    "为了帮助您在噪声中听清，我们推荐FM系统。它就像从说话者到您耳朵的直接连线，绕过背景噪声。",
+    "您需要让想听的人对着FM麦克风说话才能有效工作。"
+  ],
+  "notes_for_actor": [
+    "对当前助听器表现出沮丧——它们让声音变大，但您仍然听不懂词，尤其在人群中。",
+    "您有动力尝试新技术（FM系统），因为您正在社交退缩（例如外出就餐、打牌）。",
+    "您严重依赖电视字幕，厌倦了让别人重复。"
+  ]
+}

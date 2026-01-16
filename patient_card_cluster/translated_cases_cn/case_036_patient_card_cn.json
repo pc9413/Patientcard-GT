@@ -1,0 +1,232 @@
+{
+  "case_id": "case36_我只想今天就买助听器",
+  "title": "我只想今天就买助听器！",
+  "demographics": {
+    "age_years": 77,
+    "sex": "女性",
+    "primary_language": "英语",
+    "country_region": "美国"
+  },
+  "chief_complaint": "我来买性能更好的助听器。我现在的助听器不好用，我不想讨论我的病史。",
+  "problem_summary": {
+    "onset": "头晕始于2000年；2011年7月出现严重眩晕发作。听力损失呈进行性。",
+    "course": "双耳听力进行性下降，左耳下降更快。前庭症状持续存在。",
+    "laterality": "双侧；不对称（左耳较差）。",
+    "associated_symptoms": "强声下头晕（Tullio现象）、平衡障碍、头部沉重压迫感、耳鸣（左耳）、复视。",
+    "functional_impact": "无法享受散步；复杂视觉环境、响亮噪声和快速头部运动会加重症状。助听器效果差。",
+    "goals_motivation": "最初的主要目标是不经医学评估立即购买新助听器。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊（初诊）",
+      "history": {
+        "present_illness": "患者要求购买助听器。最初拒绝讨论病史。透露响亮声音时会头晕。",
+        "otologic_history": "提供了来自耳鼻喉科医生的两份既往听力图（2012年和2015年），显示左耳听力下降。",
+        "prior_management": "2012年和2015年曾就诊耳鼻喉科医生。目前佩戴Costco购买的受话器外置式（RIC）助听器。",
+        "patient_goals": "立即购买新助听器。"
+      },
+      "tests": [
+        {
+          "name": "回顾既往听力图（2012年）",
+          "timepoint_label": "基线（2012年）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图36.1"
+          ],
+          "key_findings": "右耳：中度感音神经性听力损失下降型至重度。左耳：中重度混合性听力损失，存在气骨导差。左耳言语识别率差。",
+          "numeric_results": {
+            "右耳纯音平均听阈": "48 dB HL",
+            "左耳纯音平均听阈": "62 dB HL",
+            "右耳言语识别率": "100%",
+            "左耳言语识别率": "30%",
+            "左耳气骨导差": "500-1000 Hz明显"
+          }
+        },
+        {
+          "name": "回顾既往听力图（2015年）",
+          "timepoint_label": "基线（2015年）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图36.2"
+          ],
+          "key_findings": "左耳阈值明显恶化。无气骨导差（文中报告A型鼓室图）。左耳言语识别率显著下降。",
+          "numeric_results": {
+            "右耳纯音平均听阈": "53 dB HL",
+            "左耳纯音平均听阈": "87 dB HL",
+            "右耳言语识别率": "100%",
+            "左耳言语识别率": "20%",
+            "右耳助听后言语识别阈": "40 dB HL",
+            "左耳助听后言语识别阈": "65 dB HL"
+          }
+        },
+        {
+          "name": "Costco筛查听力图",
+          "timepoint_label": "近期（门诊前）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "间隔约1个月进行的两次纯音筛查听力测试。双耳结果明显不同。"
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2016-03-28",
+      "setting": "听力学门诊（综合评估）",
+      "history": {
+        "present_illness": "患者在前庭门诊就诊后复诊。更愿意回答问题。报告头晕、平衡障碍和压迫感。",
+        "medical_psych_history": "焦虑、抑郁、睡眠呼吸暂停（CPAP）、甲状腺功能减退。盆腔放疗史。",
+        "vestibular_history": "外院前庭检查结果：左耳冷热试验单侧减弱78%，相位超前异常，VOR时间常数缩短。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图36.3"
+          ],
+          "key_findings": "不对称感音神经性听力损失。右耳：2kHz以下中度平坦下降至重度。左耳：重度至极重度平坦型。无传导成分（A型鼓室图）。",
+          "numeric_results": {
+            "右耳纯音平均听阈": "53 dB HL",
+            "左耳纯音平均听阈": "88 dB HL",
+            "右耳250Hz-2kHz阈值": "约50-55 dB HL",
+            "左耳250Hz-4kHz阈值": "约80-90 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "图36.3"
+          ],
+          "key_findings": "右耳识别率优异；左耳识别率极差（回跌/蜗后病变征象）。",
+          "numeric_results": {
+            "右耳言语识别阈": "50 dB HL",
+            "左耳言语识别阈": "80 dB HL",
+            "右耳言语识别率": "92%（80 dB）",
+            "左耳言语识别率": "32%（95 dB）"
+          }
+        },
+        {
+          "name": "声导抗与声反射",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图36.3"
+          ],
+          "key_findings": "鼓室图正常（A型）。同侧和对侧声反射均未引出。",
+          "numeric_results": {
+            "右耳鼓室图容积": "1.6 ml",
+            "左耳鼓室图容积": "1.6 ml",
+            "声反射": "500、1k、2k、4kHz均未引出"
+          }
+        },
+        {
+          "name": "QuickSIN",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "噪声下表现极差。",
+          "numeric_results": {
+            "信噪比损失": "23.5 dB"
+          }
+        },
+        {
+          "name": "真耳测量（REM）",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "目前Costco助听器远低于NAL-NL-2目标值。"
+        },
+        {
+          "name": "Olsen-Noffsinger音衰测试",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图36.3"],
+          "key_findings": "因声反射阈未引出无法进行声反射衰减测试。250和1000 Hz骨导记录到振动触觉反应。",
+          "numeric_results": {
+            "状态": "无法完成 - 声反射阈未引出"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "听力学门诊（随访）",
+      "history": {
+        "present_illness": "MRI结果回顾。"
+      },
+      "tests": [
+        {
+          "name": "内听道MRI",
+          "timepoint_label": "转诊后",
+          "ear": "左耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "左侧桥小脑角1.5cm病变，延伸至内听道口和内听道。耳蜗/前庭正常。",
+          "numeric_results": {
+            "病变大小": "1.5 cm"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为明显的不对称感音神经性听力损失，右耳中度至重度，左耳重度至极重度。右耳言语识别率优异，但左耳言语识别率与听力损失程度不成比例地差（32%），符合蜗后病变特征。诊断性检测显示声反射未引出，信噪比损失明显（23.5 dB）。MRI证实左侧1.5cm前庭神经鞘瘤。",
+  "counseling_points": [
+    "您的听力测试显示双耳之间有明显差异，这是一个需要医学检查的'危险信号'。",
+    "MRI结果证实左耳听神经上有一个肿物（前庭神经鞘瘤），这解释了头晕和听力快速下降的原因。",
+    "我们需要将您转诊给神经耳科医生，讨论手术或放疗等治疗方案。",
+    "关于助听器：即使放大，您左耳理解言语的能力也很差。我们需要对助听器在该侧的帮助程度设定现实的期望。"
+  ],
+  "notes_for_actor": [
+    "在第一次就诊时，表现出防御性、不耐烦，只专注于购买产品（'顾客永远是对的'）。拒绝回答医学问题。",
+    "对听力师不直接卖助听器给您表示沮丧。",
+    "在后续就诊中，在经历医学恐慌和预约失败后，变得更加配合，愿意谈论您的症状。",
+    "将头晕描述为一种沉重的、压迫性的头部感觉，使行走困难。"
+  ]
+}

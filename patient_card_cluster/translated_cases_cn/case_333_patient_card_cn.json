@@ -1,0 +1,161 @@
+{
+  "case_id": "case_53",
+  "title": "助听器候选和选配",
+  "demographics": {
+    "age_years": 75,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": "美国"
+  },
+  "chief_complaint": "我有时听不清孙子孙女的话，偶尔在桥牌俱乐部听朋友说话也有困难。",
+  "problem_summary": {
+    "onset": "渐进性（随时间恶化）",
+    "course": "进行性",
+    "laterality": "双侧",
+    "associated_symptoms": "手指关节炎（天气不好时加重）。",
+    "functional_impact": "与儿子交流困难，听电视、交响乐和社交场合（桥牌俱乐部）有困难。",
+    "goals_motivation": "想听清孙子孙女、朋友、电视和交响乐；愿意尝试双耳助听器。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2013-03-28",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者由儿子陪同。儿子报告她的听力恶化，与她交流困难。他担心她独居的问题。患者承认在特定社交和家庭情境中有困难。",
+        "otologic_history": "除听力损失外无明确提及。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "手指关节炎。",
+        "prior_management": "非既往助听器使用者。",
+        "patient_goals": "改善看电视、桥牌俱乐部、交响乐和园艺时的听力。想尝试双耳助听器。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图53.1"],
+          "key_findings": "双侧轻度至中度渐进下降型感音神经性听力损失。构型对称。",
+          "numeric_results": {
+            "右耳气导阈值": "250Hz 20-25 dB HL下降至4000-8000Hz约50-55 dB HL",
+            "左耳气导阈值": "250Hz 30 dB HL下降至4000-8000Hz约50-60 dB HL",
+            "骨导": "与气导一致（感音神经性）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图53.1"],
+          "key_findings": "言语识别阈与纯音平均听阈一致良好。言语识别率表明安静环境下言语识别能力仅轻度下降。",
+          "numeric_results": {
+            "右耳言语识别阈": "25 dB HL",
+            "左耳言语识别阈": "30 dB HL",
+            "右耳言语识别率": "86%（40 dB SL）",
+            "左耳言语识别率": "82%（40 dB SL）",
+            "响度不适级": "双耳95 dB HL"
+          }
+        },
+        {
+          "name": "噪声中言语测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "QuickSIN显示信噪比损失，表明需要+7 dB SNR才能达到正常听者的表现。",
+          "numeric_results": {
+            "信噪比损失": "7 dB"
+          }
+        },
+        {
+          "name": "鼓室图和声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图53.1"],
+          "key_findings": "中耳功能正常（A型）。声反射在与重振一致的降低感觉级存在。无衰减。",
+          "numeric_results": {
+            "鼓室图类型": "A型",
+            "声反射": "存在（主要在90-100 dB HL范围）"
+          }
+        },
+        {
+          "name": "需求评估/自评",
+          "timepoint_label": "基线",
+          "ear": null,
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["表53.1"],
+          "key_findings": "完成HHIE、SAC、SOAC和特定选择表。确定灵活性问题（关节炎）、风噪管理需求（园艺）和电视传输需求。",
+          "numeric_results": {
+            "灵活性评分": "中等（关节炎）",
+            "电话使用": "座机，希望声学耦合",
+            "偏好": "想尝试双耳助听器"
+          }
+        },
+        {
+          "name": "COSI（以患者为导向的改善量表）",
+          "timepoint_label": "基线",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "用于确定聆听目标。具体项目包括更好地听电视。",
+          "numeric_results": {
+            "目标": "更好地听电视"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2013-04-27",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "30天随访返诊。报告适应良好，发现助听器在大多数情况下有益。主要抱怨是打电话听力困难。还报告园艺时风噪声很大。",
+        "patient_goals": "改善电话交流；管理风噪声。"
+      },
+      "tests": [
+        {
+          "name": "放大电话试用",
+          "timepoint_label": "30天随访",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "患者使用诊所提供的放大电话，报告比家里的电话好得多。"
+        },
+        {
+          "name": "助听器检查",
+          "timepoint_label": "30天随访",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "检查风噪程序（程序#4），工作正常。患者忘记使用了。"
+        }
+      ],
+      "counseling_points": [
+        "建议购买类似诊所的放大电话。",
+        "重新指导患者户外/园艺时使用程序#4。"
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧对称性轻度至中度渐进下降型感音神经性听力损失。安静环境下言语识别率良好（82-86%），但QuickSIN测试显示7 dB信噪比损失，表明背景噪声中存在明显困难。中耳功能正常。关节炎导致的灵活性问题是复杂因素。",
+  "counseling_points": [
+    "由于您的关节炎，我们需要选择易于操作的设备，可能配有遥控器进行音量调节。",
+    "您在背景噪声中的听力损失（信噪比损失）意味着您需要定向麦克风帮助您在桥牌俱乐部听清。",
+    "对于园艺，我们将优先考虑风噪抑制功能。",
+    "由于您喜欢看电视和交响乐，无线传输配件将非常有益。",
+    "现实期望：助听器会有帮助，但需要+7 dB信噪比改善才能让您在噪声中像正常听者一样听清。"
+  ],
+  "notes_for_actor": [
+    "扮演一位75岁的老年女性，通常很活跃（园艺、桥牌）但对交流限制感到沮丧。",
+    "手部表现出一定僵硬或精细动作困难以模拟提到的关节炎。",
+    "对尝试助听器持开放态度，但对操作小电池或按钮表示担忧。"
+  ]
+}

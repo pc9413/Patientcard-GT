@@ -1,0 +1,144 @@
+{
+  "case_id": "case_34",
+  "title": "脑卒中后右侧核间性眼肌麻痹",
+  "demographics": {
+    "age_years": 58,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我对自己的平衡感和无法快速转头或处理复杂视觉环境感到沮丧。我有时会感到房间逆时针旋转，而且在建筑工地使用电动工具有困难。",
+  "problem_summary": {
+    "onset": "11个月前右侧脑桥卒中后急性发病。",
+    "course": "初期严重症状（复视、恶心）改善，但失衡和视觉处理问题持续存在。",
+    "laterality": "双侧表现，伴右侧中枢病变（核间性眼肌麻痹）和左侧冷热试验减弱。",
+    "associated_symptoms": "头晕、复视（已减轻为轻微困难）、旋转感、快速眼球运动困难。",
+    "functional_impact": "无法充分执行建筑工作；使用机械/电动工具困难；任务需要集中注意力。",
+    "goals_motivation": "恢复工作和正常日常活动。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "眩晕和平衡实验室",
+      "history": {
+        "present_illness": "11个月前因右侧脑桥卒中入院，症状为失衡、头晕、复视、恶心和呕吐。卒中后1个月神经眼科诊断右侧核间性眼肌麻痹（INO）和斜视。卒中后2个月复视明显改善，但失衡持续。",
+        "otologic_history": "报告旋转感（逆时针）。快速眼球运动困难。",
+        "noise_exposure_history": "建筑工人（暗示噪声暴露，尽管病史中未明确详述）。",
+        "medical_psych_history": "高血压、胰岛素依赖型糖尿病、高脂血症。",
+        "prior_management": "急性护理康复；神经眼科随访。",
+        "patient_goals": "解决持续性失衡。"
+      },
+      "tests": [
+        {
+          "name": "cVEMP",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "双耳反应缺失。",
+          "numeric_results": {}
+        },
+        {
+          "name": "视频眼震电图（凝视）",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图34.1"],
+          "key_findings": "仅左眼（外展眼）在无固视向左凝视时存在4°/秒左向凝视眼震。",
+          "numeric_results": {
+            "眼震速度": "4度/秒（左眼，向左凝视，无固视）"
+          }
+        },
+        {
+          "name": "视频眼震电图（扫视）",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图34.2"],
+          "key_findings": "双眼扫视不协调，与右侧核间性眼肌麻痹一致。向左运动时右眼（内收眼）滞后。",
+          "numeric_results": {}
+        },
+        {
+          "name": "双温冷热试验",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图34.3"],
+          "key_findings": "左侧前庭反应明显减弱。灌注前无自发性眼震。",
+          "numeric_results": {
+            "左侧前庭反应减弱": "48%",
+            "方向优势": "4%（左向—无意义）",
+            "总眼球速度": "46度/秒",
+            "固视指数": "0.22"
+          }
+        },
+        {
+          "name": "计算机动态姿势描记",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "声场",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "结果正常。",
+          "numeric_results": {}
+        },
+        {
+          "name": "旋转椅",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "结果正常。",
+          "numeric_results": {}
+        },
+        {
+          "name": "平滑追踪",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "完整。",
+          "numeric_results": {}
+        },
+        {
+          "name": "视动性眼震",
+          "timepoint_label": "卒中后（11个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "在正常范围内。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "神经内科",
+      "history": {
+        "present_illness": "卒中后18个月随访。报告持续复视和失衡。有明显的卒中后抑郁和失眠。"
+      },
+      "tests": []
+    }
+  ],
+  "overall_audiologic_summary": "评估确定了与右侧脑桥卒中病史一致的中枢性前庭病变。主要发现包括持续性右侧核间性眼肌麻痹（INO），表现为双眼扫视不协调（右眼内收滞后）和左眼凝视诱发眼震。此外，冷热试验显示48%的左侧前庭反应减弱，可能代表周围性成分或中枢通路受累。双侧cVEMP缺失。",
+  "counseling_points": [
+    "您持续的失衡是由于眼睛之间的协调问题（INO）和左侧平衡系统的功能减退造成的。",
+    "右眼运动的'滞后'导致您快速转头时视觉失真，这解释了您使用电动工具和在繁忙环境中的困难。",
+    "尽可能继续体力活动，但在复杂视觉环境（如拥挤商店）中要非常小心。",
+    "行走或工作时，尽量慢慢转头，让眼睛能够有效协调追踪。"
+  ],
+  "notes_for_actor": [
+    "扮演一位对失去身体能力感到沮丧的建筑工人。",
+    "您现在没有明显的复视，但快速环顾四周时感觉'不对劲'。",
+    "提到使用电动工具感觉不安全，因为您必须太费力地集中注意力才能看清楚。"
+  ]
+}

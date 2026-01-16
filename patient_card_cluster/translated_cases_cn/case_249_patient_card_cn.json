@@ -1,0 +1,219 @@
+{
+  "case_id": "Case02_Chiari畸形伴耳鸣和听觉过敏",
+  "title": "Chiari畸形伴耳鸣和听觉过敏",
+  "demographics": {
+    "age_years": 53,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": "美国"
+  },
+  "chief_complaint": "我的耳鸣严重影响了我的生活质量，我无法忍受吸尘器或孩子尖叫等响亮的声音。",
+  "problem_summary": {
+    "onset": "Chiari畸形病史，2017年11月接受减压手术治疗；另有头部外伤、脑震荡、晕动症和癫痫病史。",
+    "course": "偏头痛发作期间耳鸣加重；尽管曾行鼓膜置管术，症状仍持续存在。",
+    "laterality": "双侧",
+    "associated_symptoms": "听觉过敏、耳部压迫感、头晕、偏头痛、癫痫发作。",
+    "functional_impact": "耳鸣严重程度10/10；声音不耐受9/10。严重影响注意力、睡眠和安静的休闲活动。",
+    "goals_motivation": "寻求缓解困扰性耳鸣和声音敏感。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2018-04-01",
+      "setting": "耳鼻喉科门诊",
+      "history": {
+        "present_illness": "患者在转诊至大学前前来进行听力学评估。",
+        "otologic_history": "曾因耳部压迫感行鼓膜置管术，自觉无效。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "Chiari畸形、偏头痛。",
+        "prior_management": "鼓膜置管术。",
+        "patient_goals": "评估。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图2.1"
+          ],
+          "key_findings": "右耳听敏度正常。左耳4000 Hz以下听力正常，6000和8000 Hz下降至轻度听力损失。",
+          "numeric_results": {
+            "右耳阈值": "标准频率10-15 dB HL",
+            "左耳阈值": "250-4k Hz为10-15 dB HL，6k-8k Hz下降至约30-40 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "图2.1"
+          ],
+          "key_findings": "双耳言语识别率优异。",
+          "numeric_results": {
+            "右耳言语识别阈": "15 dB",
+            "左耳言语识别阈": "15 dB",
+            "右耳言语识别率": "100%",
+            "左耳言语识别率": "100%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "图2.1"
+          ],
+          "key_findings": "中耳功能正常。",
+          "numeric_results": {
+            "类型": "A型（根据正常压力/顺应性值推断）",
+            "右耳压力": "5 daPa",
+            "左耳压力": "20 daPa"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "图2.1"
+          ],
+          "key_findings": "声反射存在。",
+          "numeric_results": {
+            "右耳同侧反射阈": "500 Hz: 80, 1000 Hz: 85, 2000 Hz: 90 dB HL",
+            "左耳同侧反射阈": "500 Hz: 85, 1000 Hz: 85, 2000 Hz: 95 dB HL",
+            "右耳对侧反射阈": "500 Hz: 90, 1000 Hz: 90, 2000 Hz: 95 dB HL",
+            "左耳对侧反射阈": "500 Hz: 90, 1000 Hz: 95, 2000 Hz: 95 dB HL"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2018-07-01",
+      "setting": "大学言语听力诊所",
+      "history": {
+        "present_illness": "患者在预约前几天发作数次癫痫。因癫痫和路程较远，由朋友陪同。",
+        "otologic_history": "见V1。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "癫痫/癫痫发作疾病活跃。",
+        "prior_management": "耳鼻喉科转诊。",
+        "patient_goals": "管理耳鸣和听觉过敏。"
+      },
+      "tests": [
+        {
+          "name": "自评量表",
+          "timepoint_label": "治疗前",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "得分表明日常活动能力和生活质量显著下降。",
+          "numeric_results": {
+            "耳鸣残疾量表得分": "80",
+            "耳鸣功能指数得分": "82%"
+          }
+        },
+        {
+          "name": "响度不适级（LDL/UCL）",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图2.2"
+          ],
+          "key_findings": "言语和纯音的响度耐受度均轻度下降。",
+          "numeric_results": {
+            "不适级范围": "500至4000 Hz为80-95 dB HL"
+          }
+        },
+        {
+          "name": "耳鸣评估",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "包括音调匹配、响度匹配、最小掩蔽和残余抑制。在残余抑制测试期间，患者出现部分性癫痫发作。",
+          "numeric_results": null
+        },
+        {
+          "name": "高频测听",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "图2.2"
+          ],
+          "key_findings": "测试频率至20000 Hz。获得高频阈值。",
+          "numeric_results": null
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图2.2"
+          ],
+          "key_findings": "双耳A型鼓室图，与中耳功能正常一致。",
+          "numeric_results": {
+            "右耳类型": "A型",
+            "右耳压力": "20 daPa",
+            "右耳容积": "1.5 ml",
+            "左耳类型": "A型",
+            "左耳压力": "25 daPa",
+            "左耳容积": "1.8 ml"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者右耳听敏度正常，左耳高频轻度感音神经性听力损失。双耳中耳功能正常。主要听力学问题是严重耳鸣（THI 80）和听觉过敏，表现为响度不适级降低（80-95 dB HL）和主观严重程度评分较高。",
+  "counseling_points": [
+    "我们建议使用'睡眠头带'式耳机进行声音治疗，它柔软且松散贴合，因为您无法耐受耳内设备。",
+    "脱敏练习可以帮助您随时间管理听觉过敏症状。",
+    "重要的是与您的神经科医生讨论测试期间的声音是否可能触发了癫痫发作。",
+    "耳鸣和听觉过敏可以通过系统的声音治疗和咨询方案（TRT）进行管理。"
+  ],
+  "notes_for_actor": [
+    "您有复杂的病史，包括Chiari畸形、偏头痛和癫痫。",
+    "您对耳朵内部/周围的触碰极其敏感（'任何东西放入耳朵'都无法忍受）。",
+    "在耳鸣评估（特别是残余抑制）期间，表现出部分性癫痫发作：丧失几秒钟的记忆，报告心跳加速、可听到的心跳声，以及'电流穿过血管'的感觉。",
+    "您由一位知道如何在癫痫发作时协助您的朋友陪同。",
+    "将您的耳鸣困扰程度评为灾难性的（生活质量影响10/10）。"
+  ]
+}

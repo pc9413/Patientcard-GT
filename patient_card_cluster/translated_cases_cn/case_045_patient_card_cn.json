@@ -1,0 +1,225 @@
+{
+  "case_id": "case45_辅助聆听技术_助听器的可行替代方案",
+  "title": "辅助聆听技术：助听器的可行替代方案",
+  "demographics": {
+    "age_years": 88,
+    "sex": "女性",
+    "primary_language": "英语",
+    "country_region": "美国俄勒冈州"
+  },
+  "chief_complaint": "过去两年我丢了三副助听器，不知道是怎么丢的。我女儿说我的电视声音太大，我最近还因为听错语音留言和银行发生了麻烦。",
+  "problem_summary": {
+    "onset": "渐进性",
+    "course": "进行性",
+    "laterality": "双侧",
+    "associated_symptoms": "打电话和看电视时理解言语困难；对聆听困难的描述模糊。",
+    "functional_impact": "因丢失设备而沮丧；社交活动仅限于家人探访和教堂活动；日常生活工具性活动依赖女儿。",
+    "goals_motivation": "希望改善看电视、打电话和在家对话的听力，但有丢失设备的历史。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2016-02-08",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者独自就诊。报告2年内丢失3副助听器（2副耳背式，1副受话器外置式）。不确定如何丢失。独居，生活方式'安静'。",
+        "otologic_history": "未提及耳部手术或感染的特定病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "存在认知状态担忧（描述模糊、重复说话、偏离话题）。发现视力和手部灵活性有限。",
+        "prior_management": "曾使用耳背式和受话器外置式助听器，均丢失。",
+        "patient_goals": "在不丢失设备的情况下改善听力。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图45.1"
+          ],
+          "key_findings": "双耳对称性渐进下降型轻度至重度感音神经性听力损失。",
+          "numeric_results": {
+            "右耳250Hz": "30 dB HL",
+            "右耳500Hz": "35 dB HL",
+            "右耳1000Hz": "40 dB HL",
+            "右耳2000Hz": "50 dB HL",
+            "右耳4000Hz": "70 dB HL",
+            "右耳8000Hz": "90 dB HL",
+            "左耳250Hz": "30 dB HL",
+            "左耳500Hz": "35 dB HL",
+            "左耳1000Hz": "40 dB HL",
+            "左耳2000Hz": "50 dB HL",
+            "左耳4000Hz": "75 dB HL",
+            "左耳8000Hz": "90 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图45.1"
+          ],
+          "key_findings": "言语识别阈与纯音平均听阈一致。双耳言语识别率优异（96%），表明在较大声级时识别言语的能力正常。",
+          "numeric_results": {
+            "右耳言语识别阈": "38 dB HL",
+            "左耳言语识别阈": "38 dB HL",
+            "右耳言语识别率": "80 dB HL时96%",
+            "左耳言语识别率": "75 dB HL时96%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图45.1"
+          ],
+          "key_findings": "双耳外耳道容积、中耳压力和静态声导纳正常（A型）。",
+          "numeric_results": {
+            "右耳容积": "1.4 mL",
+            "左耳容积": "1.3 mL",
+            "右耳压力": "10 daPa",
+            "左耳压力": "25 daPa"
+          }
+        },
+        {
+          "name": "自评量表",
+          "timepoint_label": "基线",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图45.2",
+            "图45.3"
+          ],
+          "key_findings": "老年听力障碍量表（HHIE）得分表明轻度感知障碍。改变特定情境目标量表（COSI）确定了具体需求。",
+          "numeric_results": {
+            "HHIE总分": "22",
+            "HHIE情感分": "8",
+            "HHIE社交分": "14",
+            "COSI优先级1": "在家对话 - 客厅与家人交流",
+            "COSI优先级2": "电话 - 与家人对话、陌生来电、语音留言",
+            "COSI优先级3": "电视 - 音量对他人太大"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2016-02-22",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "助听器验配随访。患者由女儿陪同。",
+        "otologic_history": "不适用",
+        "noise_exposure_history": "不适用",
+        "medical_psych_history": "观察到女儿不感兴趣且不参与。",
+        "prior_management": "决定尽管有丢失历史仍进行助听器试戴。",
+        "patient_goals": "验配带有固定装置的新设备。"
+      },
+      "tests": [
+        {
+          "name": "助听器验配",
+          "timepoint_label": "治疗",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "验配中等级别全耳道式（ITE）助听器。2.5mm通气孔。音量控制/程序按钮禁用。电感线圈设为自动。安装扣环和系绳夹以防丢失。真耳测量验证。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "2016-03-07",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "验配后2周随访。患者报告无明显帮助且佩戴不稳。助听器多次掉落，系绳断开。有4天找不到设备。",
+        "medical_psych_history": "女儿未协助母亲使用设备，称出于尊重其独立性的文化考量。",
+        "plan": "退回助听器。推荐辅助聆听技术（口袋式助听器、无线电视耳机、字幕电话）。"
+      },
+      "tests": [
+        {
+          "name": "设备检查与数据记录",
+          "timepoint_label": "治疗随访",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "设备未正确佩戴。使用了错误的电池型号（312）。使用时间极少。",
+          "numeric_results": {
+            "使用时间": "4小时",
+            "发现的电池": "312号",
+            "所需电池": "13号"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": "2016-03-21",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "推荐辅助聆听技术2周后随访。患者和女儿报告各方面均有改善。",
+        "outcome": "口袋式助听器改善了在家/教堂的对话。无线耳机改善了看电视体验。字幕电话改善了电话交流。"
+      },
+      "tests": [
+        {
+          "name": "COSI",
+          "timepoint_label": "治疗后（辅助聆听技术）",
+          "ear": "双耳",
+          "condition": "辅助设备",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图45.3"
+          ],
+          "key_findings": "所有确定的聆听情境均感知到改善。",
+          "numeric_results": {
+            "在家对话": "改善",
+            "电话": "改善",
+            "电视": "改善"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双耳对称性渐进下降型轻度至重度感音神经性听力损失，言语识别率优异（双耳96%）。尽管言语分辨潜力良好，但患者有显著的助听器丢失历史（2年内丢失3副）。自我评估（HHIE）显示轻度感知障碍，COSI确定了电视、电话和在家对话为优先需求。治疗重点是定制耳内式助听器配合物理固定系统（系绳）以解决丢失问题。",
+  "counseling_points": [
+    "我们为您选择了定制耳内式助听器，使其更易于操作和查看。",
+    "我在这些助听器上安装了特殊的夹子和系绳；每次佩戴时请将其夹在衣服上，以防丢失。",
+    "音量控制目前已关闭，您不需要调整它们。",
+    "我们今天会练习插入和取出助听器，建议您的女儿在旁观看，以便必要时提供帮助。"
+  ],
+  "notes_for_actor": [
+    "扮演一位88岁的老年女性，态度友善但描述模糊。",
+    "偶尔重复说话或偏离话题。",
+    "您对丢失助听器感到沮丧，但无法解释是如何或何时发生的。",
+    "您的女儿（如在场）应表现出不感兴趣和不参与，看手机或看向别处。"
+  ]
+}

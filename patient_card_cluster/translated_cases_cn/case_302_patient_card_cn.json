@@ -1,0 +1,167 @@
+{
+  "case_id": "case_22",
+  "title": "一位患者的两次听力学检查",
+  "demographics": {
+    "age_years": 27,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我有'敏感听力'，某些声音如咀嚼声或硬币碰撞声让我感到疼痛。我左侧听力也有困难，在背景噪声中理解言语有困难。",
+  "problem_summary": {
+    "onset": "童年（听力损失和厌声症）。",
+    "course": "长期存在；停药后近期出现头晕和厌声症加重。",
+    "laterality": "左耳听力损失；双侧声音敏感。",
+    "associated_symptoms": "厌声症（对轻声有强烈负面反应）、近期头晕、焦虑。",
+    "functional_impact": "将人安排在右侧以便听清；因声音敏感在公共场所不戴耳塞则回避。",
+    "goals_motivation": "寻求关于听力损失和敏感的第二意见；准备怀孕。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "前听力学门诊（约1年前）",
+      "history": {
+        "present_illness": "患者因听力损失和敏感寻求评估。",
+        "otologic_history": "报告自童年以来有听力损失病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "焦虑和强迫症病史。",
+        "prior_management": "诊断为不对称感音神经性听力损失；建议返回转诊医生处。",
+        "patient_goals": "评估。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线（前次）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图22.1"],
+          "key_findings": "报告为不对称感音神经性听力损失。右耳显示低频轻度损失上升至正常。左耳显示中度上升至轻度混合性听力损失（尽管前次医生解释为感音神经性听力损失）。缺少骨导掩蔽和换能器信息。",
+          "numeric_results": {
+            "右耳气导阈值": "250 Hz 25 dB HL，500 Hz 20 dB，高频改善至0-10 dB",
+            "左耳气导阈值": "250 Hz 40 dB HL，500 Hz 35 dB，2000 Hz上升至20 dB",
+            "左耳未掩蔽骨导": "10-15 dB HL（提示气骨导差，但前次报告中被忽略）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线（前次）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图22.1"],
+          "key_findings": "言语识别阈与纯音平均听阈一致。双耳言语识别率优异。",
+          "numeric_results": {
+            "右耳言语识别阈": "25 dB HL",
+            "左耳言语识别阈": "40 dB HL",
+            "右耳言语识别率": "60 dB HL时100%",
+            "左耳言语识别率": "70 dB HL时100%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线（前次）",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图22.1"],
+          "key_findings": "报告文本说'有峰'，但表格上未记录数据。声反射未记录。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "当前听力学门诊",
+      "history": {
+        "present_illness": "因交流困难和厌声症寻求第二意见。",
+        "otologic_history": "患者不知道有耳部病变史。兄弟有听力损失。",
+        "noise_exposure_history": "在公共场所不使用听力保护。",
+        "medical_psych_history": "最近停用焦虑/强迫症药物准备怀孕。",
+        "prior_management": "患者提到之前有助听器建议但未采纳。",
+        "patient_goals": "明确诊断和听敏度。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图22.2"],
+          "key_findings": "右耳听力正常（较V1明显改善）。左耳轻度传导性听力损失，2000 Hz有Carhart切迹。左耳存在明显气骨导差。",
+          "numeric_results": {
+            "右耳气导阈值": "各频率0-10 dB HL",
+            "左耳气导阈值": "平坦型约40 dB HL",
+            "左耳掩蔽骨导": "0-10 dB HL（耳蜗功能正常），2000 Hz切迹至25 dB HL",
+            "左耳气骨导差": "低/中频约30-40 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图22.2"],
+          "key_findings": "言语识别阈与纯音平均听阈一致。言语识别率仍然优异。",
+          "numeric_results": {
+            "右耳言语识别阈": "5 dB HL",
+            "左耳言语识别阈": "40 dB HL",
+            "右耳言语识别率": "65 dB HL时92%",
+            "左耳言语识别率": "75 dB HL时96%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图22.2"],
+          "key_findings": "双耳鼓膜活动度正常（A型）。",
+          "numeric_results": {
+            "右耳静态声导纳": "0.6 mL",
+            "左耳静态声导纳": "0.5 mL",
+            "右耳峰压": "-10 daPa",
+            "左耳峰压": "-5 daPa"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "500-4000 Hz双耳同侧和对侧声反射缺失（与左耳传导性病变一致）。",
+          "numeric_results": null
+        },
+        {
+          "name": "Weber音叉试验",
+          "timepoint_label": "当前",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "偏向左耳（512 Hz），证实传导成分。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者右耳听力正常，左耳轻度传导性听力损失。这与前次评估提示双侧受累和感音神经性病变形成对比。当前检测显示左耳有明显气骨导差、2000 Hz Carhart切迹和声反射缺失，与听骨链固定（耳硬化症）一致。",
+  "counseling_points": [
+    "您左耳的听力损失是'传导性'的，意味着声音被阻止到达内耳，可能是由于中耳小骨固定（耳硬化症）。",
+    "前次测试结果可能存在技术错误（掩蔽问题或耳机放置），使听力看起来比实际更差。",
+    "您双耳的内耳功能（神经性听力）实际上是正常的。",
+    "因为听力损失是传导性的，您可能适合药物或手术治疗，与之前告诉您的不同。"
+  ],
+  "notes_for_actor": [
+    "表现出对'敏感听力'（厌声症）的焦虑。",
+    "表达困惑，为什么前一位医生说您有神经损伤但这位可能说不同。",
+    "提到您停用了焦虑药物因为想要怀孕。"
+  ]
+}

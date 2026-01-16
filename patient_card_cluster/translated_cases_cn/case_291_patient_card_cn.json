@@ -1,0 +1,302 @@
+{
+  "case_id": "case_11",
+  "title": "听神经瘤的伽马刀治疗",
+  "demographics": {
+    "age_years": 51,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": "美国"
+  },
+  "chief_complaint": "我注意到听力损失已经好几年了，双耳有耳鸣。",
+  "problem_summary": {
+    "onset": "初次评估前数年。",
+    "course": "进行性，右耳尤为明显。",
+    "laterality": "最初双侧，变为不对称（右耳较差）。",
+    "associated_symptoms": "双侧耳鸣；后来出现轻度失衡。",
+    "functional_impact": "交流困难，需要放大设备。",
+    "goals_motivation": "因听力损失家族史促使评估。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2001-11-18",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告听力损失数年并有双侧耳鸣。",
+        "otologic_history": "母亲有听力损失。其他耳科病史阴性。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "未报告。",
+        "prior_management": "无。",
+        "patient_goals": "诊断性评估。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.1"],
+          "key_findings": "2000 Hz以下双侧轻中度感音神经性听力损失，3000-4000 Hz上升至轻度损失。高频不对称明显（右耳6-8 kHz较差）。",
+          "numeric_results": {
+            "右耳阈值": "6000 Hz中度损失，8000 Hz中重度损失。",
+            "左耳阈值": "6000 Hz轻度损失，8000 Hz轻度损失。"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.1"],
+          "key_findings": "言语识别阈与纯音一致。双耳言语识别率在正常范围内。",
+          "numeric_results": {
+            "右耳言语识别率": "70 dB HL时96%",
+            "左耳言语识别率": "70 dB HL时96%",
+            "右耳言语识别阈": "40 dB HL",
+            "左耳言语识别阈": "37 dB HL"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.1"],
+          "key_findings": "鼓室图正常（A型）。",
+          "numeric_results": {
+            "右耳压力": "0 daPa",
+            "左耳压力": "0 daPa"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "同侧和对侧反射阈在正常范围内。反射衰减阴性。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2005-11-05",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者3-4年后复诊，报告右耳听力进行性下降并有轻度失衡。无眩晕。",
+        "otologic_history": "近期报告鼻窦感染。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "未报告。",
+        "prior_management": "监测。",
+        "patient_goals": "因主观变化重新评估。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.2"],
+          "key_findings": "左耳稳定。右耳气导阈值明显下降。右耳250-1000 Hz存在轻度传导成分（15-20 dB）。",
+          "numeric_results": {
+            "右耳变化": "所有频率下降。",
+            "左耳阈值": "基本不变。"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.2"],
+          "key_findings": "左耳言语识别率正常。右耳言语识别率90 dB HL时轻度受损，100 dB HL时中度受损（回跌不显著）。",
+          "numeric_results": {
+            "右耳言语识别率": "90 dB HL时80%，100 dB HL时64%",
+            "左耳言语识别率": "80 dB HL时92%",
+            "右耳言语识别阈": "65 dB HL",
+            "左耳言语识别阈": "38 dB HL"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.2"],
+          "key_findings": "右耳负压（-140 daPa）可能导致低频气骨导差。左耳正常。",
+          "numeric_results": {
+            "右耳压力": "-140 daPa",
+            "左耳压力": "-5 daPa"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.2"],
+          "key_findings": "右耳500和2000 Hz对侧反射升高。右耳1000 Hz声反射衰减阳性。",
+          "numeric_results": {
+            "右耳衰减": "1000 Hz阳性"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2_5m",
+      "date": "2006-04-05",
+      "setting": "神经外科和听力学",
+      "history": {
+        "present_illness": "V2后5个月随访。患者选择等待并考虑方案。",
+        "otologic_history": "复查MRI。肿瘤略有增大。",
+        "prior_management": "观察等待。"
+      },
+      "tests": [
+        {
+          "name": "MRI",
+          "timepoint_label": "治疗前",
+          "ear": "右耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "肿瘤测量1.7 x 0.9 x 1.0 cm，较前略有增大。",
+          "numeric_results": {}
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "左耳不变。右耳500 Hz下降15 dB，6000 Hz下降35 dB，8000 Hz下降10 dB。",
+          "numeric_results": {
+            "右耳变化": "500 Hz下降15 dB，6000 Hz下降35 dB，8000 Hz下降10 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "治疗前",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "言语识别率下降至90 dB HL时56%，100 dB HL时上升至70%。",
+          "numeric_results": {
+            "右耳言语识别率": "90 dB HL时56%，100 dB HL时70%"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V_PostGK_7m",
+      "date": "2006-12-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "伽马刀治疗后7个月随访。",
+        "otologic_history": "前次就诊约2周后接受伽马刀治疗。",
+        "prior_management": "伽马刀放射外科治疗。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "治疗后（7个月）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "左耳稳定。右耳进一步下降：250 Hz下降10 dB；1000、3000、4000、8000 Hz下降15 dB；2000 Hz下降25 dB。",
+          "numeric_results": {
+            "右耳变化": "各频率下降10-25 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "治疗后（7个月）",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "言语识别率仍为中度受损（64%）。",
+          "numeric_results": {
+            "右耳言语识别率": "64%"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "治疗后（7个月）",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "右耳所有同侧和对侧声反射阈现已缺失。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "2011-03-24",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "伽马刀治疗后6年随访。",
+        "otologic_history": "V2后诊断右侧听神经瘤（前庭神经鞘瘤）。V2后约5个月接受伽马刀放射外科治疗。连续MRI显示肿瘤稳定。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "未报告。",
+        "prior_management": "伽马刀放疗。最初验配左耳耳背式助听器。后来验配BiCROS系统。",
+        "patient_goals": "治疗后监测。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "治疗后（6年）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.3"],
+          "key_findings": "右耳进展为重度至极重度感音神经性听力损失。左耳阈值保持稳定。",
+          "numeric_results": {
+            "右耳阈值": "重度至极重度（如250Hz约70dB，1kHz约85dB）",
+            "左耳阈值": "相对基线稳定"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "治疗后（6年）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图11.3"],
+          "key_findings": "右耳言语识别率很差。左耳言语识别率轻度受损。",
+          "numeric_results": {
+            "右耳言语识别率": "95 dB HL时18%",
+            "左耳言语识别率": "85 dB HL时84%",
+            "右耳言语识别阈": "88 dB HL",
+            "左耳言语识别阈": "48 dB HL"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者最初表现为双侧轻中度高频感音神经性听力损失。在10年期间，左耳保持稳定，而右耳显示明显的进行性损失，在前庭神经鞘瘤伽马刀治疗后最终进展为重度至极重度。右耳言语识别率从正常（96%）恶化至很差（18%），与蜗后病变一致。",
+  "counseling_points": [
+    "MRI证实您右耳听神经上有一个小的听神经瘤，这解释了双耳听力的差异。",
+    "伽马刀放疗稳定了肿瘤生长，但通常会发生的是，该侧听力继续下降。",
+    "因为您的右耳已经无法清楚地理解言语，该侧的标准助听器将没有帮助。",
+    "我们推荐BiCROS系统：右耳的麦克风将无线发送声音到较好的左耳的助听器，帮助您听到差耳侧的人说话。"
+  ],
+  "notes_for_actor": [
+    "扮演一位最初对不对称不太担心但随着右耳恶化变得担忧的患者。",
+    "在最后一次就诊时，表达对右侧听力的沮丧，但如果被问到当前管理方案，对BiCROS解决方案表示满意。",
+    "仅在第二次就诊（V2）时报告失衡。"
+  ]
+}

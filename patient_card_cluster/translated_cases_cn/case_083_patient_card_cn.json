@@ -1,0 +1,153 @@
+{
+  "case_id": "case_5_9",
+  "title": "脑干受累：右椎动脉动脉瘤",
+  "demographics": {
+    "age_years": 48,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "患者报告9个月来右侧面部感觉下降和右耳听力进行性下降。他还描述了周期性头晕、动作笨拙和严重头痛，尽管他倾向于淡化这些症状的严重性。",
+  "problem_summary": {
+    "onset": "就诊前9个月。",
+    "course": "面部感觉和听力进行性恶化；就诊前2个月出现头晕和共济失调。",
+    "laterality": "右侧",
+    "associated_symptoms": "右侧面部麻木、共济失调/动作笨拙、严重枕部头痛、侧视时复视。",
+    "functional_impact": "严重；尽管患者淡化症状，其妻子报告症状相当严重。",
+    "goals_motivation": "因疑似右侧桥小脑角肿瘤转诊评估。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊/医疗中心",
+      "history": {
+        "present_illness": "48岁男性，因疑似右侧桥小脑角肿瘤转诊。9个月来右侧面部感觉和听力进行性下降。2个月前出现周期性头晕（共济失调性）、动作笨拙、枕部头痛和侧视时复视。",
+        "otologic_history": "右耳听力进行性下降。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "淡化症状。",
+        "prior_management": "转诊评估。",
+        "patient_goals": "诊断和治疗症状。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-30"
+          ],
+          "key_findings": "左耳阈值在正常范围内。右耳低频重度听力损失，高频恢复正常。阈值极难获得；升序法结果差/变异大，而降序法敏感。报告的阈值为平均值。",
+          "numeric_results": {
+            "左耳气导阈值_dBHL": "250Hz: 10, 500Hz: 5, 1000Hz: 5, 2000Hz: 0, 4000Hz: 10, 8000Hz: 20",
+            "右耳气导阈值_dBHL": "250Hz: 80, 500Hz: 50, 1000Hz: 30, 2000Hz: 20, 4000Hz: 10, 8000Hz: 20"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-30"
+          ],
+          "key_findings": "右耳言语识别率极差。",
+          "numeric_results": {
+            "右耳言语识别率": "+20 dB时8%，+30 dB时4%"
+          }
+        },
+        {
+          "name": "Bekesy测听",
+          "timepoint_label": "基线",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "因常规测试困难进行扫频Bekesy测试。200-300 Hz和4500-8000 Hz脉冲音与连续音相似。在中频，连续音阈值比脉冲音差60-65 dB（明显的异常适应）。幅度波动大。",
+          "numeric_results": null
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳鼓室图正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "右耳（刺激侧）500-4000 Hz对侧声反射未引出。左耳（刺激侧）500、1000、2000 Hz可引出（500/1000升高）,4000 Hz未引出。",
+          "numeric_results": null
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-31"
+          ],
+          "key_findings": "双耳异常。左耳：I、II、III波正常；IV-V波群变形/不可辨认。右耳：I、II波正常；II波后无明显波形。",
+          "numeric_results": {
+            "左耳潜伏期": "I波: 1.7 msec, II波: 2.8 msec, III波: 3.8 msec",
+            "右耳潜伏期": "I波: 1.8 msec, II波: 3.0 msec"
+          }
+        },
+        {
+          "name": "影像学（CT/动脉造影）",
+          "timepoint_label": "基线",
+          "ear": "不适用",
+          "condition": "不适用",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-29",
+            "图5-32"
+          ],
+          "key_findings": "CT显示大型（5-6 cm）轴外血管病变。动脉造影证实起源于右椎动脉的大型动脉瘤，将脑桥、基底动脉和第四脑室明显推向左侧。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为压迫脑干的大型右椎动脉动脉瘤。听力学表现为右耳低频感音神经性听力损失，言语识别率极差（与纯音不成比例），以及明显的音衰（Bekesy连续音与脉冲音差异）。ABR结果提示脑干受累，右耳II波后波形缺失，左耳晚期波形变形。升序纯音阈值追踪困难提示信号识别所需的注意机制受损。",
+  "counseling_points": [
+    "解释听力损失/头晕与已确定的血管病变之间的关联。",
+    "讨论听力损失的'蜗后'性质，解释为什么尽管高频听敏度部分保留，言语清晰度仍然很差。",
+    "回顾测试困难（升序与降序）作为中枢病变的生理表现。",
+    "将动脉瘤的治疗转诊给神经外科/神经内科。"
+  ],
+  "notes_for_actor": [
+    "与临床医生交流时应淡化您的症状，表现得好像它们不是什么大事，尽管您的病史表明问题严重（共济失调、复视）。",
+    "您右耳很难听到低频声音。",
+    "在听力测试中，当声音从响亮开始变轻时，您发现比从轻柔开始变响更容易听到。"
+  ]
+}

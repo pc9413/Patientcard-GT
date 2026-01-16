@@ -1,0 +1,98 @@
+{
+  "case_id": "case_5_21",
+  "title": "伽马刀放疗后不对称性听力损失的随访",
+  "demographics": {
+    "age_years": 76,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我是来做随访检查，看看我的听力是否有变化。我戴助听器效果很好，即使在坐大巴旅行时也是如此。",
+  "problem_summary": {
+    "onset": "病程较长；2002年接受过治疗。",
+    "course": "稳定；自2012年上次检测以来无变化。",
+    "laterality": "不对称（右耳较差）。",
+    "associated_symptoms": "右侧前庭神经鞘瘤病史，曾接受伽马刀放疗。",
+    "functional_impact": "患者报告目前使用放大设备（BiCROS）效果很好。",
+    "goals_motivation": "监测听敏度的稳定性。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2015-02-17",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者前来进行常规随访。有不对称性听力损失病史，源于2002年因右侧前庭神经鞘瘤接受伽马刀放疗后。",
+        "otologic_history": "右侧前庭神经鞘瘤（2002年治疗）。上次听力测试是2012年。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "未报告。",
+        "prior_management": "目前使用左侧BiCROS放大系统（左耳佩戴助听器，右耳佩戴发射器）。",
+        "patient_goals": "监测听力稳定性。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.21"
+          ],
+          "key_findings": "右耳：轻度下降至中度感音神经性听力损失（250-500 Hz），下降/上升至重度/中重度（750-3000 Hz），下降至重度（4000-8000 Hz）。左耳：正常（250-500 Hz），下降至轻微/轻度感音神经性听力损失（1000-4000 Hz），下降至中重度（6000-8000 Hz）。",
+          "numeric_results": {
+            "右耳纯音平均听阈": "67 dB HL",
+            "左耳纯音平均听阈": "27 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.21"
+          ],
+          "key_findings": "右耳言语测试未进行（DNT）。左耳言语识别阈与纯音平均听阈一致；言语识别率显示言语识别能力正常。",
+          "numeric_results": {
+            "右耳言语识别阈": "未测",
+            "右耳言语识别率": "未测",
+            "左耳言语识别阈": "30 dB HL",
+            "左耳言语识别率": "70 dB HL时96%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "本次就诊未进行声导抗测试。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为稳定的不对称性感音神经性听力损失。右耳呈重度听力损失（纯音平均听阈67 dB HL）且无可测量的言语识别能力，与前庭神经鞘瘤治疗史相符。左耳显示低频听力正常，高频呈下降型感音神经性听力损失，言语识别率优异（96%）。检测结果与2012年相比无变化。",
+  "counseling_points": [
+    "您的听力自2012年上次测试以来保持稳定。",
+    "BiCROS助听器系统是适合您这种听力损失类型的选择，我很高兴听到它效果很好，即使在旅途中也是如此。",
+    "我们将为您安排年度听力测试，继续监测您的听敏度。",
+    "请按时到耳鼻喉专科医生处随访。"
+  ],
+  "notes_for_actor": [
+    "扮演一位对自己的听力损失已经习惯、使用设备管理良好的满意患者。",
+    "强调您经常乘坐大巴旅行，助听器在那种嘈杂环境中效果很好。",
+    "您并不焦虑；这只是一次常规检查。"
+  ]
+}

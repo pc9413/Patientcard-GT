@@ -1,0 +1,204 @@
+{
+  "case_id": "case_13",
+  "title": "听神经疾病：结构与功能",
+  "demographics": {
+    "age_years": 34,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "两周前我注意到右耳突然轻度听力下降，伴有持续耳鸣和右耳上方麻木。",
+  "problem_summary": {
+    "onset": "评估前2周突然发病；3年前有过短暂发作。",
+    "course": "2周前发病以来持续存在。",
+    "laterality": "右耳症状。",
+    "associated_symptoms": "持续耳鸣，右耳廓（耳轮）麻木。否认头晕、耳痛或耳胀。",
+    "functional_impact": "报告轻度听力损失。",
+    "goals_motivation": "因持续突发症状寻求评估。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告2周前右耳突发轻度听力损失，伴有轻微持续耳鸣和右耳廓麻木。症状持续存在。",
+        "otologic_history": "3年前轻度头部外伤后曾有右耳耳鸣和右耳轮麻木，后逐渐缓解。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "本次检查的MRI后诊断为2型神经纤维瘤病（NF2）。",
+        "prior_management": "因持续症状转诊进行听力学评估。",
+        "patient_goals": "诊断和管理。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.1"],
+          "key_findings": "左耳听敏度在正常范围内（所有阈值≤15 dB HL）。右耳显示轻度中高频感音神经性听力损失。",
+          "numeric_results": {
+            "左耳阈值": "各频率≤15 dB HL",
+            "右耳构型": "轻度中高频感音神经性听力损失"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.1"],
+          "key_findings": "言语识别率明显不对称。左耳优异。右耳显示明显回跌（强度增加时得分恶化），与蜗后病变一致。",
+          "numeric_results": {
+            "左耳言语识别率": "80 dB HL时96%",
+            "右耳言语识别率最大值": "60 dB HL时96%",
+            "右耳高强度言语识别率": "80 dB HL时56%",
+            "回跌指数": "0.42（下降40%）"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.1"],
+          "key_findings": "双耳中耳功能正常。",
+          "numeric_results": {
+            "鼓室图类型": "双耳A型",
+            "静态声导纳": "正常",
+            "外耳道容积": "正常"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "模式与右耳传入通路障碍一致。右耳刺激时声反射缺失（对侧和同侧）。左耳刺激时声反射存在/正常。",
+          "numeric_results": {
+            "右耳刺激反射": "缺失（同侧和对侧）",
+            "左耳刺激反射": "正常（同侧和对侧）"
+          }
+        },
+        {
+          "name": "耳声发射（OAE）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "瞬态诱发耳声发射显示双耳发射幅度和重复性正常且对称，尽管听力阈值不对称。这提示耳蜗功能完整，病变为蜗后性。",
+          "numeric_results": null
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "右耳严重异常（仅可记录到I波）。左耳尽管行为听力正常，波间潜伏期也延长异常。",
+          "numeric_results": {
+            "右耳ABR": "80 dB nHL仅存在I波；I波后无其他波峰。",
+            "左耳I-V波间期": "4.8 msec（延长>3个标准差）"
+          }
+        },
+        {
+          "name": "MRI",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.2"],
+          "key_findings": "双侧前庭神经鞘瘤（听神经瘤）和其他颅内肿瘤，证实2型神经纤维瘤病（NF2）。",
+          "numeric_results": {
+            "右侧肿瘤大小": "2 cm（桥小脑角延伸至内听道）",
+            "左侧肿瘤大小": "2.5 cm（桥小脑角）",
+            "其他发现": "嗅沟脑膜瘤和颈静脉球瘤"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "初次就诊后5年",
+      "setting": "听力学门诊",
+      "history": {
+        "interval_history": "患者5年后39岁时复诊。此前决定放弃双侧前庭神经鞘瘤的手术治疗。",
+        "present_illness": "双耳听敏度明显下降。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "5年随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.3"],
+          "key_findings": "左耳：中频中度感音神经性听力损失。右耳：高频中重度感音神经性听力损失。",
+          "numeric_results": {
+            "左耳构型": "中频中度感音神经性听力损失",
+            "右耳构型": "高频中重度感音神经性听力损失"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "5年随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.3"],
+          "key_findings": "左耳言语识别率与耳蜗性损失一致。右耳言语识别率与程度不成比例地差（蜗后性）。",
+          "numeric_results": {
+            "左耳言语识别率": "80 dB HL时70%",
+            "右耳言语识别率": "所有强度0%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "5年随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.3"],
+          "key_findings": "双耳中耳功能正常。",
+          "numeric_results": {
+            "鼓室图类型": "双耳A型"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "5年随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图13.3"],
+          "key_findings": "右耳刺激：反射缺失。左耳刺激：对侧（右耳探头）存在；同侧（左耳探头）缺失（提示左侧面神经受累）。",
+          "numeric_results": {
+            "左耳对侧反射": "存在/正常",
+            "左耳同侧反射": "缺失",
+            "右耳刺激反射": "缺失"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为右耳轻度感音神经性听力损失，左耳听敏度正常。然而，诊断性检测显示双侧蜗后病变，与2型神经纤维瘤病（NF2）一致。右耳表现出典型的蜗后征象，包括明显的言语识别率回跌、右耳刺激时声反射缺失以及ABR严重异常。左耳尽管阈值和言语得分正常，但因桥小脑角大肿瘤导致ABR潜伏期异常。",
+  "counseling_points": [
+    "您的听力测试和MRI证实诊断为2型神经纤维瘤病（NF2），双侧听神经上都有肿瘤。",
+    "右耳的听力损失和'回跌'（大声言语更难理解）是由肿瘤影响神经清晰传输声音的能力造成的。",
+    "虽然您的左耳目前听力良好，但ABR测试和MRI显示那里也存在肿瘤，需要密切监测。",
+    "考虑到肿瘤的大小和位置，目前建议监测而非立即手术，但密切随访是必要的。"
+  ],
+  "notes_for_actor": [
+    "扮演一位34岁男性，对右耳突然变化感到担忧。",
+    "强调外耳（耳廓）麻木作为特定症状。",
+    "您3年前撞到头后有过类似感觉，但那次好了，所以您可能困惑为什么没有外伤又复发了。",
+    "您没有头晕或眩晕。"
+  ]
+}

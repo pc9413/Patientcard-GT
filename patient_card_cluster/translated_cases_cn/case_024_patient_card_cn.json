@@ -1,0 +1,207 @@
+{
+  "case_id": "case24_中枢与周围前庭功能损害",
+  "title": "中枢与周围前庭功能损害",
+  "demographics": {
+    "age_years": 64,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "当我改变头部位置时会头晕，比如抬头或弯腰。我的脚步不稳已经很长时间了，但在过去6年里走路变得更差。",
+  "problem_summary": {
+    "onset": "步态障碍存在25年，6年前明显加重。6年前曾有一次持续2天的严重眩晕发作。",
+    "course": "进行性不稳；发作性位置性眩晕间歇出现。",
+    "laterality": "双侧听力损失；左侧前庭功能减退。",
+    "associated_symptoms": "恶心、头昏、体位改变时真性眩晕、断续性语言、焦虑、抑郁。",
+    "functional_impact": "明显的步态障碍和平衡失调。",
+    "goals_motivation": "寻求关于诊断和治疗的第二意见。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2016-02-23",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告间歇性发作性位置性眩晕和持续性步态不稳。描述两种类型的头晕：1）体位改变时恶心/眩晕，2）行走/站立时不稳加重。",
+        "otologic_history": "28年前诊断为'梅尼埃病'（可能为误诊）。6年前有一次持续2天的严重眩晕发作。报告双耳听力损失在10年内缓慢进展。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "抑郁症、不宁腿综合征。25年来每周末中度饮酒（12杯）。",
+        "prior_management": "低盐饮食、利尿剂、普拉克索。",
+        "patient_goals": "寻求第二意见。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图24.1"
+          ],
+          "key_findings": "双耳250-2000 Hz轻度感音神经性听力损失，3000-6000 Hz恢复正常。左耳8000 Hz轻度感音神经性听力损失。",
+          "numeric_results": {
+            "右耳气导阈值": "250-2000 Hz：约30-35 dB HL范围；4000-8000 Hz：<20 dB HL",
+            "左耳气导阈值": "250-2000 Hz：约30-40 dB HL范围；3000-6000 Hz：<20 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图24.1"
+          ],
+          "key_findings": "言语接受和识别能力正常。",
+          "numeric_results": {
+            "右耳言语识别阈": "20 dB HL",
+            "左耳言语识别阈": "20 dB HL",
+            "右耳言语识别率": "90%",
+            "左耳言语识别率": "100%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图24.1"
+          ],
+          "key_findings": "中耳压力和声顺值正常。",
+          "numeric_results": {
+            "类型": "A型（双侧）",
+            "右耳外耳道容积": "0.92 mL",
+            "左耳外耳道容积": "1.15 mL",
+            "右耳峰压": "16 daPa",
+            "左耳峰压": "-39 daPa"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳同侧声反射在正常感觉级引出。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "前庭及专科评估",
+      "history": {
+        "present_illness": "初次听力检查后安排前庭测试和专科会诊随访。",
+        "otologic_history": "耳科医师指出症状与梅尼埃病不符。曾考虑偏头痛性眩晕，但不符合诊断标准。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "医院焦虑抑郁量表（HADS）焦虑和抑郁阳性。",
+        "prior_management": null,
+        "patient_goals": null
+      },
+      "tests": [
+        {
+          "name": "视频眼震电图（VNG）",
+          "timepoint_label": "评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图24.2",
+            "图24.3"
+          ],
+          "key_findings": "正前方注视时持续性下跳性眼震（DBN），向侧方/向下注视时加重。水平回跳性眼震。平滑追踪异常（扫视侵入、增益降低）。视动性眼震增益降低。",
+          "numeric_results": {
+            "冷热试验总反应": "35度/秒",
+            "单侧减弱": "49%左侧（异常>25%）",
+            "方向优势": "49%右侧（异常>35%）"
+          }
+        },
+        {
+          "name": "转椅测试",
+          "timepoint_label": "评估",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "低频相位超前异常。前庭眼反射（VOR）抑制异常。增益和对称性正常。",
+          "numeric_results": {
+            "相位超前": "0.01和0.02 Hz异常",
+            "VOR抑制": "0.04和0.08 Hz异常"
+          }
+        },
+        {
+          "name": "颈肌前庭诱发肌源性电位（cVEMP）",
+          "timepoint_label": "评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳N1-P1潜伏期和振幅正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "神经眼科检查",
+          "timepoint_label": "会诊",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "确认有视觉和无视觉条件下的下跳性眼震。Daroff征阳性。轻度断续性语言（共济失调性构音障碍）。",
+          "numeric_results": null
+        },
+        {
+          "name": "脑部MRI",
+          "timepoint_label": "影像学",
+          "ear": null,
+          "condition": "平扫+增强",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "轻度弥漫性小脑和大脑萎缩。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双耳轻度低频感音神经性听力损失，言语识别率优异。前庭评估显示'双重损害'病理：周围性左侧前庭功能减退（可能源于既往前庭神经炎）和中枢前庭功能损害，特征为下跳性眼震、追踪异常和VOR抑制失败。中枢表现与MRI证实的小脑萎缩相关，可能与长期饮酒有关，这抑制了对周围损害的代偿。",
+  "counseling_points": [
+    "您的听力检测显示低频有轻度听力损失，但您理解言语的能力仍然很好。",
+    "您的头晕有两个原因：左侧内耳的功能减退（可能源于6年前那次严重发作）和大脑平衡中枢（小脑）的处理问题。",
+    "您大脑的'处理'部分难以代偿内耳的功能减退，这就是您仍然感到不稳的原因。",
+    "MRI显示小脑有些萎缩，这通常与长期饮酒有关。减少或停止饮酒对于防止进一步损害至关重要。",
+    "由于您的不稳定性，预防跌倒和家中安全是非常重要的优先事项。"
+  ],
+  "notes_for_actor": [
+    "表现出轻微的言语异常：'断续性语言'，在音节或单词之间略有停顿。",
+    "站立或行走时应表现出不稳，但坐着时可以舒适。",
+    "对饮酒情况（每周末12杯）要诚实，但在接受咨询之前可能认为这是'正常的'或'适度的'。",
+    "您对平衡越来越差感到沮丧，尽管之前看过其他医生。"
+  ]
+}

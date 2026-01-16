@@ -1,0 +1,233 @@
+{
+  "case_id": "case_5",
+  "title": "成人患者的听觉和前庭神经病变",
+  "demographics": {
+    "age_years": 32,
+    "sex": "女性",
+    "primary_language": "英语",
+    "country_region": "美国"
+  },
+  "chief_complaint": "大约五个月前我双耳突然失聪，而且有持续的耳鸣。我还感到头晕、失去平衡，有时视物模糊，面部、手和脚有刺痛感。",
+  "problem_summary": {
+    "onset": "评估前5个月突然发病。",
+    "course": "波动性听力损失；症状始于压力生活事件期间的'情绪崩溃'。",
+    "laterality": "双侧",
+    "associated_symptoms": "耳鸣、头晕、失衡、视物模糊（振动幻视）、间歇性面部和四肢刺痛/麻木。有焦虑和抑郁病史。",
+    "functional_impact": "言语理解明显困难；全身失衡和不稳。",
+    "goals_motivation": "寻求听力损失和平衡问题的诊断和管理。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "5个月双侧突发性听力损失和耳鸣病史。患者报告此次发病前听力和平衡正常。",
+        "otologic_history": "无噪声暴露、耳部手术或外伤史。无已知听力损失家族史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "焦虑、抑郁、吸烟（每天1包）。因同时存在的麻木/刺痛寻求神经耳科会诊。",
+        "prior_management": "未报告。",
+        "patient_goals": "诊断听力和平衡症状。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图5.1a"],
+          "key_findings": "双侧不对称感音神经性听力损失，可靠性差。低频听力损失，高频阈值较好（反向斜坡型）。纯音平均听阈与言语识别阈明显不一致。",
+          "numeric_results": {
+            "右耳纯音平均听阈": "62 dB HL",
+            "左耳纯音平均听阈": "45 dB HL",
+            "右耳构型": "250 Hz中重度感音神经性听力损失，8000 Hz上升至轻度损失",
+            "左耳构型": "250 Hz中度感音神经性听力损失，8000 Hz上升至正常范围"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "言语识别阈明显优于纯音平均听阈（功能性/非器质性模式或神经不同步）。言语识别率与纯音阈值相比异常差。",
+          "numeric_results": {
+            "右耳言语识别阈": "35 dB HL",
+            "左耳言语识别阈": "30 dB HL",
+            "右耳言语识别率": "105 dB HL时12%",
+            "左耳言语识别率": "90 dB HL时52%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "与中耳功能正常一致。",
+          "numeric_results": {}
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "双耳同侧和对侧声反射阈均缺失。",
+          "numeric_results": {}
+        },
+        {
+          "name": "耳声发射（DPOAEs）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图5.2"],
+          "key_findings": "尽管行为阈值为'中重度'，双耳仍存在强健的DPOAEs。这保留了外毛细胞功能，与声反射缺失形成对比。",
+          "numeric_results": {
+            "范围": "双耳750至8000 Hz存在"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "专科诊断",
+      "history": {
+        "present_illness": "由于听力学结果不一致（纯音平均听阈、言语识别阈和耳声发射不匹配）以及头晕报告，建议进行后续检测。",
+        "otologic_history": "既往检查结果提示听觉神经病谱系障碍（ANSD）。",
+        "noise_exposure_history": "不适用",
+        "medical_psych_history": "持续头晕和失衡。",
+        "prior_management": "转诊行ABR和前庭功能检测。",
+        "patient_goals": "明确诊断。"
+      },
+      "tests": [
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "诊断",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图5.3"],
+          "key_findings": "高强度下无可重复的神经反应。耳蜗微音电位（CM）存在且随极性反转，证实外毛细胞功能正常和神经不同步，与ANSD一致。",
+          "numeric_results": {
+            "神经反应": "85 dB nHL时缺失",
+            "耳蜗微音电位": "双耳存在，随极性反转"
+          }
+        },
+        {
+          "name": "前庭功能检测（VNG/冷热试验）",
+          "timepoint_label": "诊断",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "眼球运动正常。双侧冷热试验反应异常，提示周围性前庭功能减退。",
+          "numeric_results": {
+            "冷热试验总反应": "13度/秒（明显降低，<30度/秒为异常）"
+          }
+        },
+        {
+          "name": "旋转椅（SHA）",
+          "timepoint_label": "诊断",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "多个频率的前庭眼反射（VOR）增益异常降低。",
+          "numeric_results": {}
+        },
+        {
+          "name": "前庭诱发肌源性电位（cVEMP和oVEMP）",
+          "timepoint_label": "诊断",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "双侧缺失，提示上前庭神经和下前庭神经分支均有功能障碍。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "初次就诊后3个月",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "听力损失波动的随访监测。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "初次就诊后3个月",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["图像"],
+          "figure_refs": ["图5.1b"],
+          "key_findings": "显示听力损失的波动性质。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": "初次就诊后5个月",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "听力损失波动的随访监测。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "初次就诊后5个月",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["图像"],
+          "figure_refs": ["图5.1c"],
+          "key_findings": "显示听力损失的波动性质。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V5",
+      "date": "初次就诊后14个月",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "听力损失波动的随访监测。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "初次就诊后14个月",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["图像"],
+          "figure_refs": ["图5.1d"],
+          "key_findings": "显示听力损失的波动性质。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者呈现典型的听觉神经病谱系障碍（ANSD）和并发前庭神经病变的特征。行为测听显示波动性低频感音神经性听力损失，言语识别率极差，与纯音阈值不成比例。客观检查证实诊断：耳声发射和耳蜗微音电位保留（表明外毛细胞功能正常），而ABR神经成分和声反射缺失（表明神经不同步）。前庭检测显示双侧周围性前庭功能减退，影响上前庭神经和下前庭神经。",
+  "counseling_points": [
+    "您的测试结果显示一种称为听觉神经病谱系障碍（ANSD）的情况。这意味着您的内耳器官功能正常，但与听神经的连接未同步发放。",
+    "这解释了为什么您能听到声音（纯音），但理解言语非常困难。",
+    "您双耳的平衡神经也有功能减退，这解释了您的不稳和头晕。",
+    "因为这涉及听觉和平衡神经，我们需要调查潜在原因。我们将您转诊至神经科和遗传咨询。",
+    "传统助听器可能无法提供足够的清晰度。我们将评估您是否适合人工耳蜗植入，它通常可以绕过受损的神经区域。",
+    "建议进行前庭康复治疗（VRT）以帮助您的大脑补偿平衡功能减退。"
+  ],
+  "notes_for_actor": [
+    "表现出明显的言语理解困难，即使说话者很大声。声音听起来'模糊'而不仅仅是安静。",
+    "您对这些症状的突然发作感到焦虑和痛苦。",
+    "进行纯音测听时，按键反应不一致（可靠性差）。",
+    "描述您的头晕不是旋转性眩晕，而是持续感觉失去平衡、不稳，或行走时感觉世界在晃动（振动幻视）。"
+  ]
+}

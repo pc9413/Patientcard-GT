@@ -1,0 +1,169 @@
+{
+  "case_id": "case_7_4",
+  "title": "右额叶脓肿与中枢听觉缺陷",
+  "demographics": {
+    "age_years": 59,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我左耳听力下降。",
+  "problem_summary": {
+    "onset": "开颅术后右额叶脓肿形成后急性起病。",
+    "course": "症状随脓肿快速出现，抗生素治疗3个月后完全消退。",
+    "laterality": "患者报告左耳困难；检测显示左侧和双侧中枢缺陷。",
+    "associated_symptoms": "自发性蛛网膜下腔出血和动脉瘤修复病史。",
+    "functional_impact": "尽管安静环境下言语识别保留，左耳言语处理仍有明显困难。",
+    "goals_motivation": "在脑脓肿治疗期间监测听觉功能。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊（住院/急性期）",
+      "history": {
+        "present_illness": "患者为59岁职业女性，最初因前交通动脉动脉瘤继发的自发性蛛网膜下腔出血住院。手术夹闭（右额开颅术）后，出现大型右额叶脓肿。",
+        "otologic_history": "患者特别诉左耳听力下降。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "右额开颅术；右侧近端大脑前动脉闭塞；目前右额叶脓肿接受抗生素治疗。",
+        "prior_management": "神经外科要求在抗生素治疗开始时和消退后进行测试。",
+        "patient_goals": "评估听力下降主诉。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "治疗前（脓肿活动期）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图7-23"
+          ],
+          "key_findings": "双耳轻度听力损失。阈值一般在20-35 dB HL范围内。",
+          "numeric_results": {
+            "右耳阈值": "250-8kHz: ~20-35 dB HL",
+            "左耳阈值": "250-8kHz: ~20-35 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "治疗前（脓肿活动期）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图7-23"
+          ],
+          "key_findings": "双耳言语识别率优异，与患者诉明显左耳困难不一致。",
+          "numeric_results": {
+            "右耳言语识别率": "100%",
+            "左耳言语识别率": "96%"
+          }
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "治疗前（脓肿活动期）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图7-24"
+          ],
+          "key_findings": "中枢听觉处理测试组合。双耳分听测试和滤波言语测试显示明显的左耳缺陷。频率模式测试显示双侧缺陷。",
+          "numeric_results": {
+            "SSW_左耳": "~20%",
+            "SSW_右耳": "~95%",
+            "双耳数字测试_左耳": "0%",
+            "双耳数字测试_右耳": "~95%",
+            "NU#20_左耳": "0%",
+            "NU#20_右耳": "~85%",
+            "低通滤波言语_左耳": "~40%",
+            "低通滤波言语_右耳": "~65%",
+            "频率模式_左耳": "0%",
+            "频率模式_右耳": "0%"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "3个月后随访。抗生素治疗后脑脓肿已完全消退。",
+        "otologic_history": "听觉功能复评。",
+        "noise_exposure_history": "不适用",
+        "medical_psych_history": "脓肿已消退。",
+        "prior_management": "既往发现中枢听觉缺陷。",
+        "patient_goals": "确认听觉功能恢复。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "治疗后（已消退）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "与初次评估基本相同（轻度听力损失）。",
+          "numeric_results": null
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "治疗后（已消退）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "与初次评估基本相同（言语识别率正常）。",
+          "numeric_results": null
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "治疗后（已消退）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图7-24"
+          ],
+          "key_findings": "中枢听觉处理测试组合。明显改善。几乎所有测试得分双侧均恢复到正常范围。",
+          "numeric_results": {
+            "SSW_左右耳": ">90%（正常）",
+            "双耳数字测试_左右耳": ">90%（正常）",
+            "NU#20_左右耳": ">80%（正常）",
+            "低通滤波言语_左右耳": ">70%（正常）",
+            "频率模式_左右耳": ">70%（正常）"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "该59岁女性患者表现为大型右额叶脓肿并诉左耳听力下降。周围听力测试仅显示轻度对称性听力损失，言语识别率优异。然而，中枢听觉测试显示双耳分听任务（SSW、双耳数字测试、NU#20）和低通滤波言语测试存在严重的左耳缺陷，以及时间排序（频率模式）的双侧缺陷。这些表现与右半球病变影响中枢听觉通路一致，可能是通过压迫顶叶或胼胝体通路。脓肿消退3个月后，中枢听觉功能恢复正常。",
+  "counseling_points": [
+    "解释左耳所经历的'听力损失'不是耳朵本身的问题，而是由于脓肿的压迫影响了大脑对该侧声音的处理方式。",
+    "强调脓肿的医学治疗与听觉处理能力恢复之间的关联。",
+    "讨论轻度周围听力损失仍然存在但稳定，并不能解释急性期所经历的处理困难。"
+  ],
+  "notes_for_actor": [
+    "患者是一位职业女性，可能表达清晰。",
+    "在第一次就诊时，对为什么左耳听力不好而医生却关注右脑表示困惑。",
+    "主诉特定于左耳，这是与脑部病变对侧的一侧。"
+  ]
+}

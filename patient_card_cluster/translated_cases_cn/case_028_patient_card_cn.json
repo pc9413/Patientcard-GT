@@ -1,0 +1,163 @@
+{
+  "case_id": "case28_良性阵发性位置性眩晕_水平半规管难题",
+  "title": "良性阵发性位置性眩晕：水平半规管难题",
+  "demographics": {
+    "age_years": 62,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "最近几周我又开始严重头晕，尤其是在床上翻身或仰头的时候。",
+  "problem_summary": {
+    "onset": "2年前在水疗中心全身振动后首次发作；最近在出国旅行后复发。",
+    "course": "发作性，使人衰弱的眩晕，持续数秒。",
+    "laterality": "报告双侧症状；难以确定受累侧。",
+    "associated_symptoms": "恶心和呕吐（2年前首次发作时）；目前发作令人衰弱。",
+    "functional_impact": "眩晕使人衰弱，影响正常睡眠和活动。",
+    "goals_motivation": "消除眩晕症状。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "神经耳科门诊",
+      "history": {
+        "present_illness": "患者报告有2年严重眩晕病史。首次发作是在水疗中心全身振动后，引起剧烈眩晕、恶心和呕吐。数天后乘飞机后复发。",
+        "otologic_history": "既往被医生诊断为位置性眩晕；物理治疗无效。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "经常出国旅行。",
+        "prior_management": "物理治疗（未成功）。",
+        "patient_goals": "诊断和治疗。"
+      },
+      "tests": [
+        {
+          "name": "Dix-Hallpike / 位置性试验",
+          "timepoint_label": "基线（2年前）",
+          "ear": "左侧",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "头部悬垂左转时出现快速向地性扭转性眼震。眼震在2-3秒潜伏期后持续15-20秒。",
+          "numeric_results": {
+            "持续时间": "15-20秒",
+            "潜伏期": "2-3秒"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "医师诊室",
+      "history": {
+        "present_illness": "2年后因最近几周眩晕加重而复诊。诱因包括床上翻身和仰头。",
+        "otologic_history": "既往左后半规管BPPV治疗成功。",
+        "noise_exposure_history": null,
+        "medical_psych_history": null,
+        "prior_management": "医生根据病史尝试了左侧水平半规管翻滚复位，但症状加重。",
+        "patient_goals": "缓解复发。"
+      },
+      "tests": [
+        {
+          "name": "位置性试验（临床）",
+          "timepoint_label": "复发",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "左侧Dix-Hallpike诱发快速向地性水平眼震。滚转试验显示右侧体位时眼球运动最初较强，但医生治疗了左侧。症状加重。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "前庭实验室",
+      "history": {
+        "present_illness": "床旁治疗失败后转诊进行正式检测，以鉴别受累半规管。",
+        "otologic_history": "近期复位手法失败。",
+        "noise_exposure_history": null,
+        "medical_psych_history": null,
+        "prior_management": null,
+        "patient_goals": "明确诊断。"
+      },
+      "tests": [
+        {
+          "name": "VNG/VOG - 自发性与凝视眼震",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": "无视觉",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "无视觉时1度/秒向右自发性眼震。无凝视眼震。",
+          "numeric_results": {
+            "自发性眼震": "1度/秒向右"
+          }
+        },
+        {
+          "name": "位置性试验（Dix-Hallpike与仰卧滚转）",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": "无视觉",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.1",
+            "图28.2",
+            "图28.3",
+            "图28.4",
+            "表28.1"
+          ],
+          "key_findings": "双侧侧卧位均出现明显的向地性水平眼震。右侧体位时反应更强（眼震速度更高）。",
+          "numeric_results": {
+            "右侧Dix-Hallpike": "87度/秒向右",
+            "左侧Dix-Hallpike": "48度/秒向左",
+            "仰卧右转": "135度/秒向右",
+            "仰卧左转": "50度/秒向左"
+          }
+        },
+        {
+          "name": "鞠躬与后仰试验（BLT）",
+          "timepoint_label": "治疗前",
+          "ear": "双耳",
+          "condition": "无视觉",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.5",
+            "表28.2"
+          ],
+          "key_findings": "用于确定水平半规管管石症的受累侧。鞠躬位眼震向右，后仰位眼震向左。在管石症中，鞠躬位眼震方向指向受累侧。",
+          "numeric_results": {
+            "鞠躬位": "97度/秒向右",
+            "后仰位": "65度/秒向左"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为复发性眩晕，提示BPPV。虽然初始病史提示左侧受累，但正式前庭检测显示头右转和头左转位置均出现明显的向地性水平眼震。右侧体位时眼震明显更强（135度/秒对50度/秒）。鞠躬与后仰试验（BLT）证实了诊断，显示鞠躬位时向右眼震，表明为右侧水平（外侧）半规管管石症。",
+  "counseling_points": [
+    "检测证实您的右耳水平半规管内有游离的'耳石'（耳石颗粒）。",
+    "虽然两年前是左耳有问题，但目前的眩晕来自右侧。",
+    "我们通过'鞠躬与后仰'试验确定了这一点；当您鞠躬时眼球的运动方向告诉我们是右耳受累。",
+    "我们将通过从右向左的360度'翻滚复位'手法来治疗，将颗粒移出半规管。",
+    "今晚请向左侧睡，头部稍微垫高。"
+  ],
+  "notes_for_actor": [
+    "描述病史时，生动地提到2年前'水疗振动'事件。",
+    "您很沮丧，因为上周医生试图治疗您的左耳，但让您感觉更糟。",
+    "您无法分辨在床上翻身时哪一侧让您更晕；两边感觉都很糟糕。"
+  ]
+}

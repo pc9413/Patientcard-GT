@@ -1,0 +1,130 @@
+{
+  "case_id": "case43_猪链球菌脑膜炎后的人工耳蜗植入",
+  "title": "猪链球菌脑膜炎后的人工耳蜗植入",
+  "demographics": {
+    "age_years": 66,
+    "sex": "女性",
+    "primary_language": "粤语",
+    "country_region": "中国香港"
+  },
+  "chief_complaint": "三年前得了脑膜炎后突然失去听力。我试过助听器，但它们不能帮助我听懂别人说话。",
+  "problem_summary": {
+    "onset": "3年前突然发病（63岁时）。",
+    "course": "细菌性脑膜炎后急性起病；抗生素治疗后略有改善但仍为极重度。",
+    "laterality": "双侧",
+    "associated_symptoms": "与脑膜炎相关的发热、头痛、肌痛和全身不适病史。",
+    "functional_impact": "极重度听力损失导致无法有效交流；放大后获益不足。",
+    "goals_motivation": "患者和家属对通过人工耳蜗进行听力康复有强烈意愿。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2014-06-24",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者3年前感染猪链球菌脑膜炎（可能是在处理生猪肉时通过皮肤伤口感染）。接受头孢曲松、利奈唑胺和地塞米松治疗。入院后不久即出现听力损失。",
+        "otologic_history": "脑膜炎前无相关病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "细菌性脑膜炎（猪链球菌）病史。",
+        "prior_management": "脑膜炎后1个月验配双耳大功率助听器（Phonak Una SP AZ）。试戴后获益有限。",
+        "patient_goals": "改善言语理解和交流能力。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图43.1"
+          ],
+          "key_findings": "双耳极重度感音神经性听力损失。大多数频率在测听仪极限值无反应。",
+          "numeric_results": {
+            "右耳": "极限值无反应（极重度）",
+            "左耳": "极限值无反应（极重度）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表43.1"
+          ],
+          "key_findings": "采用香港言语感知测试。纯听觉得分几乎为零/极差。视觉线索（唇读）提供一定帮助，但整体表现仍较低。",
+          "numeric_results": {
+            "日常句子识别率_纯听觉": "0%",
+            "日常句子识别率_视听结合": "41%",
+            "开放集句子关键词_纯听觉": "3%",
+            "开放集句子音节_纯听觉": "2%"
+          }
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "术前",
+          "ear": "声场",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图43.2"
+          ],
+          "key_findings": "使用Phonak Una SP AZ助听器获得助听声场阈值。阈值位于言语香蕉图下缘，增益不足。",
+          "numeric_results": {
+            "500-4000Hz助听阈值": "55-65 dB HL",
+            "4000Hz助听反应": "80 dB HL极限无反应"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "患者拒绝；无法耐受探头插入和压力变化。",
+          "numeric_results": null
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "脑膜炎后1个月进行影像学评估（CT）。当时未发现明显耳蜗异常。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为细菌性脑膜炎继发的双耳极重度感音神经性听力损失。术前评估表明，传统大功率助听器提供的功能性增益不足（助听阈值55-65 dB HL），开放集言语识别率几乎为零（纯听觉0-3%）。",
+  "counseling_points": [
+    "您的听力损失是脑膜炎感染的直接结果。",
+    "目前的助听器无法为您提供足够的音量或清晰度来理解言语，除非同时看口型。",
+    "脑膜炎可能导致耳蜗（内耳）快速骨化。这使得人工耳蜗植入非常紧迫。",
+    "我们建议尽快进行同期双侧人工耳蜗植入，以确保在任何骨质增生发生前电极能够完全植入。",
+    "虽然效果因人而异，但人工耳蜗是恢复言语声音接收能力的唯一选择。"
+  ],
+  "notes_for_actor": [
+    "您是一位66岁的女性，从严重疾病（脑膜炎）中幸存下来，但失去了听力。",
+    "您严重依赖唇读；如果听力师遮住嘴巴，您就无法理解他们。",
+    "您可能对手术感到焦虑，但因为助听器不起作用而积极寻求帮助。",
+    "您有处理生猪肉的历史，这就是您感染的途径（猪链球菌）。"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "case_7_8",
+  "title": "难治性癫痫患者胼胝体切开术前中枢听觉评估",
+  "demographics": {
+    "age_years": 23,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "患者因难治性癫痫拟行胼胝体切开术，术前前来评估。",
+  "problem_summary": {
+    "onset": "6岁开始发作癫痫。",
+    "course": "难治性；最初为右侧局灶性，后来发展为全面性。近期3天内发作8次。",
+    "laterality": "癫痫灶最初为右侧；听觉缺陷表现为右半球模式（左耳缺陷），伴部分双侧受累。",
+    "associated_symptoms": "四肢强直-阵挛性运动，发作时呼吸费力。",
+    "functional_impact": "由于癫痫发作的频率和强度，日常生活严重受影响。",
+    "goals_motivation": "控制癫痫的胼胝体切开术术前评估。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊/神经听觉中心",
+      "history": {
+        "present_illness": "23岁女性，6岁起有难治性癫痫病史。癫痫发作通常持续5-10分钟，涉及强直-阵挛性运动和呼吸费力。近期住院，3天内发作8次。",
+        "otologic_history": "未特别提及周围性听力损失病史。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "服用苯妥英钠治疗。首次入院4个月后拟行胼胝体切开术。",
+        "prior_management": "药物治疗（苯妥英钠）。",
+        "patient_goals": "术前评估。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "250至8000 Hz双耳纯音阈值正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "双耳数字测试",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图7-35"
+          ],
+          "key_findings": "显示严重的左耳缺陷和轻度右耳缺陷。该模式提示除已知的右半球问题外，可能还存在左半球受累。",
+          "numeric_results": {
+            "左耳（图中估计值）": "~20%",
+            "右耳（图中估计值）": "~65%"
+          }
+        },
+        {
+          "name": "时程模式测试",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图7-35"
+          ],
+          "key_findings": "观察到严重的双侧缺陷。",
+          "numeric_results": {
+            "左耳（图中估计值）": "~15%",
+            "右耳（图中估计值）": "~10%"
+          }
+        },
+        {
+          "name": "双耳押韵测试",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "左耳表现处于正常边界，右耳正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "影像学评估（SPECT和MRI）",
+          "timepoint_label": "术前",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图7-36",
+            "图7-37"
+          ],
+          "key_findings": "SPECT显示右侧基底节和右顶叶区不对称摄取。MRI显示右半球Heschl回和下顶叶区域病变。",
+          "numeric_results": null
+        },
+        {
+          "name": "脑电图",
+          "timepoint_label": "术中（监测）",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "频繁散发的多棘波和慢波双侧发放，常为独立出现。右半球记录到更多活动。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者周围听敏度正常，但存在与其神经系统病史一致的明显中枢听觉缺陷。行为测试显示双耳数字测试存在严重的左耳缺陷（与影像学证实的影响Heschl回和顶叶的右半球病变一致）以及时程模式测试的严重双侧缺陷。双耳数字测试的轻度右耳缺陷和双侧脑电图异常提示也存在一些左半球受累。",
+  "counseling_points": [
+    "解释周围听力正常。",
+    "讨论大脑如何处理声音，以及癫痫发作/病变如何影响听觉处理（特别是左耳和时间模式处理）。",
+    "回顾MRI表现（右顶叶/Heschl回）与左耳听觉缺陷之间的相关性。",
+    "让患者为胼胝体切开术后的重新评估做好准备。"
+  ],
+  "notes_for_actor": [
+    "您是一位有长期严重癫痫病史的23岁女性。",
+    "您可能对即将进行的脑部手术（胼胝体切开术）感到焦虑。",
+    "您没有报告听简单声音（蜂鸣声）困难，但您可能有处理复杂信息的微妙困难，尽管文中没有明确描述您的主观听觉主诉。"
+  ]
+}

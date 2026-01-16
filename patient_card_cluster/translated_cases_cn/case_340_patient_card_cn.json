@@ -1,0 +1,149 @@
+{
+  "case_id": "case_60",
+  "title": "耳塞与定制耳模的效果对比",
+  "demographics": {
+    "age_years": 65,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": "美国"
+  },
+  "chief_complaint": "我在噪声中识别言语和理解女性说话者越来越困难。打电话困难，在律师事务所开会时也难以听清。",
+  "problem_summary": {
+    "onset": "长期听力损失，近期主观和客观下降。",
+    "course": "进行性；近期右耳听敏度和言语识别率下降。",
+    "laterality": "双侧；不对称（右耳较差）。",
+    "associated_symptoms": "无报告（无耳鸣、重振、耳痛、头晕、耳胀或眩晕）。",
+    "functional_impact": "工作环境（律师）中存在明显困难，特别是开会和使用电话。",
+    "goals_motivation": "改善工作交流；最初对助听器耦合（耳塞vs耳模）成本敏感。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者前来进行年度评估。报告较去年困难增加。",
+        "otologic_history": "无耳科手术或噪声暴露史。耳鼻喉科医生开具的MRI阴性。",
+        "medical_psych_history": "MRI阴性后获得放大设备的医学许可。",
+        "prior_management": "无（首次助听器使用者）。",
+        "patient_goals": "改善工作听力。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "年度评估",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "不对称感音神经性听力损失。左耳：轻度至中重度。右耳：轻度至重度。双耳250 Hz正常。与上年相比右耳阈值明显下降。",
+          "numeric_results": {
+            "频率范围": "500至8000 Hz",
+            "右耳1000Hz下降": "15 dB",
+            "右耳2000Hz下降": "10 dB",
+            "1000Hz不对称": "25 dB差异",
+            "8000Hz不对称": "20 dB差异"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "年度评估",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "与上年相比右耳言语识别率明显下降。左耳言语识别率稳定。",
+          "numeric_results": {
+            "右耳当前言语识别率": "76%",
+            "右耳上年言语识别率": "92%",
+            "显著性": "p < 0.05"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "年度评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "在正常范围内。",
+          "numeric_results": {}
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "年度评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "反射阈和衰减（500和1000 Hz）在正常范围内。与耳蜗性病变一致。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "助听器验配（HAF）。患者最初选择尝试开放式耳塞以降低成本，尽管建议使用定制耳模。",
+        "otologic_history": "MRI阴性。",
+        "prior_management": "验配Widex Clear 440-F RIC助听器。",
+        "patient_goals": "耳塞试用。"
+      },
+      "tests": [
+        {
+          "name": "其他",
+          "timepoint_label": "初次验配（耳塞）",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图60.1", "图60.2a"],
+          "key_findings": "真耳插入增益（REIG）因开放式耳塞的反馈限制，高频明显低于NAL-NL1目标。反馈测试显示可用增益有限。",
+          "numeric_results": {
+            "3000-4000Hz REIG不足": "低于目标10至15 dB",
+            "目标公式": "NAL-NL1",
+            "输入级别": "65 dB SPL"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "2周后随访。由于耳塞无法达到目标，患者同意更换为定制耳模。",
+        "prior_management": "取耳印模，制作定制硅胶耳模。",
+        "patient_goals": "改善高频可听度和舒适度。"
+      },
+      "tests": [
+        {
+          "name": "其他",
+          "timepoint_label": "随访（定制耳模）",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图60.2b", "图60.3"],
+          "key_findings": "反馈测试显示可用增益明显增加。REIG在3000-4000 Hz范围匹配NAL-NL1目标。患者报告耳模比耳塞更舒适。",
+          "numeric_results": {
+            "REIG匹配": "3000-4000 Hz匹配目标"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为不对称感音神经性听力损失，近期右耳阈值和言语识别率明显下降。使用开放式耳塞初次验配导致3000-4000 Hz范围增益不足（低于目标10-15 dB），原因是反馈。更换为定制耳模后成功匹配NAL-NL1目标并改善了身体舒适度。",
+  "counseling_points": [
+    "由于您的听力损失构型，'开放式耳塞'泄漏太多声音，在给您足够音量之前就产生反馈（啸叫）。",
+    "要在噪声中清晰听到言语，我们需要增强高音（3000-4000 Hz）。只有定制耳模才能足够密封耳朵以达到这些目标。",
+    "虽然定制耳模最初成本更高，但它们提供更好的固位、舒适度和您特定听力损失所需的增益。",
+    "右侧言语识别率的下降是显著的，这就是医学转诊如此重要的原因。"
+  ],
+  "notes_for_actor": [
+    "您是一位专业人士（律师），口齿清晰但在开会时挣扎。",
+    "最初，您对'定制耳模'持怀疑态度，因为额外费用，也许还有虚荣心/尺寸问题，更喜欢便宜的'耳塞'。",
+    "然而，尝试耳塞2周后，您发现它们不舒适且帮助不够。",
+    "在最后一次就诊时，表达定制耳模实际上感觉更好、效果更好的欣慰。"
+  ]
+}

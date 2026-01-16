@@ -1,0 +1,206 @@
+{
+  "case_id": "case_71",
+  "title": "外耳道骨疣、助听器和脑力训练",
+  "demographics": {
+    "age_years": 86,
+    "sex": "男性",
+    "primary_language": "英语",
+    "country_region": "美国"
+  },
+  "chief_complaint": "我在日常情况下听力有轻微困难，比如听妻子说话、社交场合跟上对话和看电视。",
+  "problem_summary": {
+    "onset": "成年后渐进性；74岁时就诊。",
+    "course": "十年间听力阈值保持稳定，但噪声中言语能力随时间下降。",
+    "laterality": "双侧。",
+    "associated_symptoms": "双侧外耳道骨疣（骨质增生）；噪声暴露史（海军飞行员）。",
+    "functional_impact": "轻声和电视听力困难；处理速度和记忆技能下降。",
+    "goals_motivation": "有兴趣'训练大脑'以改善记忆、注意力和处理速度。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2000-01-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者74岁时就诊，报告轻微听力困难。",
+        "otologic_history": "年轻时热衷游泳。耳镜检查显示双侧外耳道骨疣（右耳>左耳）。",
+        "noise_exposure_history": "作为海军飞行员长期噪声暴露史。",
+        "medical_psych_history": "听力损失家族史和耳毒性药物阴性。",
+        "prior_management": "无。",
+        "patient_goals": "最初选择不治疗听力损失。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "双侧对称轻度至中度感音神经性听力损失。",
+          "numeric_results": null
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "鼓室图正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "2000 Hz以下反射阈正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "舒适响度级安静环境下言语识别测试在正常范围内。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2002-01-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "随访预约；患者2001年未复诊。",
+        "prior_management": "2000年推迟助听器。",
+        "patient_goals": "偏好'不太明显'的定制助听器。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "听力损失稳定。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "2006-01-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "常规定期评估。",
+        "prior_management": "成功使用单耳左侧CIC助听器（右耳因骨疣无法验配）。患者2004年和2006年拒绝右耳助听器。"
+      },
+      "tests": [
+        {
+          "name": "噪声中言语测试",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "助听（仅左耳）/耳机",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "QuickSIN表现在正常范围内。",
+          "numeric_results": {
+            "QuickSIN得分": "约2 dB SNR损失",
+            "表现范围": "65 dB HL时0.5 dB SNR"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": "2009-01-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "报告间歇佩戴左侧CIC，获益减少。",
+        "otologic_history": "双侧骨疣似乎缩小。",
+        "prior_management": "2008年开始在线脑力训练（BrainHQ）。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "听力保持稳定。",
+          "numeric_results": null
+        },
+        {
+          "name": "噪声中言语测试",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "QuickSIN得分从正常下降至轻中度SNR损失。",
+          "numeric_results": {
+            "QuickSIN得分": "65 dB HL时5.5 dB SNR损失"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V5",
+      "date": "2012-01-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "监测双耳开放式迷你BTE和脑力训练的进展。",
+        "prior_management": "平均每天佩戴助听器10小时。每年完成约40次脑力训练。"
+      },
+      "tests": [
+        {
+          "name": "噪声中言语测试",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "显示与2009年相比SNR损失相对稳定。",
+          "numeric_results": {
+            "QuickSIN得分": "55 dB HL时4.5 dB SNR损失"
+          }
+        },
+        {
+          "name": "脑力训练表现",
+          "timepoint_label": "纵向（2008-2012）",
+          "ear": "不适用",
+          "condition": "助听",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["表71.1"],
+          "key_findings": "显示4年间处理速度、声音辨别和记忆任务有改善。",
+          "numeric_results": {
+            "处理速度改善（2008-2012）": "无变化（平台期）",
+            "声音辨别改善（2012）": "14%",
+            "听觉记忆（配对）改善（2012）": "4%",
+            "长期记忆（故事）改善（2012）": "24%"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为长期稳定的双侧轻度至中度感音神经性听力损失和噪声暴露史。虽然纯音阈值十年间保持稳定，但噪声中言语能力（SNR损失）显示与衰老和听觉剥夺一致的下降，从正常变为轻中度损失。患者已成功从单耳CIC放大过渡到双耳开放式迷你BTE，并配合持续的听觉脑力训练。",
+  "counseling_points": [
+    "即使您听力图上的阈值没有变化，您的大脑在噪声中处理言语的能力也会随时间下降。",
+    "使用双耳助听器比单耳对大脑的支持更好，尤其是在嘈杂地方理解言语。",
+    "外耳道骨疣（冲浪者耳）是良性的，但它们会使佩戴某些类型的定制助听器变得复杂。",
+    "听觉脑力训练练习可以帮助改善处理速度和记忆，与助听器配合使用。"
+  ],
+  "notes_for_actor": [
+    "您是一位86岁的前海军飞行员，曾是游泳爱好者。",
+    "您有动力保持认知健康，认真在电脑上做'脑力练习'。",
+    "最初，您对助听器有虚荣心（想要'不太明显'的），但随着意识到获益，您对耳背式款式变得更加接受。"
+  ]
+}

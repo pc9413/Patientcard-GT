@@ -1,0 +1,231 @@
+{
+  "case_id": "case_16",
+  "title": "单侧听力损失和平衡障碍伴功能性叠加",
+  "demographics": {
+    "age_years": 20,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我感觉整体不稳，尤其是在超市过道里走或看到移动物体时。我的右耳听力也有问题。",
+  "problem_summary": {
+    "onset": "6年前气压伤事件后。",
+    "course": "波动症状，有多次手术史（听骨链重建、瘘管修补）和不一致的听力学结果。",
+    "laterality": "右耳症状。",
+    "associated_symptoms": "不稳、视觉运动敏感、眩晕病史、耳痛（既往）、头痛伴恶心/畏光。",
+    "functional_impact": "慢性不稳曾导致一度使用轮椅；目前因运动敏感避开超市过道。",
+    "goals_motivation": "恢复在超市过道行走无症状的能力。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "放射科门诊",
+      "history": {
+        "present_illness": "患者报告外院MRI正常。",
+        "otologic_history": "气压伤和多次中耳手术史。",
+        "noise_exposure_history": "6年前气管喷气伤。",
+        "medical_psych_history": "本次就诊无特别记录。",
+        "prior_management": "既往探查手术和瘘管修补。",
+        "patient_goals": "诊断结构病变。"
+      },
+      "tests": [
+        {
+          "name": "其他",
+          "timepoint_label": "基线",
+          "ear": "右耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "颞骨CT平扫。",
+          "numeric_results": {
+            "发现": "右耳上半规管顶部变薄但无明确局灶性骨质缺损区。颞骨其他方面无异常。"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2012-01-07",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "因单侧听力损失和平衡障碍前来评估。报告右耳听力下降。",
+        "otologic_history": "波动性混合性听力损失的复杂病史。手术包括'粘连骨'听骨链重建和两次外淋巴瘘修补。",
+        "noise_exposure_history": "工艺课气管事故。",
+        "medical_psych_history": "否认焦虑/抑郁。",
+        "prior_management": "获得右耳助听器但未使用。",
+        "patient_goals": "评估听力和平衡。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "初次评估",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图16.1"],
+          "key_findings": "左耳正常。右耳显示与其他检查结果不一致的重度传导性听力损失。气骨导差65-75 dB HL。Stenger试验阳性。",
+          "numeric_results": {
+            "右耳气导阈值": "80-90 dB HL平坦型",
+            "右耳骨导阈值": "10-20 dB HL",
+            "左耳阈值": "0-10 dB HL（正常）",
+            "Stenger": "500、1000、2000、4000 Hz阳性"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "初次评估",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图16.1"],
+          "key_findings": "低感觉级时言语识别率优异，与重度听力损失不一致。",
+          "numeric_results": {
+            "言语识别阈": "80 dB HL",
+            "言语识别率": "90 dB HL时85%（10 dB SL）"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "初次评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图16.1"],
+          "key_findings": "双耳声反射正常，与纯音呈现的重度传导性听力损失矛盾。",
+          "numeric_results": {
+            "右耳对侧反射阈": "90-95 dB HL",
+            "左耳对侧反射阈": "85-95 dB HL",
+            "鼓室图": "双耳压力和顺应性正常（A型）"
+          }
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "初次评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "畸变产物耳声发射（DPOAEs）。",
+          "numeric_results": {
+            "右耳": "2000-4000 Hz存在",
+            "左耳": "2000-6000 Hz存在",
+            "解释": "双耳外毛细胞功能正常"
+          }
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "初次评估",
+          "ear": "右耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "听性脑干反应（ABR）。",
+          "numeric_results": {
+            "V波": "20 dB nHL存在",
+            "潜伏期": "适当",
+            "解释": "1000-4000 Hz听敏度正常"
+          }
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "前庭评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "全套前庭检查（VNG、旋转椅、姿势描记、VEMPs）。",
+          "numeric_results": {
+            "VNG": "正常（无眼震，冷热试验正常）",
+            "旋转椅": "正常",
+            "VEMPs": "左耳正常，右耳缺失（可能继发于中耳手术）",
+            "姿势描记": "正常"
+          }
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "随访（当天）",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图16.2"],
+          "key_findings": "咨询不一致性后获得。结果显示听力基本正常，伴轻度低频传导成分。",
+          "numeric_results": {
+            "右耳气导阈值": "0-15 dB HL（250-8000 Hz）",
+            "气骨导差": "250-1000 Hz为10 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "随访（当天）",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图16.2"],
+          "key_findings": "与纯音阈值一致。",
+          "numeric_results": {
+            "言语识别阈": "10 dB HL",
+            "言语识别率": "50 dB HL时100%"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "多学科会诊",
+      "history": {
+        "present_illness": "耳科、精神科和物理治疗评估随访。",
+        "otologic_history": "中耳状况回顾。",
+        "noise_exposure_history": "不适用",
+        "medical_psych_history": "焦虑/抑郁评估。",
+        "prior_management": "不适用",
+        "patient_goals": "头晕管理。"
+      },
+      "tests": [
+        {
+          "name": "其他",
+          "timepoint_label": "耳科检查",
+          "ear": "右耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "鼓膜瘢痕、鼓室硬化。鼓膜稍增厚但活动。无自发性眼震。无活动性瘘管。",
+          "numeric_results": {}
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "精神科会诊",
+          "ear": null,
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "简明国际神经精神访谈（MINI）。无明显抑郁或焦虑。提示可能为前庭性偏头痛。",
+          "numeric_results": {}
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "物理治疗",
+          "ear": null,
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "伞式视动性眼震测试诱发类似超市症状的'温热'感。前庭眼反射和步态正常。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者最初呈现的结果提示右耳重度传导性听力损失；然而，客观指标（耳声发射、ABR、声反射）显示听觉功能正常。对这些不一致性进行咨询后，行为阈值改善至正常水平（0-15 dB HL），言语识别率优异，证实为假性听力减退（功能性听力损失）叠加于极轻度传导成分之上。除右耳VEMPs缺失（可能由于既往手术）外，前庭检测正常。",
+  "counseling_points": [
+    "您的生理测试（耳声发射和ABR）显示您的内耳和听神经功能正常，尽管您在第一次听力测试时感到困难。",
+    "第二次听力测试证实您的听敏度实际上在正常范围内。",
+    "您的头晕似乎与视觉运动敏感（在超市过道感到不稳）有关，而不是像瘘管那样的活动性耳部问题。",
+    "我们建议进行物理治疗练习，帮助您的大脑重新适应这些视觉运动。"
+  ],
+  "notes_for_actor": [
+    "扮演一位对听力和平衡感到焦虑但并非为经济利益而装病的患者；功能性听力损失可能是条件反射或心理表现。",
+    "在初次听力测试时，表现不一致并显示困难，但在听力师解释客观结果后的'复测'中，充分配合并对轻声有反应。",
+    "描述头晕是由视觉模式（超市过道）而非旋转性眩晕触发。"
+  ]
+}

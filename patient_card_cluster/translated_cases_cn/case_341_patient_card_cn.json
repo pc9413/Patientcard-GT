@@ -1,0 +1,216 @@
+{
+  "case_id": "case_61",
+  "title": "重新评估人工耳蜗植入候选资格",
+  "demographics": {
+    "age_years": 48,
+    "sex": "女性",
+    "primary_language": "英语",
+    "country_region": "美国"
+  },
+  "chief_complaint": "我依赖丈夫为我翻译群体对话，没有他我很难应对。我的志愿消防员活动和露营等社交活动因听力损失变得太困难了。",
+  "problem_summary": {
+    "onset": "27岁时确诊。",
+    "course": "进行性；近期阈值下降（0-10 dB）伴言语识别率明显下降。",
+    "laterality": "双侧",
+    "associated_symptoms": "噪声中听力困难，依赖视觉线索/配偶。",
+    "functional_impact": "社交退缩，志愿工作和群体互动困难。",
+    "goals_motivation": "强烈希望改善听力；愿意为潜在获益冒失去残余听力的风险。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告近期听力下降。自27岁确诊以来一直佩戴双耳助听器。",
+        "otologic_history": "进行性感音神经性听力损失。",
+        "prior_management": "2年前购买双耳ReSound ITE助听器。",
+        "patient_goals": "因表现下降评估人工耳蜗候选资格。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "术前基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图61.1"],
+          "key_findings": "平坦型中重度感音神经性听力损失。近期阈值位移右耳0-5 dB，左耳5-10 dB。",
+          "numeric_results": {
+            "构型": "平坦型",
+            "程度": "中重度",
+            "阈值范围": "各频率约55-70 dB HL（图61.1视觉估计）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "术前基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "与之前检查相比言语识别率明显下降。",
+          "numeric_results": {
+            "右耳言语识别率": "从84%下降至60%",
+            "左耳言语识别率": "从78%下降至36%"
+          }
+        },
+        {
+          "name": "鼓室图与声反射",
+          "timepoint_label": "术前基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "中耳功能正常；声反射缺失。",
+          "numeric_results": {
+            "鼓室图": "正常（A型）",
+            "声反射": "500-1000 Hz同侧和对侧缺失"
+          }
+        },
+        {
+          "name": "耳声发射（OAE）",
+          "timepoint_label": "术前基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "与听力损失程度一致。",
+          "numeric_results": {
+            "DPOAEs": "双耳缺失"
+          }
+        },
+        {
+          "name": "助听器验证",
+          "timepoint_label": "术前基线",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本"],
+          "key_findings": "验证当前ITE助听器对成人DSL目标放大不足。"
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "助听器验证和试用，确保在考虑人工耳蜗前放大优化。",
+        "prior_management": "患者自己的ITE放大不足。验配调整至DSL目标的Phonak Extra 411 BTE借用机。",
+        "patient_goals": "确定更好的助听器是否能提供足够获益。"
+      },
+      "tests": [
+        {
+          "name": "真耳测量（REM）",
+          "timepoint_label": "助听器试用",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "借用机调整至成人DSL目标。患者报告设置舒适。"
+        },
+        {
+          "name": "助听声场阈值",
+          "timepoint_label": "助听器试用",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图61.2"],
+          "key_findings": "尽管达到DSL目标，但无法实现25 dB HL的期望助听阈值。",
+          "numeric_results": {
+            "助听阈值约": "30-45 dB HL范围（图61.2视觉估计）",
+            "目标": "25 dB HL（未实现）"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "验配后1个月",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "优化借用助听器1个月试用后返诊。",
+        "patient_goals": "报告尽管有新助听器仍无明显功能改善。"
+      },
+      "tests": [
+        {
+          "name": "噪声中言语/言语感知",
+          "timepoint_label": "人工耳蜗候选评估",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["表61.1"],
+          "key_findings": "得分在人工耳蜗候选范围内（定义为最佳助听条件<60%，拟植入耳<50%）。本方案HINT在安静环境中进行。",
+          "numeric_results": {
+            "双耳50dBHL安静HINT": "59%",
+            "双耳50dBHL CNC单词": "32%",
+            "右耳60dBHL安静HINT": "51%",
+            "左耳60dBHL安静HINT": "30%",
+            "双耳60dBHL安静HINT": "85%"
+          }
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "术前诊断",
+          "ear": "双耳",
+          "condition": null,
+          "sources": ["文本"],
+          "figure_refs": [],
+          "key_findings": "考虑到'时好时坏'的报告，进行ABR以排除听觉神经病谱系障碍（ANSD）。",
+          "numeric_results": {
+            "波形": "阈值和阈上I、III、V波复合波存在",
+            "诊断": "排除ANSD"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": "术后随访",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "人工耳蜗植入和开机后随访。"
+      },
+      "tests": [
+        {
+          "name": "助听声场阈值",
+          "timepoint_label": "术后",
+          "ear": "左耳",
+          "condition": "助听（CI）",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图61.3"],
+          "key_findings": "与术前助听器相比阈值改善；随时间稳定。"
+        },
+        {
+          "name": "言语感知",
+          "timepoint_label": "术后",
+          "ear": "左耳",
+          "condition": "助听（CI）",
+          "sources": ["文本", "图像"],
+          "figure_refs": ["图61.4"],
+          "key_findings": "显著获益；HINT得分较术前明显改善。",
+          "numeric_results": {
+            "HINT_+10_5个月": "约65%",
+            "HINT_+10_2.7年": "约75%",
+            "CNC_2个月": "约38%",
+            "CNC_2.7年": "约65%"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧平坦型中重度感音神经性听力损失。尽管使用验证至DSL目标的BTE助听器优化放大，她表现出较差的功能性言语理解，双耳安静环境助听句子识别（HINT）为59%，左耳30%。虽然她的纯音阈值提示有明显残余听力（传统标准的'适应证外'），但她的言语识别得分符合人工耳蜗植入标准。ABR测试排除了听觉神经病。",
+  "counseling_points": [
+    "尽管您的听力图显示您有一些可用的听力，但您用助听器理解言语的能力比我们预期的低。",
+    "您被认为是'适应证外'候选人，因为您比典型的人工耳蜗候选人有更多残余听力，但您的功能性困难是明显的。",
+    "手术期间存在失去植入耳当前自然听力的风险。",
+    "我们建议植入左耳，因为它的言语理解较差，让您继续用右耳接电话。",
+    "由于这是适应证外病例，我们需要与您的保险公司仔细沟通，尽管考虑到您较差的言语得分，批准是可能的。"
+  ],
+  "notes_for_actor": [
+    "表现出积极的态度但对功能限制有明显的沮丧。",
+    "强调您严重依赖丈夫在社交场合为您'翻译'。",
+    "您很活跃（露营、志愿消防员）并有动力解决这个问题。",
+    "您愿意冒失去一只耳朵残余听力的风险，如果这意味着有机会获得更好的清晰度。"
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "case_id": "Case10_脑震荡后耳鸣和听觉过敏",
+  "title": "脑震荡后耳鸣和听觉过敏",
+  "demographics": {
+    "age_years": 39,
+    "sex": "女性",
+    "primary_language": "英语",
+    "country_region": "美国"
+  },
+  "chief_complaint": "我在教室里很难听清学生说话；我无法把他们的声音从背景噪声中分离出来。我对日常声音也非常敏感，到了下班时，我的耳鸣会严重得多。",
+  "problem_summary": {
+    "onset": "车祸后中度脑震荡后突然发病。",
+    "course": "事故后症状立即出现；耳鸣在工作日全天加重，需要在家恢复时间。",
+    "laterality": "双侧",
+    "associated_symptoms": "多音调耳鸣、听觉过敏、钝性头痛、失眠、注意力难以集中、畏光，以及入睡时'爆炸性'响声。",
+    "functional_impact": "与30名学生和自己孩子交流困难；下班后需躲入卧室；对教室噪声的耐受能力下降。",
+    "goals_motivation": "希望能与孩子进行有意义的互动，并管理教室噪声。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者在车祸中被追尾，失去意识，并遭受中度脑震荡。事后立即出现双侧耳鸣、噪声环境下听力困难和声音敏感。",
+        "otologic_history": "事故后CT扫描未发现颅内出血。",
+        "noise_exposure_history": "小学教师，班级有30名学生；报告教室相当吵闹。",
+        "medical_psych_history": "脑震荡后出现恐惧、失眠和注意力难以集中。报告入睡时听到突然的响声（提示爆炸头综合征）。",
+        "prior_management": "退到教师休息室或卧室以从噪声暴露中恢复/休整。",
+        "patient_goals": "管理耳鸣和声音敏感，以改善工作和家庭中的互动。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图10.1"
+          ],
+          "key_findings": "250至4000 Hz听力在正常范围内。双耳6至12.5 kHz呈轻度至中度感音神经性听力损失。",
+          "numeric_results": {
+            "右耳250-4k Hz": "< 20 dB HL",
+            "左耳250-4k Hz": "< 20 dB HL",
+            "右耳6k Hz": "约35 dB HL",
+            "右耳8k Hz": "约40 dB HL",
+            "左耳6k Hz": "约40 dB HL",
+            "左耳8k Hz": "约45 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图10.1"
+          ],
+          "key_findings": "言语识别阈与纯音平均听阈一致。双耳40 dB SL时言语识别率优异（100%）。",
+          "numeric_results": {
+            "右耳言语识别阈": "10 dB HL",
+            "左耳言语识别阈": "10 dB HL",
+            "右耳言语识别率": "100%（50 dB HL时）",
+            "左耳言语识别率": "100%（50 dB HL时）"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图10.1"
+          ],
+          "key_findings": "外耳道容积、静态声导纳和中耳压力正常（A型）。",
+          "numeric_results": {
+            "右耳峰压": "21 daPa",
+            "左耳峰压": "8 daPa",
+            "右耳静态声导纳": "0.8 ml",
+            "左耳静态声导纳": "0.8 ml"
+          }
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "因患者报告声音敏感而无法测试。",
+          "numeric_results": {}
+        },
+        {
+          "name": "耳鸣音调匹配",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "多音调耳鸣。主要声音描述为'夏天的蟋蟀声'，匹配至6 kHz FRESH噪声（居中）。次要声音匹配至1 kHz纯音（右耳较响）。背景为稳定的白噪声。",
+          "numeric_results": {
+            "主要匹配": "6 kHz FRESH噪声",
+            "次要匹配": "1 kHz纯音"
+          }
+        },
+        {
+          "name": "耳鸣响度匹配",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "在低感觉级获得匹配值。",
+          "numeric_results": {
+            "FRESH噪声_左耳": "37 dB HL（7 dB SL）",
+            "FRESH噪声_右耳": "35 dB HL（5 dB SL）",
+            "次要音_双耳": "20 dB HL（相对于1k阈值10 dB SL）"
+          }
+        },
+        {
+          "name": "最小掩蔽级",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳给予宽带噪声。",
+          "numeric_results": {
+            "最小掩蔽级": "21 dB SL（参照宽带阈值-5 dB HL）"
+          }
+        },
+        {
+          "name": "响度不适级",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表10.1"
+          ],
+          "key_findings": "动态范围缩小。响度不适级在各频率一致为75-80 dB HL，明显低于典型的≥100 dB HL。",
+          "numeric_results": {
+            "右耳500Hz": "77 dB HL",
+            "右耳4000Hz": "78 dB HL",
+            "左耳500Hz": "77 dB HL",
+            "左耳4000Hz": "78 dB HL"
+          }
+        },
+        {
+          "name": "残余抑制",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "10 dB SL白噪声1-2分钟后体验到部分抑制。",
+          "numeric_results": {
+            "测试前响度": "8/10",
+            "测试后响度": "5/10"
+          }
+        },
+        {
+          "name": "耳鸣残疾量表（THI）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "得分48，与中度自我感知耳鸣影响一致。",
+          "numeric_results": {
+            "得分": "48"
+          }
+        },
+        {
+          "name": "听觉过敏问卷",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "得分72，与声音敏感的严重程度影响一致。",
+          "numeric_results": {
+            "得分": "72"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "timepoint_label": "3个月随访",
+      "history": {
+        "present_illness": "初次评估后3个月随访。"
+      },
+      "tests": [
+        {
+          "name": "耳鸣残疾量表（THI）",
+          "timepoint_label": "3个月随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "得分降至16，表明耳鸣困扰程度改善。",
+          "numeric_results": {
+            "得分": "16"
+          }
+        },
+        {
+          "name": "听觉过敏问卷",
+          "timepoint_label": "3个月随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "得分降至36，表明声音敏感整体下降。",
+          "numeric_results": {
+            "得分": "36"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "听力学门诊",
+      "timepoint_label": "5个月随访",
+      "history": {
+        "present_illness": "初次评估后5个月随访。",
+        "patient_goals": "仍表示需要在上课时间休息减压，但感觉这些休息不像最初那么必要。尽管在噪声中听力仍有困难，但承认使用听力设备时有改善。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "5个月随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "复查听力图阈值保持不变。",
+          "numeric_results": {}
+        },
+        {
+          "name": "响度不适级",
+          "timepoint_label": "5个月随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "表格"
+          ],
+          "figure_refs": [
+            "表10.2"
+          ],
+          "key_findings": "响度不适级在所有频率略有改善3至5 dB。",
+          "numeric_results": {
+            "右耳250Hz": "78 dB HL",
+            "右耳500Hz": "80 dB HL",
+            "右耳1000Hz": "79 dB HL",
+            "右耳2000Hz": "80 dB HL",
+            "右耳3000Hz": "80 dB HL",
+            "右耳4000Hz": "82 dB HL",
+            "右耳6000Hz": "83 dB HL",
+            "右耳8000Hz": "80 dB HL",
+            "左耳250Hz": "79 dB HL",
+            "左耳500Hz": "81 dB HL",
+            "左耳1000Hz": "81 dB HL",
+            "左耳2000Hz": "82 dB HL",
+            "左耳3000Hz": "80 dB HL",
+            "左耳4000Hz": "82 dB HL",
+            "左耳6000Hz": "83 dB HL",
+            "左耳8000Hz": "80 dB HL"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者250至4000 Hz听敏度正常，高频（6-12.5 kHz）呈轻度至中度感音神经性听力损失下降。尽管安静环境下言语识别率优异，但存在明显的声音耐受问题，响度不适级降低至75-80 dB HL。报告复杂的多音调耳鸣，可被噪声部分抑制，以及噪声环境下功能性听力困难。",
+  "counseling_points": [
+    "解释脑震荡、听觉系统和自主神经系统（战斗或逃跑反应）之间的联系。",
+    "讨论耳鸣再训练疗法（TRT）原则：目标是习服，中和对声音的情绪反应。",
+    "建议避免在日常环境（如教室）中使用耳塞，因为这会阻止脱敏；只在真正危险的噪声级别（音乐会）时使用。",
+    "推荐开放式助听器，带有低增益放大和分形音（Zen），以管理耳鸣并改善信噪比。",
+    "安慰患者虽然无法治愈，但可以通过管理改善生活质量。"
+  ],
+  "notes_for_actor": [
+    "表现出与噪声暴露相关的高度疲劳和焦虑。",
+    "描述夜间'爆炸性'声音时，表达恐惧和困惑。",
+    "强调耳鸣不是单一的声音——它是蟋蟀声、音调和白噪声的混合，而且会变化。",
+    "谈到卧室的安静时表现出明显的放松，但谈到教室的混乱时表现出痛苦。"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "case_id": "case_9_4",
+  "title": "多发性硬化症病例9-4",
+  "demographics": {
+    "age_years": 39,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "患者作为研究病例就诊，有多年多发性硬化症病史。自幼年起有右侧耳鸣。",
+  "problem_summary": {
+    "onset": "多年MS病史；自幼年起有耳鸣。",
+    "course": "慢性MS症状，包括肢体无力、复视和疲劳。",
+    "laterality": "双侧MS症状；右侧耳鸣。",
+    "associated_symptoms": "四肢无力（左下肢明显）、间歇性复视、疲劳、情绪不稳、言语困难（构音障碍）、吞咽困难、核间性眼肌麻痹、视物模糊、共济失调、眼震。",
+    "functional_impact": "言语难以理解但内容准确；吞咽困难。",
+    "goals_motivation": "作为研究病例就诊。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊/研究机构",
+      "history": {
+        "present_illness": "39岁男性，多年MS病史。特征为肢体无力、复视、疲劳和情绪不稳。诊断有核间性眼肌麻痹、共济失调、意向性震颤眼震和反射亢进。",
+        "otologic_history": "自幼年起有右侧耳鸣。",
+        "noise_exposure_history": "将耳鸣归因于幼年时枪声靠近耳朵。",
+        "medical_psych_history": "多发性硬化症。",
+        "prior_management": "作为研究病例就诊。",
+        "patient_goals": "参与研究。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图9-9"
+          ],
+          "key_findings": "双耳阈值在正常范围内（0-20 dB HL）。",
+          "numeric_results": {
+            "右耳阈值": "250-8000 Hz: 0-20 dB HL",
+            "左耳阈值": "250-8000 Hz: 0-20 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图9-9"
+          ],
+          "key_findings": "双耳言语识别率优异。",
+          "numeric_results": {
+            "右耳言语识别率": "92%",
+            "左耳言语识别率": "94%"
+          }
+        },
+        {
+          "name": "鼓室图",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳鼓室图正常。",
+          "numeric_results": {}
+        },
+        {
+          "name": "声反射",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "左耳刺激时对侧声反射在正常水平引出（500-4000 Hz）。右耳刺激时所有频率均未引出。",
+          "numeric_results": {}
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图9-11"
+          ],
+          "key_findings": "双耳异常。左耳：I波和III波存在（潜伏期正常，III波振幅降低），V波不确定。右耳：仅可辨认I波，无其他波形。",
+          "numeric_results": {
+            "刺激强度": "80 dB nHL",
+            "刺激率": "15.7和80.7"
+          }
+        },
+        {
+          "name": "中枢听觉处理测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图9-10"
+          ],
+          "key_findings": "掩蔽级差（MLD）异常（4 dB）。低通滤波言语正常。双耳数字测试右耳正常，左耳下降。SSW异常（左耳得分下降）。频率模式异常（双侧下降）。",
+          "numeric_results": {
+            "MLD_500Hz_脉冲音": "4 dB"
+          }
+        },
+        {
+          "name": "影像学（CT扫描）",
+          "timepoint_label": "基线",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "大脑萎缩（中部和前凸面）。左侧第四脑室邻近/上方可疑低密度区。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "该39岁MS男性患者周围听敏度和安静环境下言语识别正常。然而，神经诊断结果提示明显的蜗后/脑干受累。主要表现包括：1）右耳刺激时声反射缺失，尽管听力正常；2）ABR异常，右耳（仅I波）明显差于左耳（I波和III波存在）；3）MLD异常（4 dB）提示低位脑干病变；4）中枢行为缺陷，特别是SSW（左耳缺陷）和频率模式（双侧缺陷）。检测结果模式（声反射、ABR、MLD）强烈提示脑干（低位脑桥）受累，与患者的MS诊断一致。",
+  "counseling_points": [
+    "解释虽然听敏度（响度）正常，但脑干中处理声音的神经通路受MS影响。",
+    "讨论'隐性'听力困难（噪声下处理、时间模式）与神经系统疾病之间的关联。",
+    "强调尽管纯音阈值正常，右耳显示更明显的神经损害（声反射缺失、ABR差）。",
+    "推荐针对复杂聆听环境的交流策略，因为存在中枢听觉缺陷。"
+  ],
+  "notes_for_actor": [
+    "扮演一位言语清晰但有些难以理解（构音障碍）但内容准确的患者。",
+    "您有'情绪不稳'和疲劳的病史。",
+    "您有肢体无力，特别是左腿，可能有可见的眼球运动问题（眼震）。",
+    "您将耳鸣归因于幼年的一次枪声，不知道它可能与神经系统问题有关。"
+  ]
+}
