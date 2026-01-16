@@ -1,0 +1,171 @@
+{
+  "case_id": "elements_case_14",
+  "title": "双侧感音神经性听力损失伴右侧面神经麻痹",
+  "demographics": {
+    "age_years": 79,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "患者报告右侧脸突然下垂，认为是几天前严重感冒所致。他还报告在背景噪声中分辨言语困难。",
+  "problem_summary": {
+    "onset": "听力损失为15年来渐进性；面部下垂为数天前突发。",
+    "course": "听力损失为进行性；面瘫感觉'正在好转'。",
+    "laterality": "听力损失为双侧；面瘫为右侧。",
+    "associated_symptoms": "近期严重感冒。",
+    "functional_impact": "噪声中听力困难。",
+    "goals_motivation": "患者表示无意购买助听器。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "79岁男性，双侧听力渐进性下降15年。感冒后突发右侧面部下垂。",
+        "otologic_history": "否认耳部感染。",
+        "noise_exposure_history": "否认噪声暴露。",
+        "medical_psych_history": "近期严重感冒。",
+        "prior_management": "未报告。",
+        "patient_goals": "评估面部症状和听力；明确表示对助听器不感兴趣。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "听力图"
+          ],
+          "key_findings": "双侧对称性感音神经性听力损失。低频正常至轻度，斜降至高频中重度。无气骨导差。",
+          "numeric_results": {
+            "250 Hz": "约10-15 dB HL",
+            "1000 Hz": "约25 dB HL",
+            "2000 Hz": "约40 dB HL",
+            "4000 Hz": "约55 dB HL",
+            "8000 Hz": "约60 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "SRT与纯音平均听阈一致。双耳言语识别率良好。",
+          "numeric_results": {
+            "SRT_Right": "15 dB HL",
+            "SRT_Left": "15 dB HL",
+            "SRS_Right": "88%",
+            "SRS_Left": "84%"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "鼓室图",
+            "听力学数据表"
+          ],
+          "key_findings": "双耳正常A型鼓室图。",
+          "numeric_results": {
+            "Static_Compliance_Right": "0.50 cc",
+            "Static_Compliance_Left": "0.54 cc"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "模式符合右侧面神经病变（传出通路问题）。当探头置于右耳时声反射缺失（右侧同侧和左刺激/右探头对侧）。",
+          "numeric_results": {
+            "ART_4kHz_Ipsi_Right": "缺失",
+            "ART_4kHz_Ipsi_Left": "95 dB HL",
+            "ART_4kHz_Contra_StimRight_ProbeLeft": "90 dB HL",
+            "ART_4kHz_Contra_StimLeft_ProbeRight": "缺失"
+          }
+        },
+        {
+          "name": "ABR",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "所有波延迟；波间潜伏期正常；潜伏期-强度函数陡峭。符合耳蜗性听力损失。",
+          "numeric_results": null
+        },
+        {
+          "name": "TEOAE",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "双耳存在。",
+          "numeric_results": null
+        },
+        {
+          "name": "音衰试验",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "轻微衰减，符合耳蜗病变。",
+          "numeric_results": {
+            "Decay_Right_4kHz": "60秒内10 dB",
+            "Decay_Left_4kHz": "60秒内15 dB"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧轻度斜降至中重度感音神经性听力损失，符合老年性聋。言语识别率保持良好。诊断检查显示符合右侧面神经麻痹（贝尔氏麻痹）的模式：当探头置于右耳时声反射缺失（由于镫骨肌麻痹），而耳蜗功能检查（ABR、OAE、音衰）排除了蜗后第八神经病变。",
+  "counseling_points": [
+    "您的听力测试显示双耳存在因年龄增长导致的听力损失（老年性聋）。",
+    "测试证实听神经功能正常，但控制面部运动的神经（面神经）目前受到影响，可能是贝尔氏麻痹。",
+    "我们建议您就面瘫问题看耳鼻喉科（ENT）医生。",
+    "虽然助听器有助于改善您的听力损失，但我们理解您目前不感兴趣。我们可以每年监测您的听力。"
+  ],
+  "notes_for_actor": [
+    "扮演一名79岁男性，对听力损失不太在意，但担心突发的面部下垂。",
+    "对助听器态度坚定（'我不需要'，'我不感兴趣'）。",
+    "提及您认为面部下垂已经在好转了。"
+  ]
+}

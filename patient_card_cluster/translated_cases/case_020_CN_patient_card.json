@@ -1,0 +1,153 @@
+{
+  "case_id": "Case06_脑震荡后耳鸣",
+  "title": "脑震荡后耳鸣",
+  "demographics": {
+    "age_years": 40,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我左耳有耳鸣，是车祸后突然开始的。白天非常困扰，我对声音也很敏感。",
+  "problem_summary": {
+    "onset": "7个月前车祸后（追尾、颈椎挥鞭伤、枕叶撞击）突发。",
+    "course": "事故后症状持续。",
+    "laterality": "左耳耳鸣；双侧声音敏感。",
+    "associated_symptoms": "视力丧失、平衡障碍、声音敏感、睡眠障碍、中枢性震颤、焦虑。",
+    "functional_impact": "严重障碍（THI 68）和功能指数（TFI 76）。与症状相关的高度焦虑。",
+    "goals_motivation": "非常希望找到耳鸣的精确音调；寻求诊断和治疗方案。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊（脑震荡团队转诊）",
+      "history": {
+        "present_illness": "患者在车祸后7个月就诊。脑震荡后症状量表评分77。报告耳鸣特别在左耳。白天最困扰。睡眠障碍归因于焦虑而非直接的耳鸣。",
+        "otologic_history": "无既往耳科疾病或手术史。",
+        "noise_exposure_history": "无明显噪声暴露史报告。",
+        "medical_psych_history": "贝克抑郁筛查评分7（正常）。测试期间观察到高度焦虑。",
+        "prior_management": "神经内科就诊；药物清单中无已知耳鸣诱因。",
+        "patient_goals": "坚持要知道精确的耳鸣音调；测试时要求门留一条缝。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图6.1"
+          ],
+          "key_findings": "不对称性感音神经性听力损失。右耳6000 Hz以内正常，8000 Hz以上轻度至中度损失。左耳3000 Hz开始轻度至中度感音神经性听力损失。",
+          "numeric_results": {
+            "Right_Ear_Thresholds": "6 kHz以内<20 dB HL正常；高频下降至约30-40 dB HL。",
+            "Left_Ear_Thresholds": "2 kHz以内<20 dB HL正常；3-4 kHz下降至约35 dB HL，6 kHz约50 dB HL，8 kHz约60 dB HL。"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图6.2"
+          ],
+          "key_findings": "双耳Jerger A型鼓室图，提示中耳功能正常。",
+          "numeric_results": {
+            "Right_TPP": "-4 daPa",
+            "Left_TPP": "-11 daPa",
+            "Right_ECV": "1.47 ml",
+            "Left_ECV": "1.81 ml"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "图6.2"
+          ],
+          "key_findings": "未进行/中止。在80-90 dB HL达到不适响度（UCL）。尝试80 dB测试但因报告不适而中止。",
+          "numeric_results": null
+        },
+        {
+          "name": "畸变产物耳声发射（DPOAE）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图6.3"
+          ],
+          "key_findings": "6 dB信噪比存在。右耳8/13频率正常幅度，左耳4/13频率正常幅度，与不对称性听力损失一致。",
+          "numeric_results": null
+        },
+        {
+          "name": "耳鸣评估",
+          "timepoint_label": "基线",
+          "ear": "左耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图6.4"
+          ],
+          "key_findings": "音调匹配为高频（约9 kHz）。左耳最小掩蔽级（MML）高。残余抑制阳性（3秒）。患者测试期间变得不安，担心'表现'。",
+          "numeric_results": {
+            "Pitch_Match": "9000 Hz",
+            "Loudness_Match": "12 dB SL",
+            "MML_Left": "58 dB SL",
+            "MML_Binaural": "46 dB SL",
+            "Residual_Inhibition": "3秒（1分钟白噪声后）",
+            "THI_Score": "68（重度）",
+            "TFI_Score": "76（重度）"
+          }
+        },
+        {
+          "name": "自主耳鸣匹配（Levo）",
+          "timepoint_label": "基线",
+          "ear": "左耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "患者进行自我匹配以增强信心。耗时15分钟，4次尝试。",
+          "numeric_results": {
+            "Localized_Frequency": "8,558 Hz"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为不对称性高频感音神经性听力损失（左耳较右耳差），中耳功能正常。存在明显的声音耐受度检查（听觉过敏），妨碍阈上声反射测试。耳鸣为高频（约9 kHz），功能影响严重且焦虑水平高。",
+  "counseling_points": [
+    "您的听力测试显示一些高频听力损失，这可能是导致耳鸣的原因。",
+    "我们今天所做的测试是一个近似值，帮助指导治疗；如果您没有立即找到'完美'的音调匹配也没关系。",
+    "考虑到事故，您感到焦虑是可以理解的，治疗听力损失和耳鸣可以帮助减轻负担。",
+    "因为有听力损失和耳鸣，结合声音治疗的助听放大是一个值得考虑的选择。"
+  ],
+  "notes_for_actor": [
+    "表现出高度焦虑和情绪脆弱。您非常担心测试'失败'。",
+    "坚持要找到耳鸣的*确切*音调。反复问听力师是否确定结果。",
+    "如果听力师建议大声测试，表示对大声音的不适（听觉过敏）。",
+    "因焦虑/幽闭恐惧症要求门留一条缝。"
+  ]
+}

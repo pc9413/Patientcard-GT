@@ -1,0 +1,203 @@
+{
+  "case_id": "Case49_助听器电池外耳道液化坏死",
+  "title": "助听器电池在外耳道引起的液化（水解）坏死",
+  "demographics": {
+    "age_years": 84,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": "美国"
+  },
+  "chief_complaint": "我在大多数聆听环境中理解对话有困难。",
+  "problem_summary": {
+    "onset": "渐进性听力损失；助听器验配3个月后出现异物急性表现。",
+    "course": "听力损失稳定；异物问题为急性。",
+    "laterality": "双侧听力损失；右耳异物。",
+    "associated_symptoms": "助听器效果下降；患者否认疼痛或堵塞感。",
+    "functional_impact": "日常生活中轻度至中度残障；近期助听器效果下降。",
+    "goals_motivation": "改善言语识别并恢复助听器效果。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2010-01-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者因无法识别对话前来进行全面检查。",
+        "otologic_history": "既往无特殊病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "无认知衰退表现。",
+        "prior_management": "本次就诊前无。",
+        "patient_goals": "改善交流能力。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "双侧对称性轻度至重度感音神经性听力损失，渐降型。",
+          "numeric_results": {
+            "右耳气导阈值": "250Hz: 35, 500Hz: 40, 1kHz: 50, 2kHz: 60, 4kHz: 75, 8kHz: 80 dB HL",
+            "左耳气导阈值": "250Hz: 35, 500Hz: 45, 1kHz: 45, 2kHz: 65, 4kHz: 80, 8kHz: 85 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "言语接受能力中度损失（SRT）。使用NU-6词表言语识别能力轻度损失（WRS）。",
+          "numeric_results": {
+            "SRT右耳": "48 dB HL",
+            "SRT左耳": "45 dB HL",
+            "WRS右耳": "86% @ 85 dB HL",
+            "WRS左耳": "88% @ 85 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "外耳道容积、静态声顺值和中耳压力正常（A型）。",
+          "numeric_results": {
+            "右耳容积": "1.8 mL",
+            "左耳容积": "1.6 mL",
+            "右耳压力": "-25 daPa",
+            "左耳压力": "-5 daPa",
+            "右耳声顺值": "0.9 mL",
+            "左耳声顺值": "1.1 mL"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "1000 Hz对侧和同侧阈值正常。",
+          "numeric_results": {
+            "右耳同侧1k": "95 dB",
+            "左耳同侧1k": "90 dB",
+            "右耳对侧1k": "85 dB",
+            "左耳对侧1k": "90 dB"
+          }
+        },
+        {
+          "name": "噪声下言语测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "QuickSIN测试显示中度信噪比损失。",
+          "numeric_results": {
+            "SNR损失": "12 dB（双耳）"
+          }
+        },
+        {
+          "name": "自评量表",
+          "timepoint_label": "基线",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "老年人助听器残障量表（HHIE）显示轻度至中度残障。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2010-02-15",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "常规助听器检查。",
+        "prior_management": "2010年1月验配双耳RIC助听器（使用#312电池）。"
+      },
+      "tests": [
+        {
+          "name": "电声学分析",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "显示助听器功能正常。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "2010-05-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告助听器效果下降。",
+        "otologic_history": "患者否认有任何堵塞感。"
+      },
+      "tests": [
+        {
+          "name": "耳镜检查",
+          "timepoint_label": "随访",
+          "ear": "右耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "观察到鼓膜附近有碎屑，外观像深色耵聍。尝试取出时发现是坚硬的固体物体，牢牢粘附在耳道壁上。确认为#312助听器电池。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧对称性轻度至重度感音神经性听力损失，安静环境言语识别良好但信噪比损失中度。成功验配后，3个月后返诊时发现右耳道内有#312助听器电池卡住。电池牢牢粘附在耳道壁上，类似嵌塞的耵聍，无法用常规耵聍钩取出。",
+  "counseling_points": [
+    "您右耳里的东西不是耵聍；是助听器电池。",
+    "因为电池粘在耳道壁上，我无法在这里安全取出。",
+    "这是医疗紧急情况，因为电池可能漏出损伤耳朵的液体。",
+    "我现在立即转诊您去看耳科专家（耳科医生）取出。",
+    "不要在耳朵里放水或滴剂，因为潮湿可能导致电池漏液更多。"
+  ],
+  "notes_for_actor": [
+    "您是一位84岁女性，无痴呆迹象。",
+    "在最后一次就诊时，您完全不知道耳朵里有电池。",
+    "您没有疼痛或胀满感；您只是注意到助听器效果不如以前好了。",
+    "当被告知耳朵里有电池时您应该表现出惊讶。",
+    "您不记得有电池掉进耳朵里。"
+  ]
+}

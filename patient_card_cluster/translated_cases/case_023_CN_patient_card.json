@@ -1,0 +1,264 @@
+{
+  "case_id": "Case22_心理性耳鸣和头晕",
+  "title": "心理性耳鸣和头晕",
+  "demographics": {
+    "age_years": 42,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我在和家人以及工作中理解对话有困难。最近在工作中'出了问题'因为我打电话声音太大，但我自己感觉不出来有多大。我还有持续的耳鸣、头晕，身体感觉像被挤压一样。",
+  "problem_summary": {
+    "onset": "长期耳鸣；近期头晕和声音敏感加重。",
+    "course": "症状恶化，特别是在涉及女儿的近期创伤事件后。",
+    "laterality": "双侧听力损失和耳鸣；左耳听力损失报告更严重。",
+    "associated_symptoms": "恶心、头晕、声音敏感（听觉过敏）、足痛、足凉、身体被挤压感、找词困难、记忆问题、复视。",
+    "functional_impact": "工作困难（危机干预专员），对话困难，无法忍受大声音。",
+    "goals_motivation": "寻求听力困难和耳鸣的帮助，但表现因严重焦虑而复杂化。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者自行转诊进行听力评估。报告难以保持适当的说话音量和在噪声中理解言语。报告严重持续耳鸣导致恶心/头晕。",
+        "otologic_history": "双耳不适。",
+        "noise_exposure_history": "报告对静电和大声音敏感。",
+        "medical_psych_history": "报告足痛、足凉和身体被'挤压'的感觉。",
+        "prior_management": "本次就诊前未报告。",
+        "patient_goals": "解决听力和交流困难。"
+      },
+      "tests": [
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图22.1"
+          ],
+          "key_findings": "左耳A型。右耳因耳部不适无法测试（CNT）。",
+          "numeric_results": {
+            "Left Ear Pressure": "-15 daPa",
+            "Left Ear Static Admittance": "0.78 mL",
+            "Right Ear": "无法测试（CNT）"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "因患者担心预期声音强度而无法获得。",
+          "numeric_results": null
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图22.1"
+          ],
+          "key_findings": "双侧轻度至中度高频感音神经性听力损失。低频（250-1000 Hz）正常范围内至轻度损失。",
+          "numeric_results": {
+            "Right Ear Thresholds (250-1000 Hz)": "约20-25 dB HL",
+            "Right Ear Thresholds (4000-8000 Hz)": "约40-50 dB HL",
+            "Left Ear Thresholds (250-1000 Hz)": "约25-30 dB HL",
+            "Left Ear Thresholds (4000-8000 Hz)": "约40-50 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图22.1"
+          ],
+          "key_findings": "SRT与PTA一致良好。安静环境言语识别率良好。",
+          "numeric_results": {
+            "SRT Right": "30 dB HL",
+            "SRT Left": "30 dB HL",
+            "WRS Right": "88% @ 55 dB HL",
+            "WRS Left": "80% @ 55 dB HL"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "V1后1周",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者返回时明显惊魂未定、心神不宁。透露数天前女儿试图刺伤她的创伤事件。报告听力损失对安全风险有影响。",
+        "otologic_history": "对大声音严重敏感；压力/焦虑加重耳鸣。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "正在看行为治疗师。服用非处方抗焦虑药物。",
+        "prior_management": "脊椎指压治疗师、精油、下颌线按摩。",
+        "patient_goals": "耳鸣评估。"
+      },
+      "tests": [
+        {
+          "name": "高频测听",
+          "timepoint_label": "耳鸣评估",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳9,000-20,000 Hz中度至中重度听力损失。",
+          "numeric_results": null
+        },
+        {
+          "name": "响度不适阈（LDL）",
+          "timepoint_label": "耳鸣评估",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图22.2"
+          ],
+          "key_findings": "言语和纯音响度耐受度严重降低。",
+          "numeric_results": {
+            "Tone LDLs": "各频率65-75 dB HL",
+            "Speech LDL (UCL)": "70 dB HL"
+          }
+        },
+        {
+          "name": "耳鸣评估",
+          "timepoint_label": "耳鸣评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "因患者无法忍受测试程序而未能完成。拒绝填写问卷。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "V2后6周",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "平衡困难加重。转头和起床时有症状。走路需要支撑。1周前报告复视。",
+        "otologic_history": "头晕、双耳疼痛、耳鸣、间歇性眩晕。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "多次跌倒、头痛、焦虑/抑郁、腿/脚麻木刺痛。服用Nature-throid、B12、维生素D、鱼油、镁、锌、生物素。",
+        "prior_management": "因费用停止脊椎指压治疗。",
+        "patient_goals": "前庭评估。"
+      },
+      "tests": [
+        {
+          "name": "眩晕残障量表（DHI）",
+          "timepoint_label": "前庭评估",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "显示严重残障。",
+          "numeric_results": {
+            "Score": "54"
+          }
+        },
+        {
+          "name": "vHIT",
+          "timepoint_label": "前庭评估",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "获得反应但因患者很快恶心而不得不中止。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": "与V3同日",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者前来进行助听器验配。",
+        "otologic_history": "患者一直在做脱敏练习但误解指示，数周来'非常大声'地播放音乐。",
+        "noise_exposure_history": null,
+        "medical_psych_history": null,
+        "prior_management": "脱敏练习。",
+        "patient_goals": "助听器验配。"
+      },
+      "tests": [
+        {
+          "name": "响度不适阈（LDL）",
+          "timepoint_label": "验配前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图22.3"
+          ],
+          "key_findings": "重复测量发现在正常范围内，较V2显著改善。",
+          "numeric_results": {
+            "Tone LDLs": "90-110 dB HL",
+            "Speech LDL": "100-105 dB HL"
+          }
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "验配前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "确认轻度斜降至中度高频感音神经性听力损失。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧轻度至中度高频感音神经性听力损失。初次评估因明显焦虑而复杂化，导致声导抗和声反射测试不完整。后续耳鸣评估显示响度不适阈严重降低（65-75 dB HL），提示听觉过敏，但经过脱敏努力后在助听器验配时已正常化（90-110 dB HL）。由于患者恶心和焦虑，前庭评估基本无定论。",
+  "counseling_points": [
+    "解释焦虑和压力可以显著加重耳鸣、头晕和声音敏感。",
+    "讨论'混乱叙事'并帮助患者专注于管理的具体步骤。",
+    "澄清脱敏练习的正确方法（从轻声开始，而非大声）以避免进一步不适。",
+    "建议多学科方法，包括心理学/精神科和神经内科，以解决创伤、焦虑和躯体症状的复杂相互作用。"
+  ],
+  "notes_for_actor": [
+    "表现出'混乱叙事'：用不连贯、组织不良的短语说话。",
+    "表现出高度焦虑、分心，回答直接问题时含糊不清。",
+    "第二次就诊（耳鸣评估）时，显得明显惊魂未定并透露关于女儿的创伤。",
+    "抱怨各种似乎与听力无关的症状（足痛、足凉、挤压感）。",
+    "测试过程中容易恶心或头晕。"
+  ]
+}

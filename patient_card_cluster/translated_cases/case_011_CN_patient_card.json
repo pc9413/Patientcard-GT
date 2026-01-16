@@ -1,0 +1,158 @@
+{
+  "case_id": "elements_case_01",
+  "title": "双侧传导性听力损失（耳硬化症）",
+  "demographics": {
+    "age_years": 26,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我的听力下降已经好几年了，而且似乎越来越差。",
+  "problem_summary": {
+    "onset": "数年前",
+    "course": "进行性",
+    "laterality": "双侧",
+    "associated_symptoms": "咀嚼时听力困难；在嘈杂环境中比安静环境听得更好。",
+    "functional_impact": "交流困难，尤其是进食时。",
+    "goals_motivation": "寻求诊断和治疗方案。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告数年来听力进行性下降。她注意到咀嚼时听力更困难（咀嚼性听力减退），但出人意料地在嘈杂环境中比安静环境言语理解更好（Willis听觉过敏）。",
+        "otologic_history": "母亲报告患者幼时曾有耳部感染，但患者对此无记忆。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "患者及家人眼白略呈蓝色（蓝巩膜）。",
+        "prior_management": "患者未曾接受过治疗。",
+        "patient_goals": "诊断和治疗。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "听力图（第206页）"
+          ],
+          "key_findings": "双侧传导性听力损失。低频上升型（僵硬型配置）。骨导正常，2000 Hz处有切迹（Carhart切迹）。存在明显气骨导差。",
+          "numeric_results": {
+            "Right_AC_250Hz": "约30-35 dB HL",
+            "Left_AC_250Hz": "约40-45 dB HL",
+            "Bone_Conduction": "0-10 dB HL（正常）",
+            "Carhart_Notch": "2000 Hz骨导切迹"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "言语识别阈（SRT）与纯音平均听阈一致。双耳言语识别率（SRS）优秀。",
+          "numeric_results": {
+            "SRT_Right": "25 dB HL",
+            "SRT_Left": "35 dB HL",
+            "SRS_Right": "98%",
+            "SRS_Left": "100%"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "鼓室图（第206页）",
+            "听力学数据表"
+          ],
+          "key_findings": "A型鼓室图，静态声导纳正常。",
+          "numeric_results": {
+            "Static_Compliance_Right": "0.7 cc",
+            "Static_Compliance_Left": "0.65 cc"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "同侧和对侧声反射在设备极限下均缺失。",
+          "numeric_results": {
+            "ARTs_Ipsi": "缺失",
+            "ARTs_Contra": "缺失"
+          }
+        },
+        {
+          "name": "ABR",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "所有波绝对潜伏期延长；波间潜伏期正常；潜伏期-强度函数正常。符合传导性病变。",
+          "numeric_results": null
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "TEOAE缺失。音衰试验阴性。",
+          "numeric_results": {
+            "TEOAE": "缺失",
+            "Tone_Decay_Right": "60秒内0 dB",
+            "Tone_Decay_Left": "60秒内5 dB"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧进行性传导性听力损失，特征为低频僵硬型上升构型和2000 Hz处的Carhart切迹。尽管鼓室图为A型且静态声导纳正常，但声反射缺失，TEOAE也缺失。言语识别率优秀。听力学特征结合家族史和蓝巩膜的体征，强烈提示双侧耳硬化症。",
+  "counseling_points": [
+    "您的听力损失是'传导性'的，意味着声音不能有效地到达内耳，可能是由于中耳听骨僵硬所致。",
+    "这种疾病有家族遗传性；您姐妹的助听器和手术史非常相关。",
+    "您有两个主要选择：手术干预（镫骨切除术）或助听器放大。",
+    "我将转诊您至耳科医生（耳部外科医生）讨论手术选择并确认医学诊断。",
+    "如果您选择不做手术，鉴于您优秀的言语理解能力，助听器效果可能会很好。"
+  ],
+  "notes_for_actor": [
+    "如果被问到眼睛，提及有人说您的眼白看起来略带蓝色。",
+    "强调在聚会或嘈杂餐厅中比安静房间听得更好（Willis听觉过敏）。",
+    "提及咀嚼会使听力更困难（咀嚼性听力减退）。",
+    "您知道姐妹们有听力损失；一位做了手术，一位戴助听器。"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "case_id": "Case26_顺铂耳毒性",
+  "title": "耳毒性与顺铂",
+  "demographics": {
+    "age_years": 39,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我在第一次化疗后双耳立即出现耳鸣。起初右耳更响，虽然强度有所下降，但耳鸣仍然存在。",
+  "problem_summary": {
+    "onset": "接受第一剂顺铂和吉西他滨后24小时内突发双侧耳鸣。",
+    "course": "耳鸣强度最初下降但持续存在；第二次用药后耳鸣再次加重并变为持续性。",
+    "laterality": "双侧。",
+    "associated_symptoms": "耳鸣（起初右耳更响）。最初未报告主观听力损失。",
+    "functional_impact": "患者担心恼人的耳鸣和潜在的听力困难。",
+    "goals_motivation": "在睾丸癌化疗期间监测听力。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者6月中旬诊断为睾丸癌。7月初手术。9月开始化疗（顺铂和吉西他滨）。第一剂后24小时出现双侧耳鸣。治疗后6天转诊听力学检查。",
+        "otologic_history": "既往无相关病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "睾丸癌。",
+        "prior_management": "无。",
+        "patient_goals": "建立基线（功能性）听力状态并监测耳毒性。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "第一剂后（功能基线）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表26.1"
+          ],
+          "key_findings": "250-4000 Hz听力正常。6000和8000 Hz双侧轻度感音神经性听力损失。",
+          "numeric_results": {
+            "右耳250-4000Hz": "10-15 dB HL",
+            "左耳250-4000Hz": "5-20 dB HL",
+            "右耳6000Hz": "25 dB HL",
+            "右耳8000Hz": "20 dB HL",
+            "左耳6000Hz": "25 dB HL",
+            "左耳8000Hz": "20 dB HL"
+          }
+        },
+        {
+          "name": "高频测听（HFA）",
+          "timepoint_label": "第一剂后（功能基线）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表26.1"
+          ],
+          "key_findings": "可测阈值达14,000 Hz；16,000 Hz无反应（NR）。",
+          "numeric_results": {
+            "右耳9000Hz": "25 dB HL",
+            "右耳10000Hz": "20 dB HL",
+            "右耳11200Hz": "25 dB HL",
+            "右耳12500Hz": "25 dB HL",
+            "右耳14000Hz": "50 dB HL",
+            "左耳9000Hz": "25 dB HL",
+            "左耳10000Hz": "25 dB HL",
+            "左耳11200Hz": "25 dB HL",
+            "左耳12500Hz": "30 dB HL",
+            "左耳14000Hz": "55 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "第一剂后（功能基线）",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "言语识别阈和言语识别率均正常且优秀。",
+          "numeric_results": {
+            "SRT右耳": "15 dB HL",
+            "SRT左耳": "15 dB HL",
+            "WRS右耳": "100%",
+            "WRS左耳": "100%"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "第一剂后（功能基线）",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双侧鼓室图正常。",
+          "numeric_results": {}
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "第一剂后（功能基线）",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "500-4000 Hz同侧和对侧反射均存在。500和1000 Hz衰减阴性。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者在计划的第三剂前24小时返诊（已接受第二剂）。报告第二剂后24小时内双侧耳鸣加重且未减轻。未报告主观听力敏感度改变。",
+        "otologic_history": "上次就诊后已接受第二剂顺铂。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "化疗进行中。",
+        "prior_management": "监测中。",
+        "patient_goals": "第三剂前监测状态。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "第二剂后/第三剂前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表26.2"
+          ],
+          "key_findings": "右耳：250-500 Hz轻度感音神经性听力损失（新发），1-4k升至正常，4k以上斜降至轻度感音神经性听力损失。左耳：250-4k正常，4k以上斜降至轻度感音神经性听力损失。特定频率显著变化（>10dB）。",
+          "numeric_results": {
+            "右耳250Hz": "25 dB HL（变化10 dB）",
+            "右耳500Hz": "20 dB HL（变化10 dB）",
+            "右耳8000Hz": "40 dB HL（变化20 dB）",
+            "左耳6000Hz变化": "有显著变化",
+            "左耳8000Hz变化": "有显著变化"
+          }
+        },
+        {
+          "name": "高频测听（HFA）",
+          "timepoint_label": "第二剂后/第三剂前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表26.2"
+          ],
+          "key_findings": "双耳高频阈值显著偏移。",
+          "numeric_results": {
+            "右耳9000Hz": "50 dB HL（变化25 dB）",
+            "右耳10000Hz": "50 dB HL（变化30 dB）",
+            "右耳12500Hz": "60 dB HL（变化35 dB）",
+            "右耳14000Hz": "50 dB HL（变化0 dB）",
+            "左耳9000Hz": "45 dB HL",
+            "左耳10000Hz": "50 dB HL",
+            "左耳11200Hz": "50 dB HL",
+            "左耳12500Hz": "55 dB HL",
+            "左耳14000Hz": "55 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "第二剂后/第三剂前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "因患者未感到言语理解困难而未测试。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为顺铂诱导的耳毒性，特征为双侧耳鸣和进行性高频感音神经性听力损失。初始测试仅显示轻度高频损失，但在第二剂后，双侧扩展高频（9000-14,000 Hz）以及标准频率（包括右耳低频）均观察到显著阈值偏移。尽管有这些客观变化，患者尚未报告主观言语理解困难。",
+  "counseling_points": [
+    "解释耳鸣和高频听力测试的变化是顺铂化疗的副作用。",
+    "告知患者虽然目前言语理解仍良好，但高频听力损失显著，需要密切监测。",
+    "讨论在治疗期间保护听力（避免大声噪音）以防止对耳朵造成叠加损伤的重要性。",
+    "告知这些结果将与肿瘤科医生分享，讨论继续当前用药方案的风险/收益。"
+  ],
+  "notes_for_actor": [
+    "扮演一位对癌症治疗感到焦虑但对持续耳鸣越来越恼火的患者。",
+    "您还没有感觉到与人交谈有困难，但耳鸣让您分心。",
+    "您担心耳鸣意味着耳朵正在受到永久性损伤。"
+  ]
+}

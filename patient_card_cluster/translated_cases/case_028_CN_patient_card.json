@@ -1,0 +1,220 @@
+{
+  "case_id": "Case39_迷路瘘管（上半规管裂）",
+  "title": "迷路瘘管（上半规管裂）",
+  "demographics": {
+    "age_years": 43,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我左耳有严重的自听过强、听觉过敏和搏动性耳鸣。大声音和用力会让我头晕，我甚至能听到自己眼球转动的声音。",
+  "problem_summary": {
+    "onset": "眩晕始于数年前；过去12到18个月症状加重。",
+    "course": "自听过强和过敏感进行性加重；眩晕为发作性。",
+    "laterality": "左耳",
+    "associated_symptoms": "Tullio现象（大声音诱发头晕）、Hennebert征（压力/用力诱发头晕）、振动幻视（头部运动时视野跳动）、自听过强。",
+    "functional_impact": "举重物、排便或自己说话可诱发眩晕。",
+    "goals_motivation": "寻求眩晕和听觉症状的解释。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告左耳发作性'真正'旋转性眩晕、听觉过敏和搏动性耳鸣。症状由大声音和用力诱发。",
+        "otologic_history": "报告能听到眼球转动声。",
+        "noise_exposure_history": null,
+        "medical_psych_history": null,
+        "prior_management": "由初级保健医生转诊。",
+        "patient_goals": "诊断和管理。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图39.1"
+          ],
+          "key_findings": "右耳正常。左耳250-500 Hz轻度传导性听力损失，1000-8000 Hz升至正常。低频存在显著气骨导差。",
+          "numeric_results": {
+            "右耳气导阈值": "250-8000 Hz为0-10 dB HL",
+            "左耳气导阈值": "250 Hz为35 dB HL，500 Hz为30 dB HL，1000 Hz为15 dB HL",
+            "左耳骨导阈值": "250 Hz为0 dB HL，500 Hz为5 dB HL",
+            "左耳气骨导差": "250 Hz约35 dB，500 Hz约25 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图39.1"
+          ],
+          "key_findings": "双耳言语识别阈和言语识别率均正常优秀。",
+          "numeric_results": {
+            "SRT右耳": "8 dB HL",
+            "SRT左耳": "10 dB HL",
+            "WRS右耳": "100% @ 50 dB HL",
+            "WRS左耳": "100% @ 55 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图39.1"
+          ],
+          "key_findings": "双侧A型鼓室图正常。患者报告左耳测试时'轻微头晕'。",
+          "numeric_results": {
+            "右耳压力": "10 daPa",
+            "左耳压力": "-5 daPa",
+            "右耳声顺值": "1.2 mL",
+            "左耳声顺值": "1.1 mL"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图39.1"
+          ],
+          "key_findings": "双侧反射在正常水平引出（鉴于左耳传导成分，这是反常发现）。患者报告左耳刺激时头晕并向左倾斜。",
+          "numeric_results": {
+            "同侧阈值": "85-90 dB HL（500-2000 Hz）",
+            "对侧阈值": "85-95 dB HL（500-2000 Hz）"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "神经耳科门诊",
+      "history": {
+        "present_illness": "眩晕诱因随访。"
+      },
+      "tests": [
+        {
+          "name": "诊室检查（Valsalva）",
+          "timepoint_label": null,
+          "ear": "左耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "捏鼻Valsalva动作诱发下跳扭转性眼震（快相顺时针）。提示上半规管受累。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "听力学（前庭）",
+      "history": {
+        "present_illness": "神经耳科会诊后返诊进行VNG和cVEMP检查。"
+      },
+      "tests": [
+        {
+          "name": "视频眼震电图（VNG）",
+          "timepoint_label": null,
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图39.2"
+          ],
+          "key_findings": "眼动、位置和冷热试验结果正常。无显著单侧减弱或优势偏向。",
+          "numeric_results": {
+            "单侧减弱": "7%（左耳减弱 - 无显著意义）",
+            "优势偏向": "1%（右向 - 无显著意义）",
+            "总眼速": "129 度/秒"
+          }
+        },
+        {
+          "name": "颈肌前庭诱发肌源性电位（cVEMP）",
+          "timepoint_label": null,
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图39.3"
+          ],
+          "key_findings": "双侧反应存在。左侧幅度大于右侧，但不对称比在正常范围内。存在传导性听力损失而cVEMP存在是关键诊断指标。",
+          "numeric_results": {
+            "不对称比": "23%",
+            "刺激": "500 Hz短纯音"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": null,
+      "setting": "影像学",
+      "history": {
+        "present_illness": "根据听力学和神经耳科检查结果转诊CT。"
+      },
+      "tests": [
+        {
+          "name": "CT扫描",
+          "timepoint_label": null,
+          "ear": "左耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图39.4"
+          ],
+          "key_findings": "显示左侧上半规管上方骨质裂开（缺失）。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为左耳低频传导性听力损失，但反常的是鼓室导抗和声反射均正常。前庭检测显示压力和声音诱发的眩晕（Hennebert征和Tullio现象），且尽管存在传导成分但cVEMP反应保留。这一系列发现——特别是'第三窗'效应——可诊断上半规管裂（SSCD），并经CT影像证实。",
+  "counseling_points": [
+    "您的听力测试显示'传导性'听力损失，但与常见的中耳感染或听骨问题不同，您的中耳功能正常（声反射证明）。",
+    "问题是覆盖上方平衡管（上半规管）的骨质变薄或有孔洞。这在内耳中起到'第三窗'的作用。",
+    "这个'第三窗'允许声能泄漏到平衡系统，这就是为什么大声音会让您头晕，以及为什么您会如此响亮地听到身体内部声音（如眼球转动）。",
+    "治疗选择从避免诱因（大声音、用力）到手术修复（封堵半规管）不等，取决于症状对您的困扰程度。"
+  ],
+  "notes_for_actor": [
+    "对身体内部声音表现出高度焦虑；强调您能'听到眼球转动'（刮擦声）而且自己说话声音轰鸣（自听过强）。",
+    "如果听力师播放大声音或在耳内加压，表现出明显头晕或轻微向左倾斜。",
+    "提到用力（如搬重箱子）会让房间旋转。"
+  ]
+}

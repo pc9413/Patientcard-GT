@@ -1,0 +1,132 @@
+{
+  "case_id": "case_4_2",
+  "title": "听神经病变：左侧大型桥小脑角肿瘤",
+  "demographics": {
+    "age_years": 36,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我左耳有爆裂声和间歇性高频耳鸣。我还注意到左侧脸有刺痛感，左臂和左腿麻木。",
+  "problem_summary": {
+    "onset": "爆裂声约2个月前开始；面部刺痛始于数月前；肢体麻木始于2周前。",
+    "course": "进行性，近期出现肢体麻木。",
+    "laterality": "左侧",
+    "associated_symptoms": "间歇性高频耳鸣、左侧面部轻度间歇性刺痛、左臂和左腿麻木。",
+    "functional_impact": "最初报告无听力问题，但追问后承认左耳稍有困难（'不如右耳好'）。",
+    "goals_motivation": "评估听觉和神经症状。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊（专科中心）",
+      "history": {
+        "present_illness": "患者经外院耳鼻喉科医生评估后转诊。主要症状为左耳爆裂声（2个月）。同时报告间歇性高频耳鸣和神经症状（面部刺痛、肢体麻木）。",
+        "otologic_history": "除当前症状外，无特殊既往病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "神经症状（刺痛/麻木）提示中枢神经系统受累。",
+        "prior_management": "外院耳鼻喉科评估；初次言语识别率双侧均优秀。",
+        "patient_goals": "诊断症状原因。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图4-5"
+          ],
+          "key_findings": "双耳纯音阈值基本正常。",
+          "numeric_results": {
+            "RE_thresholds": "0-20 dB HL（250-8000 Hz）",
+            "LE_thresholds": "0-20 dB HL（250-4000 Hz），8000 Hz轻度下降"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图4-5"
+          ],
+          "key_findings": "本中心左耳言语识别率下降至80%（初次为优秀）。高强度测试未观察到回跌现象。",
+          "numeric_results": {
+            "WRS_LE": "80%（文本）/ 92%（图4-5标注）",
+            "WRS_RE": "92%（图4-5标注）"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "左耳刺激时对侧声反射缺失，右耳刺激时正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "ABR",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图4-6"
+          ],
+          "key_findings": "左耳：I波清晰，但后续波难以辨认/潜伏期异常。右耳：四个明显波形，但V波缺失或明显减弱（提示大型对侧肿瘤造成脑干压迫）。",
+          "numeric_results": {
+            "LE_Wave_I_latency": "1.44 msec",
+            "LE_Last_Large_Wave": "7.2 msec（若为V波，则严重异常）",
+            "RE_Last_Large_Wave": "4.72 msec（作为V波出现过早）"
+          }
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "影像学",
+          "ear": "左耳",
+          "condition": "CT扫描",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图4-7"
+          ],
+          "key_findings": "CT显示左侧桥小脑角大型占位病变。病理证实为神经鞘瘤。",
+          "numeric_results": {
+            "Tumor_Size": "4-5 cm"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "这位36岁女性患者双耳纯音听敏度正常，但左侧存在明显蜗后征象。主要发现包括左耳言语识别率下降（80%）、左耳刺激时声反射缺失以及ABR结果严重异常。ABR不仅显示患侧左耳异常，未受累的右耳也存在异常（V波缺失/减弱），提示脑干受压。影像学证实左侧大型（4-5 cm）听神经鞘瘤。本病例强调大型肿瘤可在纯音阈值正常的情况下存在，且细微的神经症状（面部刺痛/麻木）是中枢神经系统受累的关键指标。",
+  "counseling_points": [
+    "解释纯音测试（听力正常）不能排除听神经通路的问题。",
+    "讨论面部刺痛/麻木与大型肿块压迫邻近结构之间的关联。",
+    "回顾ABR发现，特别是大型肿块如何通过压迫脑干影响'好耳'的测试结果。",
+    "因确诊大型肿块需立即转诊神经耳科/神经外科。"
+  ],
+  "notes_for_actor": [
+    "您是一名年轻患者（36岁），最初认为听力正常，但被问及后意识到左耳'不如'右耳好。",
+    "您可能更担心手臂/腿和面部的麻木，而非听力损失，因为听力损失很轻微。",
+    "提及左耳爆裂声是您注意到的第一个症状。"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "case_id": "Case64_人工耳蜗言语识别测试的新用途",
+  "title": "言语识别测试在人工耳蜗使用者咨询中的新用途",
+  "demographics": {
+    "age_years": 76,
+    "sex": "男性",
+    "primary_language": "英语",
+    "country_region": "美国"
+  },
+  "chief_complaint": "我在背景噪声中听力感到沮丧。感觉我用人工耳蜗的言语识别比手术前戴双侧助听器时更差。",
+  "problem_summary": {
+    "onset": "约40年的进行性语后听力损失。",
+    "course": "6个月前植入；最初效果好，但近期报告表现下降。",
+    "laterality": "双模式（左耳人工耳蜗，右耳助听器）。",
+    "associated_symptoms": "噪声中沮丧，感知注意力不集中（妻子报告）。",
+    "functional_impact": "嘈杂环境中困难；妻子觉得他漏听她说话。",
+    "goals_motivation": "高度积极改善听力；每周参加听觉康复训练。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "术前评估",
+      "history": {
+        "present_illness": "因重度感音神经性听力损失进行人工耳蜗候选评估。",
+        "otologic_history": "约40年进行性语后听力损失。",
+        "noise_exposure_history": "可能与职业噪声暴露有关。",
+        "medical_psych_history": "无重大变化。",
+        "prior_management": "正确验配的双侧Phonak Naida S V SP BTE助听器。",
+        "patient_goals": "改善言语识别。"
+      },
+      "tests": [
+        {
+          "name": "言语测听",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "表64.1"
+          ],
+          "figure_refs": [
+            "表64.1"
+          ],
+          "key_findings": "言语识别严重困难。符合FDA人工耳蜗标准。",
+          "numeric_results": {
+            "CNC单词（右耳助听）": "28%",
+            "CNC单词（左耳助听）": "16%",
+            "CNC单词（双耳助听）": "24%",
+            "AzBio安静（右耳助听）": "19%",
+            "AzBio安静（左耳助听）": "4%",
+            "AzBio安静（双耳助听）": "36%"
+          }
+        },
+        {
+          "name": "噪声下言语测试",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "表64.1"
+          ],
+          "figure_refs": [
+            "表64.1"
+          ],
+          "key_findings": "中度至重度信噪比损失。",
+          "numeric_results": {
+            "BKB-SIN SNR损失（右耳助听）": "12 dB",
+            "BKB-SIN SNR损失（左耳助听）": "15 dB",
+            "BKB-SIN SNR损失（双耳助听）": "13 dB"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊（术后6个月）",
+      "history": {
+        "present_illness": "患者报告噪声中表现下降并感到沮丧。妻子报告他漏听对话，似乎注意力不集中。",
+        "otologic_history": "6个月前左耳植入（Cochlear Nucleus Freedom Contour Advance）。右耳保留助听器。",
+        "noise_exposure_history": "遥控检查显示在噪声中频繁调整。",
+        "medical_psych_history": "无变化。",
+        "prior_management": "每周听觉康复训练。使用'日常'、'噪声'和'聚焦'程序。",
+        "patient_goals": "解决感知的听力表现下降。"
+      },
+      "tests": [
+        {
+          "name": "设备检查",
+          "timepoint_label": "术后",
+          "ear": "左耳",
+          "condition": "设备开启",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "患者显著调整了遥控器设置。音量高（8/9）而灵敏度低（7/20）。默认灵敏度通常为12。",
+          "numeric_results": {
+            "音量设置": "8（满分9）",
+            "灵敏度设置": "7（满分20）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "术后（用户设置）",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "表64.2"
+          ],
+          "figure_refs": [
+            "表64.2"
+          ],
+          "key_findings": "使用用户修改设置（音量8，灵敏度7）表现差。仅人工耳蜗得分（30%）低于术前双耳助听器得分（36%）。",
+          "numeric_results": {
+            "AzBio安静（仅人工耳蜗）": "30%",
+            "AzBio安静（双模式）": "42%"
+          }
+        },
+        {
+          "name": "噪声下言语测试",
+          "timepoint_label": "术后（用户设置）",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "表64.2"
+          ],
+          "figure_refs": [
+            "表64.2"
+          ],
+          "key_findings": "用户设置下中度信噪比损失。",
+          "numeric_results": {
+            "BKB-SIN SNR损失（日常程序）": "11 dB",
+            "BKB-SIN SNR损失（噪声程序）": "8.5 dB",
+            "BKB-SIN SNR损失（聚焦程序）": "5.0 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "术后（推荐设置）",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "表64.3"
+          ],
+          "figure_refs": [
+            "表64.3"
+          ],
+          "key_findings": "使用推荐设置（音量5，灵敏度12）重复测试。观察到显著改善。",
+          "numeric_results": {
+            "AzBio安静（仅人工耳蜗）": "72%",
+            "AzBio安静（双模式）": "88%"
+          }
+        },
+        {
+          "name": "噪声下言语测试",
+          "timepoint_label": "术后（推荐设置）",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "表64.3"
+          ],
+          "figure_refs": [
+            "表64.3"
+          ],
+          "key_findings": "与用户设置相比，推荐设置下信噪比损失显著改善。",
+          "numeric_results": {
+            "BKB-SIN SNR损失（日常程序）": "6.5 dB",
+            "BKB-SIN SNR损失（噪声程序）": "3.5 dB",
+            "BKB-SIN SNR损失（聚焦程序）": "0 dB"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者为双模式使用者（左耳人工耳蜗，右耳助听器），主诉表现下降。评估发现患者使用了不当的设备设置（高音量、低灵敏度），压缩了动态范围并降低了轻声的可听度。使用这些用户设置测试时，安静环境表现差（仅人工耳蜗30%）。恢复推荐设置（音量5，灵敏度12）后，安静环境（仅人工耳蜗72%）和噪声环境（聚焦程序信噪比损失正常/接近正常）均有临床显著改善。",
+  "counseling_points": [
+    "您的助听设备设置就像相机镜头；过多改变灵敏度会限制您能听到的声音范围。",
+    "将灵敏度降到7，您就切断了轻声言语，这就是为什么您觉得漏听对话。",
+    "将音量增加到8导致大声音被压缩，降低清晰度。",
+    "我们今天的测试证明恢复推荐设置（灵敏度12，音量5）可以使您安静环境的理解力翻倍，并显著改善您在噪声中的听力能力。",
+    "请尽量避免频繁调整遥控器；让自动功能（SmartSound）为您管理环境。"
+  ],
+  "notes_for_actor": [
+    "扮演一位积极但沮丧的患者。",
+    "您应该经常摆弄遥控器或提到您不断调整它试图听得更好。",
+    "表示不相信植入物在工作，因为您觉得以前的助听器听得更好。",
+    "您的妻子（如果在场或被提及）抱怨您'走神'或注意力不集中，但您觉得只是听不到。"
+  ]
+}

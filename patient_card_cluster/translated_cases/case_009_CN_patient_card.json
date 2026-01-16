@@ -1,0 +1,247 @@
+{
+  "case_id": "case_5_2",
+  "title": "三叉神经鞘瘤伴脑干压迫",
+  "demographics": {
+    "age_years": 32,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我一直有严重的头痛和头顶疼痛。最近我注意到右侧脸麻木，双耳耳鸣，而且无法忍受大声音。",
+  "problem_summary": {
+    "onset": "就诊前约1年。",
+    "course": "进行性。从头顶疼痛/头痛开始，随后出现一过性右侧面部疼痛，然后是面部麻木（5个月后），最后是双侧耳鸣和声音不耐受。",
+    "laterality": "双侧听觉症状（耳鸣）；右侧面部症状。",
+    "associated_symptoms": "头顶疼痛、双颞侧头痛、右侧面部麻木（眼睛、上唇、鼻子）、听觉过敏（声音不耐受）。",
+    "functional_impact": "无法忍受大声音，持续疼痛/麻木。",
+    "goals_motivation": "诊断和缓解神经及听觉症状。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊（术前）",
+      "history": {
+        "present_illness": "患者有1年头痛史和5个月右侧面部麻木史。症状加重，出现双侧耳鸣和听觉过敏。",
+        "otologic_history": "无特殊既往耳科病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "诊断有鼻窦疾病，偶发面部疼痛。",
+        "prior_management": "症状加重后转诊听力学检查。",
+        "patient_goals": "评估听觉症状。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-5"
+          ],
+          "key_findings": "双耳阈值基本正常。",
+          "numeric_results": {
+            "thresholds": "250-8000 Hz为0-15 dB HL（图5-5目测估计）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-5"
+          ],
+          "key_findings": "30 dB感觉级时识别率优秀，但右耳在高强度时显示'回跌'现象。",
+          "numeric_results": {
+            "RE_score": "100%",
+            "LE_score": "92%"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表5-1"
+          ],
+          "key_findings": "右耳对侧声反射升高或缺失；左耳临界异常。",
+          "numeric_results": {
+            "Stim_Right_500Hz": "112 dB HL",
+            "Stim_Right_1k_2k_4k": "NR（无反应）",
+            "Stim_Left_500Hz": "100 dB HL",
+            "Stim_Left_1k_2k": "90 dB HL",
+            "Stim_Left_4k": "110 dB HL"
+          }
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-6",
+            "图5-7"
+          ],
+          "key_findings": "右耳：I波大，IV-V波复合体小且难以观察。I-III波间期略延长。左耳：正常。V波双耳间潜伏期差异（ILD）异常。",
+          "numeric_results": {
+            "RE_Wave_I_amp": "0.8 µvolts",
+            "RE_Wave_IV-V_amp": "0.17 µvolts",
+            "RE_I-III_latency": "2.44 msec",
+            "Wave_V_ILD": "0.6 msec"
+          }
+        },
+        {
+          "name": "CT扫描",
+          "timepoint_label": "术前",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-8"
+          ],
+          "key_findings": "脑桥外侧延伸至桥小脑角的占位病变。肿瘤约4 cm，起源于三叉神经（第V脑神经）。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊（术后4个月）",
+      "history": {
+        "present_illness": "三叉神经鞘瘤手术切除后随访。",
+        "otologic_history": "肿瘤已切除；第V、VII、VIII脑神经被推移但保留。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "恢复良好。",
+        "prior_management": "手术。",
+        "patient_goals": "复查。耳鸣持续，但声音不耐受已消退。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "术后",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳基本无变化（正常）。",
+          "numeric_results": null
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "术后",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳识别率优秀，无'回跌'现象。",
+          "numeric_results": null
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "术后",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表5-1"
+          ],
+          "key_findings": "右耳声反射现可引出。左耳声反射阈值较术前降低。",
+          "numeric_results": {
+            "Stim_Right_500Hz": "90 dB HL",
+            "Stim_Right_1000Hz": "85 dB HL",
+            "Stim_Right_2000Hz": "85 dB HL",
+            "Stim_Right_4000Hz": "105 dB HL"
+          }
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "术后",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-6"
+          ],
+          "key_findings": "潜伏期变化不大，但与术前相比，I波幅度下降，V波幅度明显增加。",
+          "numeric_results": null
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "研究随访（术后5年）",
+      "history": {
+        "present_illness": "长期随访。",
+        "otologic_history": "既往肿瘤切除史。",
+        "noise_exposure_history": null,
+        "medical_psych_history": "除耳鸣外完全康复。",
+        "prior_management": null,
+        "patient_goals": "参与研究项目。"
+      },
+      "tests": [
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "随访",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-6"
+          ],
+          "key_findings": "与术后4个月相比，V波潜伏期缩短0.6 msec（提示可塑性/神经恢复）。",
+          "numeric_results": {
+            "Latency_Change": "-0.6 msec改善"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "这位32岁女性患者听敏度正常，但右耳存在蜗后征象（回跌、声反射缺失、ABR形态异常）。影像学显示大型三叉神经（第V脑神经）鞘瘤压迫脑干/桥小脑角。手术切除后，听觉过敏和'回跌'现象消失，声反射恢复，ABR幅度比值正常化（V波幅度增加）。长期随访显示潜伏期明显改善，提示减压后听觉通路的神经可塑性和恢复。",
+  "counseling_points": [
+    "解释听力损失症状（回跌、处理问题）是由肿瘤压迫听神经和脑干引起的，尽管肿瘤起源于面部感觉神经（三叉神经）。",
+    "讨论'回跌'现象：低音量时听力良好，但由于神经压迫，声音变大时清晰度反而下降。",
+    "强调手术的积极结果：听敏度保留，神经功能恢复（声反射恢复，ABR改善）。",
+    "关于持续耳鸣：虽然肿瘤已切除，但由于先前的神经应激或中枢改变，耳鸣可能持续存在，但听觉过敏（声音敏感）已消退。"
+  ],
+  "notes_for_actor": [
+    "术前阶段，您正在经历疼痛（头痛），对面部麻木感到焦虑。",
+    "您特别被大声音困扰（听觉过敏）——如果听力师说话太大声或播放大声的音调，会有退缩反应。",
+    "术后，您对疼痛和声音敏感消失感到轻松，但仍能听到耳鸣。",
+    "5年后，您配合并对自己恢复的'研究'方面感兴趣。"
+  ]
+}

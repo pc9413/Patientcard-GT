@@ -1,0 +1,128 @@
+{
+  "case_id": "case_5_12",
+  "title": "单侧声创伤伴耳鸣和听觉过敏",
+  "demographics": {
+    "age_years": 59,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "5个月前我开枪后，左耳听到一声很响的'砰'声，听力立即下降。从那以后，我一直有持续的高频耳鸣、耳闷感和对大声音的敏感。",
+  "problem_summary": {
+    "onset": "评估前5个月突然发病。",
+    "course": "稳定；事件发生2个月后口服类固醇疗程后无改善。",
+    "laterality": "左耳",
+    "associated_symptoms": "耳闷感、耳鸣（高频、持续、干扰注意力）、听觉过敏。",
+    "functional_impact": "在群体和各种交流环境中理解言语困难；耳鸣极度干扰注意力。",
+    "goals_motivation": "寻求听力损失和困扰症状的评估和处理。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2014-05-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者在开手枪后立即出现突发性听力下降、耳闷感、耳鸣和听觉过敏。她描述在事件中听到'砰'的一声。2个月后寻求治疗，完成口服类固醇疗程但无改善。",
+        "otologic_history": "无耳科病史或耳部手术史。",
+        "noise_exposure_history": "特定的声创伤事件（手枪射击）。无其他显著噪声暴露史。",
+        "medical_psych_history": "无显著健康史报告。",
+        "prior_management": "口服类固醇（损伤后2个月延迟治疗）。",
+        "patient_goals": "评估听力和症状。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.12"
+          ],
+          "key_findings": "右耳4000 Hz以内听敏度正常，6-8 kHz轻微斜降至轻度损失。左耳低频（250-1500 Hz）轻度感音神经性听力损失，2000 Hz略有恢复，然后3000-4000 Hz斜降至中度损失，6000-8000 Hz恢复至轻度损失。",
+          "numeric_results": {
+            "RE_PTA": "正常范围（约10 dB）",
+            "LE_250_1500Hz": "30-40 dB HL",
+            "LE_2000Hz": "20 dB HL",
+            "LE_3000_4000Hz": "45-50 dB HL",
+            "LE_6000_8000Hz": "25-35 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.12"
+          ],
+          "key_findings": "右耳言语识别率优秀。左耳言语识别率下降，与耳蜗损伤一致。",
+          "numeric_results": {
+            "RE_SRT": "10 dB HL",
+            "RE_WRS": "100% @ 60 dB HL",
+            "LE_SRT": "33 dB HL",
+            "LE_WRS": "72% @ 75 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.12"
+          ],
+          "key_findings": "右耳正常（A型）。左耳声导纳过高（Ad型）。",
+          "numeric_results": {
+            "RE_Static_Admittance": "1.50 mmho",
+            "LE_Static_Admittance": "2.20 mmho（过高）",
+            "RE_Pressure": "0 daPa",
+            "LE_Pressure": "-20 daPa"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.12"
+          ],
+          "key_findings": "尽管左耳鼓室图声导纳过高，500-4000 Hz同侧和对侧刺激时声反射阈值正常。",
+          "numeric_results": {
+            "Reflex_Levels": "一般在85-100 dB HL范围"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为左耳单侧不规则感音神经性听力损失，特征为低频轻度损失和3-4 kHz处中度切迹，符合声创伤。左耳言语识别率下降（72%），表明中度困难。左侧鼓膜声导纳过高（Ad型），但声反射完好。",
+  "counseling_points": [
+    "解释那声'砰'和随后的听力损失可能是由手枪的高强度脉冲噪声造成的，损伤了内耳结构。",
+    "讨论虽然类固醇治疗是适当的，但治疗延迟可能限制了其效果，目前的听力水平可能是永久性的。",
+    "建议进行左耳助听器评估，以改善群体中的交流并帮助掩盖耳鸣。",
+    "如果助听器在噪声中效果不足，建议使用辅助听觉技术（HAT）。",
+    "提供耳鸣管理策略和听觉过敏脱敏咨询。",
+    "强调在未来任何噪声暴露时佩戴听力防护（耳塞/耳罩）以保护残余听力的重要性。"
+  ],
+  "notes_for_actor": [
+    "表现出耳鸣非常困扰；是持续的高频响声，很难集中注意力。",
+    "提及大声音（听觉过敏）在左耳会感到身体不适。",
+    "您对药物没有帮助以及症状持续5个月感到沮丧。"
+  ]
+}

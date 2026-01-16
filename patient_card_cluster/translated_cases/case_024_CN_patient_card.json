@@ -1,0 +1,243 @@
+{
+  "case_id": "Case52_头部外伤后前庭问题和耳鸣",
+  "title": "头部外伤后前庭问题和耳鸣的评估与管理",
+  "demographics": {
+    "age_years": 71,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "当我移动头部时，有一种奇怪的头晕感觉，不是完全的旋转，但当我躺下或在床上翻身时会有短暂的剧烈眩晕。我的眼睛似乎跟不上头部的运动，而且自从事故以来耳鸣明显加重了。",
+  "problem_summary": {
+    "onset": "症状在机动车事故（伴头部外伤）后立即开始。",
+    "course": "最初持续的眩晕/恶心在3天后改善为短暂发作。事故后耳鸣加重。平衡障碍持续存在。",
+    "laterality": "双侧听力损失；右侧前庭受累（良性阵发性位置性眩晕和前庭病变）。",
+    "associated_symptoms": "视物振动（头部运动时视物模糊）、暗处平衡障碍、阅读困难、因耳鸣导致睡眠障碍。",
+    "functional_impact": "行走需要扶墙或家具、阅读报纸困难、入睡困难。",
+    "goals_motivation": "希望解决头晕问题、改善平衡并管理耳鸣。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学与前庭门诊",
+      "history": {
+        "present_illness": "71岁男性，机动车事故头部外伤后就诊。立即出现持续眩晕/恶心/呕吐，3天后改善。现报告位置性眩晕和整体平衡障碍/视物振动。",
+        "otologic_history": "入院时未报告听力状态改变。",
+        "noise_exposure_history": "未说明。",
+        "medical_psych_history": "CT扫描无异常。事故后使用前庭抑制剂治疗5天。",
+        "prior_management": "已逐渐停用抑制剂药物。",
+        "patient_goals": "诊断和管理头晕及耳鸣。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双侧对称性轻度至中重度感音神经性听力损失。",
+          "numeric_results": {}
+        },
+        {
+          "name": "耳鸣评估",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "耳鸣匹配为3 kHz纯音。残余抑制阳性（60秒噪声后变轻）。",
+          "numeric_results": {
+            "音调匹配": "3 kHz",
+            "响度匹配": "20 dB SL",
+            "THI评分": "73（重度残障）"
+          }
+        },
+        {
+          "name": "前庭评估（VNG/冷热试验/旋转椅）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "右侧单侧减弱。摇头诱发短暂左向眼震。眼动测试正常。",
+          "numeric_results": {
+            "冷热试验减弱": "右侧50%",
+            "DHI评分": "85（重度）"
+          }
+        },
+        {
+          "name": "Dix-Hallpike试验",
+          "timepoint_label": "基线",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "右后半规管BPPV阳性。剧烈眩晕和上跳扭转性眼震。",
+          "numeric_results": {}
+        },
+        {
+          "name": "动态视敏度（DVA）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "头部运动时明显下降，符合前庭眼反射损害。",
+          "numeric_results": {
+            "静态": "82%",
+            "水平摇头": "42%",
+            "垂直摇头": "60%"
+          }
+        },
+        {
+          "name": "姿势稳定性测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "福田步进试验显示右转。动态平面闭眼时跌倒（前庭脊髓反射损害）。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "诊断后立即进行BPPV治疗。",
+        "otologic_history": "同V1。",
+        "noise_exposure_history": "无",
+        "medical_psych_history": "无",
+        "prior_management": "无",
+        "patient_goals": "解决位置性眩晕。"
+      },
+      "tests": [
+        {
+          "name": "耳石复位手法（Gans手法）",
+          "timepoint_label": "治疗",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "进行Gans复位手法。两次手法后，诱发体位无症状。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": "治疗后1周",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "复诊检查BPPV状态。患者报告无眩晕但头部运动时持续头晕。",
+        "otologic_history": "无",
+        "noise_exposure_history": "无",
+        "medical_psych_history": "无",
+        "prior_management": "1周前进行Gans复位手法。",
+        "patient_goals": "确认BPPV清除。"
+      },
+      "tests": [
+        {
+          "name": "位置试验",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "Dix-Hallpike、侧卧位和深悬头位试验均为阴性。VAST最初阳性后转阴（归因于BPPV消退）。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": "前庭康复治疗后（约4-5周）",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "完成4周前庭康复训练（VRT）和助听器试戴。",
+        "otologic_history": "已验配助听器。",
+        "noise_exposure_history": "无",
+        "medical_psych_history": "无",
+        "prior_management": "前庭康复训练和助听器。",
+        "patient_goals": "评估代偿情况和耳鸣状态。"
+      },
+      "tests": [
+        {
+          "name": "自评量表",
+          "timepoint_label": "康复后",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "头晕残障和耳鸣残障显著改善。",
+          "numeric_results": {
+            "DHI评分": "4",
+            "THI评分": "24"
+          }
+        },
+        {
+          "name": "动态视敏度（DVA）",
+          "timepoint_label": "康复后",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "提示前庭眼反射功能恢复。",
+          "numeric_results": {
+            "水平摇头": "76%",
+            "垂直摇头": "72%"
+          }
+        },
+        {
+          "name": "姿势稳定性测试",
+          "timepoint_label": "康复后",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "静态稳定性正常；动态平面闭眼时无跌倒。前庭脊髓反射功能恢复。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为头部外伤后混合性前庭病变，包括右后半规管BPPV和右侧外周前庭病变（50%减弱），伴有前庭眼反射和前庭脊髓反射缺陷。听力测试显示双侧对称性轻度至中重度感音神经性听力损失。经成功复位治疗BPPV后，进行前庭康复训练并验配助听器，患者表现出前庭病变的功能代偿和耳鸣感知的显著减轻。",
+  "counseling_points": [
+    "BPPV复发：耳石再次移位的几率为5-30%。如果旋转感复发，请立即联系我们。",
+    "前庭康复训练预期：康复训练开始时可能会让您感觉更头晕。这是正常的，是大脑重新校准所必需的。",
+    "耳鸣管理：助听器通过丰富声音环境来帮助您，使耳鸣不那么明显。避免完全安静的环境。",
+    "安全：在家使用夜灯并清除绊倒危险物，因为您在黑暗中的平衡很大程度上依赖内耳。"
+  ],
+  "notes_for_actor": [
+    "在前庭康复训练初期表现出沮丧——训练会让您感到不适。",
+    "最初您非常依赖扶墙行走。",
+    "将耳鸣描述为持续的嗡嗡声，让您难以入睡。",
+    "当剧烈旋转（BPPV）停止时表现出如释重负，但对'朦胧'的头晕感到持续不满，直到前庭康复训练见效。"
+  ]
+}

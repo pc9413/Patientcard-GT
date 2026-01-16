@@ -1,0 +1,175 @@
+{
+  "case_id": "case49_青年极重度恐声症和听觉过敏",
+  "title": "青年患者的极重度恐声症和听觉过敏",
+  "demographics": {
+    "age_years": 18,
+    "sex": "男性",
+    "primary_language": "英语",
+    "country_region": null
+  },
+  "chief_complaint": "我对特定声音极度敏感，比如咀嚼、吃东西和刀叉刮擦的声音。这让我身体不适和愤怒，有时候我会通过伤害自己来应对。",
+  "problem_summary": {
+    "onset": "未报告具体发病年龄，但4岁时的听力学检查正常。",
+    "course": "目前状态极端/严重；当声音由家人发出时触发更严重。",
+    "laterality": "双侧",
+    "associated_symptoms": "对细菌的强迫性担忧、拒绝触碰双手、对秩序/排列极度讲究、自残行为（抓挠手/手腕）。",
+    "functional_impact": "对活动、思维和情感有严重负面影响；诉诸自伤；无法在不痛苦的情况下脱离触发情境。",
+    "goals_motivation": "患者否认知道伤口是如何造成的；家人对心理健康标签持抵触态度。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2016-09-22",
+      "setting": "大学言语听力诊所",
+      "history": {
+        "present_illness": "患者报告对特定声音（说话、咀嚼、吃东西、刀叉）极度敏感。反应包括身体不适和愤怒。患者用指甲抠挖手/手腕。",
+        "otologic_history": "4岁时听力学检查正常。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "对细菌和秩序有强迫行为。'沉浸于自己的复杂创作中'。能记住200种玩具车的'超能力'。家长抵触心理转诊。",
+        "prior_management": "未报告。",
+        "patient_goals": "评估声音敏感性。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "双耳听敏度正常。双耳纯音平均听阈为12 dB HL。测试频率范围250-20000 Hz。",
+          "numeric_results": {
+            "PTA_Right": "12 dB HL",
+            "PTA_Left": "12 dB HL",
+            "Frequency_Range": "250 - 20000 Hz"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "言语识别率优秀，与正常听敏度一致。",
+          "numeric_results": {
+            "SRT_Right": "10 dB HL",
+            "SRT_Left": "10 dB HL",
+            "WRS_Right": "96% @ 50 dB HL",
+            "WRS_Left": "100% @ 50 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "双耳中耳功能正常（A型）。",
+          "numeric_results": {
+            "Right_ECV": "2.0",
+            "Left_ECV": "1.8",
+            "Right_Peak_Pressure": "-20 daPa",
+            "Left_Peak_Pressure": "-25 daPa",
+            "Right_Static_Admittance": "1.4",
+            "Left_Static_Admittance": "1.0"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.1"
+          ],
+          "key_findings": "因患者极度声音过敏无法测试（CNT）。",
+          "numeric_results": null
+        },
+        {
+          "name": "响度不适阈（LDL）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表49.1"
+          ],
+          "key_findings": "响度耐受度降低。纯音LDL在60-80 dB HL之间，言语LDL为75 dB HL。",
+          "numeric_results": {
+            "Right_500Hz": "70 dB HL",
+            "Right_1000Hz": "70 dB HL",
+            "Right_2000Hz": "60 dB HL",
+            "Right_4000Hz": "65 dB HL",
+            "Right_Speech": "75 dB HL",
+            "Left_500Hz": "80 dB HL",
+            "Left_1000Hz": "75 dB HL",
+            "Left_2000Hz": "70 dB HL",
+            "Left_4000Hz": "65 dB HL",
+            "Left_Speech": "75 dB HL"
+          }
+        },
+        {
+          "name": "自评量表",
+          "timepoint_label": "基线",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图49.2",
+            "图49.3"
+          ],
+          "key_findings": "评分显示极重度恐声症，对生活质量影响严重。患者烦恼程度评分10/10。",
+          "numeric_results": {
+            "MAQ_Total_Score": "51（极重度范围）",
+            "A-MISO-S_Total_Score": "19（重度范围）",
+            "Subjective_Severity": "9/10",
+            "Subjective_Annoyance": "10/10",
+            "Subjective_QoL_Impact": "9-10/10"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双耳周围听敏度正常，中耳功能正常。然而，响度不适阈（LDL）显著降低（60-80 dB HL），符合听觉过敏特征。问卷结果（MAQ评分51分，A-MISO-S评分19分）证实存在极重度恐声症，对日常生活有严重负面影响。",
+  "counseling_points": [
+    "您的听力测试显示您的耳朵生理上是健康的，听力很好。",
+    "您感受到的痛苦是真实的；我们称之为恐声症（对特定声音的反应）和听觉过敏（对音量的敏感）。",
+    "我们可以使用声音治疗（耳级设备）来帮助'缓冲'触发声音，使它们不那么尖锐和令人烦恼。",
+    "重要的是您要能控制声音治疗，并用它来逐渐建立耐受度。",
+    "鉴于痛苦程度较高，强烈建议与心理健康专业人员合作，制定管理情绪反应的策略。"
+  ],
+  "notes_for_actor": [
+    "扮演一名18岁青年，明显焦虑或紧张，尤其是当有背景噪声时。",
+    "您非常讲究，可能因为担心细菌而拒绝握手。",
+    "如果被问到手/手腕上的抓痕，否认知道是怎么造成的或回避问题。",
+    "表现出对陪同您的家长的依赖。",
+    "您很聪明（能记住关于玩具的复杂细节）但社交上很谨慎。"
+  ]
+}

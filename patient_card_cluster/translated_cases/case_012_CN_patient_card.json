@@ -1,0 +1,176 @@
+{
+  "case_id": "elements_case_02",
+  "title": "单侧突发性听力损失伴眩晕",
+  "demographics": {
+    "age_years": 39,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我感觉右耳完全听不见了。开始是耳闷和轰鸣声，接着是严重的头晕和呕吐。",
+  "problem_summary": {
+    "onset": "评估前数月突然发病。",
+    "course": "从耳闷和轻度电话困难开始，发展为嗡嗡/轰鸣声耳鸣，然后是剧烈眩晕和呕吐。眩晕已消退，但听力损失持续。",
+    "laterality": "右耳",
+    "associated_symptoms": "耳闷感、嗡嗡/轰鸣声耳鸣、眩晕、呕吐。",
+    "functional_impact": "在群体环境中和他人在右侧轻声说话时有困难。",
+    "goals_motivation": "寻求听力损失的诊断和处理。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告数月前右耳突发听力损失伴眩晕。症状始于右耳闷和电话困难。第二天出现嗡嗡/轰鸣声耳鸣，随后是剧烈旋转性眩晕和呕吐。目前感觉右耳'听不见'，但旋转感已停止。",
+        "otologic_history": "此次发病前无听力或平衡问题。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "未报告。",
+        "prior_management": "未报告。",
+        "patient_goals": "诊断和处理。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "听力图（第2页）"
+          ],
+          "key_findings": "左耳阈值正常（0-10 dB HL）。右耳显示中度至重度感音神经性听力损失，平坦至缓降型。无明显气骨导差。",
+          "numeric_results": {
+            "RE_250Hz": "40 dB HL",
+            "RE_500Hz": "55 dB HL",
+            "RE_1000Hz": "60 dB HL",
+            "RE_2000Hz": "60 dB HL",
+            "RE_4000Hz": "65 dB HL",
+            "RE_8000Hz": "70 dB HL",
+            "LE_Thresholds": "所有频率0-10 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "左耳言语识别率优秀。右耳言语识别率极差（34%），明显差于纯音听力损失程度所预期。",
+          "numeric_results": {
+            "RE_SRT": "70 dB HL",
+            "LE_SRT": "5 dB HL",
+            "RE_SRS": "34%",
+            "LE_SRS": "100%"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "鼓室图（第2页）",
+            "听力学数据表"
+          ],
+          "key_findings": "双耳正常A型鼓室图。",
+          "numeric_results": {
+            "RE_Static_Compliance": "0.9 cc",
+            "LE_Static_Compliance": "0.65 cc"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "双耳声反射存在。右耳声反射尽管有听力损失仍在正常听力级水平引出，表明感觉级低（重振现象）。",
+          "numeric_results": {
+            "RE_Ipsilateral": "100 dB HL",
+            "RE_Contralateral": "100 dB HL",
+            "LE_Ipsilateral": "90 dB HL",
+            "LE_Contralateral": "90 dB HL"
+          }
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "左耳正常。右耳各波延迟但波间潜伏期正常；V波潜伏期-强度函数陡峭（提示耳蜗重振）。",
+          "numeric_results": null
+        },
+        {
+          "name": "TEOAE",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "右耳缺失，左耳存在。",
+          "numeric_results": {
+            "RE_TEOAE": "缺失",
+            "LE_TEOAE": "存在"
+          }
+        },
+        {
+          "name": "音衰试验",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "观察到轻微衰减，不提示蜗后病变。",
+          "numeric_results": {
+            "RE_Decay": "60秒内15 dB",
+            "LE_Decay": "60秒内5 dB"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为右耳中度至重度感音神经性听力损失，左耳听力正常。右耳言语识别率不成比例地差（34%）。特殊检查（ABR、声反射）显示重振现象，符合耳蜗病变而非蜗后病变。发作性眩晕、轰鸣声耳鸣和耳闷感的临床表现结合听力学特征，强烈提示单侧梅尼埃病。",
+  "counseling_points": [
+    "解释检查结果显示右耳存在感音神经性听力损失，病变可能位于内耳（耳蜗）。",
+    "讨论轰鸣声、耳闷感和头晕的病史如何与测试结果相符（梅尼埃病特征）。",
+    "建议转诊至耳科医生进行医学处理，并可能进行眼震电图（ENG）评估平衡系统。",
+    "建议监测听力是否有波动或进展的重要性。"
+  ],
+  "notes_for_actor": [
+    "扮演一名对突发听力损失和严重眩晕经历感到焦虑的患者。",
+    "强调在噪声中或他人在右侧说话时的听力困难。",
+    "您目前不头晕，但对那次旋转发作记忆犹新。"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "case_id": "Case28_HIV/AIDS获得性听神经病",
+  "title": "HIV/AIDS获得性听神经病",
+  "demographics": {
+    "age_years": 49,
+    "sex": "男性",
+    "primary_language": "英语",
+    "country_region": null
+  },
+  "chief_complaint": "腰椎穿刺后我的右耳突然失聪。我从小左耳就聋了，所以这次新的听力损失让我完全听不到了。",
+  "problem_summary": {
+    "onset": "右耳突发与腰椎穿刺相关；左耳长期（童年）听力损失。",
+    "course": "患者报告住院期间病情恶化；行为反应不稳定。",
+    "laterality": "双侧（左耳长期，右耳急性）。",
+    "associated_symptoms": "言语理解困难；无耳鸣、耳闷或眩晕报告。",
+    "functional_impact": "明显交流困难；患者正在申请残疾补助。",
+    "goals_motivation": "评估听力状态，可能的残疾申请。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2012-04-15",
+      "setting": "住院听力学服务",
+      "history": {
+        "present_illness": "患者因HIV相关并发症和隐球菌脑膜炎入院。报告腰椎穿刺后右耳突发听力损失。目前正在接受静脉药物治疗，包括两性霉素B（因听力主诉已停用）。",
+        "otologic_history": "左耳自童年起为极重度听力损失。无中耳炎或其他耳科疾病史。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "HIV/AIDS、丙型肝炎、乙型肝炎、恶性高血压、隐球菌脑膜炎、肺炎、败血症。有药物使用史（阿片类、可卡因）。",
+        "prior_management": "因潜在耳毒性已停用两性霉素B。",
+        "patient_goals": "确定听力状态。"
+      },
+      "tests": [
+        {
+          "name": "耳镜检查",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "外耳道解剖正常；鼓膜清晰可见且正常。",
+          "numeric_results": {}
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "初次尝试",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.1"
+          ],
+          "key_findings": "左耳：设备极限无反应。右耳：重度至极重度阈值；反应不一致。患者似乎无法识别词语。",
+          "numeric_results": {
+            "右耳SAT": "90 dB HL",
+            "右耳骨导": "65-70 dB HL振动触觉",
+            "左耳气骨导": "无反应",
+            "言语识别率": "0% / 无法识别词语"
+          }
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "重新指导后",
+          "ear": "右耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.2"
+          ],
+          "key_findings": "重新指导后反应明显改善但仍不一致/不可靠。纯音阈值与言语察觉之间存在差异。",
+          "numeric_results": {
+            "右耳SAT": "25 dB HL",
+            "右耳骨导SAT": "30 dB HL",
+            "右耳气导阈值": "约50 dB HL（近似/不可靠）",
+            "右耳1kHz骨导阈值": "35 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.1",
+            "图28.2"
+          ],
+          "key_findings": "双侧中耳功能正常。",
+          "numeric_results": {
+            "类型": "A型（双侧）",
+            "静态声导纳": "正常",
+            "中耳压力": "正常",
+            "外耳道容积": "正常"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.1",
+            "图28.2"
+          ],
+          "key_findings": "双侧同侧和对侧反射均缺失。尽管阈值改善，右耳反射缺失提示器质性病变（蜗后）而非单纯夸大。",
+          "numeric_results": {
+            "声反射": "所有频率均缺失"
+          }
+        },
+        {
+          "name": "畸变产物耳声发射（DPOAE）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.3"
+          ],
+          "key_findings": "左耳：缺失（符合极重度听力损失）。右耳：全频段发射幅度良好，符合外毛细胞功能正常。",
+          "numeric_results": {
+            "右耳发射": "存在/良好",
+            "左耳发射": "缺失"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2012-04-17",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "为解决行为阈值、言语得分和OAE之间的差异进行电生理检测随访。",
+        "otologic_history": "同前。",
+        "noise_exposure_history": "同前。",
+        "medical_psych_history": "同前。",
+        "prior_management": "同前。",
+        "patient_goals": "明确诊断。"
+      },
+      "tests": [
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图28.4"
+          ],
+          "key_findings": "左耳：短声无反应。右耳：无同步神经反应（I-V波缺失）。耳蜗微音电位（CM）存在且随极性反转，证实外毛细胞功能但缺乏神经同步。",
+          "numeric_results": {
+            "刺激": "95 dB nHL短声",
+            "右耳结果": "耳蜗微音电位存在；神经波缺失"
+          }
+        },
+        {
+          "name": "听觉稳态反应（ASSR）",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳所有测试频率在设备极限均无反应。",
+          "numeric_results": {}
+        },
+        {
+          "name": "长潜伏期反应（LLR）",
+          "timepoint_label": "随访",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "左耳：无反应。右耳：可观察到反应，表明尽管ABR缺失，声音仍可到达皮层。",
+          "numeric_results": {
+            "右耳500Hz阈值": "15 dB",
+            "右耳2000Hz阈值": "20 dB"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为左耳长期极重度感音神经性听力损失。右耳结果符合获得性听神经病谱系障碍（ANSD）。这由以下证据支持：存在良好的DPOAE和耳蜗微音电位（表明外毛细胞功能正常），但ABR缺失、声反射缺失且言语识别差。皮层反应（LLR）在轻度水平存在，提示尽管脑干水平存在不同步，声音仍可到达皮层。",
+  "counseling_points": [
+    "您的检测显示一种叫做听神经病的病症。这意味着内耳器官在工作，但到大脑的神经连接不能同步发放。",
+    "这解释了为什么您能听到一些声音（如测试中的哔声），但在清晰理解言语方面有明显困难。",
+    "这种情况可能与您近期经历的感染和治疗有关。",
+    "传统助听器可能帮助有限，因为放大声音并不总能使这种情况下的声音更清晰，但我们可以探索试戴或辅助听觉设备。"
+  ],
+  "notes_for_actor": [
+    "表现出不一致的行为：有时对轻声有反应，有时漏听大声。",
+    "当被要求复述词语时，即使声音很大也明显费力或说'听不懂'。",
+    "您神志清楚但身体虚弱（轮椅、输液管）。",
+    "您有申请残疾补助的动机，所以如果受到质疑可能会略显防御，但听力困难是真实的（神经性）。"
+  ]
+}

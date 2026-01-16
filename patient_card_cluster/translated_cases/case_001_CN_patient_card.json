@@ -1,0 +1,182 @@
+{
+  "case_id": "case25_单侧前庭神经鞘瘤",
+  "title": "警察患者的单侧前庭神经鞘瘤",
+  "demographics": {
+    "age_years": 34,
+    "sex": "男性",
+    "primary_language": "英语",
+    "country_region": "美国"
+  },
+  "chief_complaint": "大约3周前我的右耳突然听不见了，而且一直有持续的耳鸣。两天前开始出现头晕、平衡不稳，还发现右侧脸部无力。",
+  "problem_summary": {
+    "onset": "3周前突发听力下降及耳鸣；2天前出现眩晕和面肌无力。",
+    "course": "急性起病，近期新增前庭及面神经症状。",
+    "laterality": "右侧",
+    "associated_symptoms": "非搏动性耳鸣、间歇性眩晕、平衡障碍、右侧面肌无力。",
+    "functional_impact": "患者为警察，症状影响平衡功能及言语交流能力。",
+    "goals_motivation": "明确突发症状的病因，评估能否继续执勤。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2016-08-12",
+      "setting": "听力学与前庭功能门诊",
+      "history": {
+        "present_illness": "患者报告3周前突发右耳听力下降及耳鸣。2天前开始出现眩晕及面肌无力。",
+        "otologic_history": "3周前发病前无既往耳科病史。",
+        "noise_exposure_history": "警察职业（可能存在职业性噪声暴露，但病史中未详细说明）。",
+        "medical_psych_history": "20岁出头时曾患非霍奇金淋巴瘤（经化疗和放疗治愈）。",
+        "prior_management": "已于耳鼻喉科就诊；处方口服类固醇。转诊行全面听力学检查及VNG。",
+        "patient_goals": "明确症状病因。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图25.1"
+          ],
+          "key_findings": "右耳：正常斜降至6-8 kHz轻度感音神经性听力损失。左耳：正常斜降至6-8 kHz轻微感音神经性听力损失。在2、4、6 kHz处存在15-25 dB HL的双耳不对称（右耳较差）。",
+          "numeric_results": {
+            "RE_thresholds": "低频10-15 dB HL，斜降至8 kHz约35 dB HL",
+            "LE_thresholds": "低频5-10 dB HL，斜降至8 kHz约20 dB HL",
+            "Asymmetry": "在2k、4k、6k Hz处差异15-25 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图25.1"
+          ],
+          "key_findings": "双耳言语识别阈正常。右耳观察到显著的回跌现象。左耳言语识别率优秀。",
+          "numeric_results": {
+            "RE_SRT": "10 dB HL",
+            "LE_SRT": "5 dB HL",
+            "RE_WRS_PBmax": "68% @ 50 dB HL (40 dB SL)",
+            "RE_WRS_PBmin": "16% @ 75 dB HL",
+            "LE_WRS": "100% @ 45 dB HL",
+            "Rollover_Index": "0.76（右耳）"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图25.1"
+          ],
+          "key_findings": "双耳中耳功能正常。",
+          "numeric_results": {
+            "Type": "A型（双耳）",
+            "RE_Pressure": "-6 daPa",
+            "LE_Pressure": "-4 daPa"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图25.1"
+          ],
+          "key_findings": "右耳同侧声反射缺失，左耳同侧声反射存在。因设备限制未进行对侧声反射测试。",
+          "numeric_results": {
+            "RE_Ipsi": "500、1k、2k、4k Hz均缺失",
+            "LE_Ipsi": "存在（95、95、90、90 dB HL）"
+          }
+        },
+        {
+          "name": "耳声发射（DPOAE）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "1600-7100 Hz引出强健；双耳8000 Hz缺失。结果与纯音听阈一致。",
+          "numeric_results": null
+        },
+        {
+          "name": "Gans感觉组织化能力测试（SOP）",
+          "timepoint_label": "基线",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图25.2"
+          ],
+          "key_findings": "呈现前庭型异常模式。患者在条件4和条件6时跌倒。福田踏步测试向右偏转。",
+          "numeric_results": {
+            "Condition_4_Tandem_Eyes_Closed": "跌倒",
+            "Condition_6_Foam_Eyes_Closed": "跌倒"
+          }
+        },
+        {
+          "name": "视频眼震电图（VNG）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图25.3",
+            "图25.4",
+            "图25.5",
+            "图25.6",
+            "图25.7",
+            "图25.8"
+          ],
+          "key_findings": "显著的右侧单侧半规管功能减弱。高频甩头后出现左向眼震。眼动、凝视及Dix-Hallpike试验正常。",
+          "numeric_results": {
+            "Right_Caloric_Weakness": "83%",
+            "Directional_Preponderance": "46% 左向",
+            "Spontaneous_Nystagmus": "无",
+            "Headshake_Nystagmus": "左向"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "评估结果显示右耳存在轻度高频感音神经性听力损失，与左耳相比呈显著不对称。右耳言语测试显示"回跌"现象，即随着声音强度增加，言语清晰度反而显著下降（从68%降至16%）。前庭功能测试显示右侧平衡系统严重减弱（83%）及姿势不稳。结合右耳声反射缺失，这些发现强烈提示蜗后病变（听神经/前庭神经问题）而非耳蜗病变。",
+  "counseling_points": [
+    "您的听力测试证实右耳存在听力下降，但更重要的是，我们发现在该耳中提高音量反而会使您更难理解言语。",
+    "平衡测试显示您的右侧内耳平衡系统比左侧弱83%，这解释了您的头晕和不稳感。",
+    "这些发现——特定类型的听力困难和平衡功能减弱——提示问题位于连接耳朵与大脑的神经上。",
+    "鉴于这些结果以及您的面肌无力，您必须立即返回耳鼻喉科复诊。医生已安排MRI检查以观察神经情况，这是必要的下一步。"
+  ],
+  "notes_for_actor": [
+    "扮演一名34岁的警察，担心自己能否继续外勤工作。",
+    "表现出右侧面肌无力（尽量减少右侧嘴角/前额的活动）。",
+    "您正在经历平衡障碍；移动时应表现出轻微不稳或小心谨慎。",
+    "您有右耳非搏动性耳鸣（持续性嗡嗡声）。"
+  ]
+}

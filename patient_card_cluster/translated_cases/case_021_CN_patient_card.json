@@ -1,0 +1,176 @@
+{
+  "case_id": "Case15_搏动性耳鸣",
+  "title": "病例15：助听器使用中的搏动性耳鸣",
+  "demographics": {
+    "age_years": 81,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我在左耳能听到自己的心跳声，但只有戴这副新助听器的时候才有。我戴老的助听器从来没有这个问题。",
+  "problem_summary": {
+    "onset": "2019年6月，验配新的定制耳内式助听器后立即出现。",
+    "course": "持续稳定，仅在左耳设备插入时出现脉动感。标准编程调整无效。",
+    "laterality": "左耳",
+    "associated_symptoms": "心跳感（搏动性耳鸣）。",
+    "functional_impact": "患者感到恼怒和沮丧；认为是设备的问题。",
+    "goals_motivation": "希望停止脉动感，以便像以前一样使用助听器。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2019-05-01",
+      "setting": "耳鼻喉科/听力学门诊",
+      "history": {
+        "present_illness": "患者前来常规检查。目前的耳内式设备（1995年验配，同品牌）故障。",
+        "otologic_history": "1995年以来成功使用耳内式助听器。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "近期心脏问题；已放置支架。2019年12月后放置起搏器。",
+        "prior_management": "有经验的助听器使用者。",
+        "patient_goals": "订购新的耳内式助听器。"
+      },
+      "tests": [
+        {
+          "name": "耳镜检查",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳外耳道通畅。",
+          "numeric_results": {}
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳A型鼓室图。",
+          "numeric_results": {}
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "对称性中度至极重度感音神经性听力损失。2013年以来稳定。",
+          "numeric_results": {}
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "SRT与PTA一致。言语识别率差至一般。",
+          "numeric_results": {
+            "SRT_Right": "65 dB HL",
+            "SRT_Left": "65 dB HL",
+            "WRS_Right": "48% @ 95 dB HL",
+            "WRS_Left": "64% @ 95 dB HL"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": "2019-06-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "新耳内式助听器初次验配。患者立即抱怨左耳听到心跳声。",
+        "otologic_history": "患者坚持使用以前的设备从未有过这种情况。",
+        "medical_psych_history": "患者最初拒绝转诊耳鼻喉科/心脏科，认为是助听器的问题。",
+        "prior_management": "尝试精细调整（降低低频增益、整体增益、最大输出）但未成功。",
+        "patient_goals": "消除脉动声。"
+      },
+      "tests": []
+    },
+    {
+      "visit_id": "V3",
+      "date": "2019-11-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "尽管重做外壳（开口取模、加大通气孔），搏动性耳鸣仍持续存在，随访。",
+        "prior_management": "厂家代表在场。在设备和耳廓三角窝之间塞一个棉球后心跳声停止。",
+        "patient_goals": "修改设备以复制棉球提供的压力。"
+      },
+      "tests": [
+        {
+          "name": "其他",
+          "timepoint_label": "问题排查",
+          "ear": "左耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "在三角窝附近对设备施加物理压力可消除搏动性耳鸣。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V4",
+      "date": "2020-09-01",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "问题持续。之前的耳轮加厚失败。心脏科评估阴性。2-4kHz增益降低失败。",
+        "medical_psych_history": "进行了CT血管造影和颞骨CT。",
+        "prior_management": "尝试声音治疗但失败（无法获得最小掩蔽级）。",
+        "patient_goals": "解决问题。"
+      },
+      "tests": [
+        {
+          "name": "影像学（CT扫描）",
+          "timepoint_label": "诊断",
+          "ear": "左耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "分隔咽鼓管和颈内动脉的颞骨部分裂开。",
+          "numeric_results": {}
+        },
+        {
+          "name": "其他",
+          "timepoint_label": "干预",
+          "ear": "左耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "厂家听力师将耳内式设备末端削尖（Redwing改型）以减少与外耳道壁的接触同时保持固位。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为对称性中度至极重度感音神经性听力损失，言语识别能力差至一般。主要的听力学挑战是左侧搏动性耳鸣，由定制耳内式助听器的物理贴合度机械性触发，特别是在颞骨裂开存在的情况下与外耳道壁的接触有关。",
+  "counseling_points": [
+    "您听到的脉动声是您自己的心跳声，由于助听器在外耳道中的特定位置方式而变得可听见。",
+    "影像学显示您的耳部结构和主要血管（颈内动脉）之间的骨骼变薄。这就是为什么助听器的物理接触会传递声音的原因。",
+    "我们已修改助听器尖端的形状以减少与敏感区域的接触，这应该能阻止脉动声的传递。",
+    "由于您的心脏科医生已经排除问题，这种感觉虽然令人讨厌但是良性的。"
+  ],
+  "notes_for_actor": [
+    "扮演一名81岁男性，有助听器使用经验且非常固执。",
+    "最初对医学转诊持抵触态度。反复坚持：'是助听器的问题！我老的助听器从来没有这样！'",
+    "您对新技术比1995年的设备更差感到沮丧。",
+    "只有当设备经物理改型不接触外耳道壁时（或塞棉球时）才报告缓解。"
+  ]
+}

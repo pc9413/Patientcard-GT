@@ -1,0 +1,170 @@
+{
+  "case_id": "elements_case_07",
+  "title": "51岁男性噪声下言语理解困难",
+  "demographics": {
+    "age_years": 51,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我在理解言语方面有模糊的困难，尤其是在嘈杂或其他不利的听音环境中。",
+  "problem_summary": {
+    "onset": "未说明",
+    "course": "未说明",
+    "laterality": "双侧（由总体困难推断）",
+    "associated_symptoms": "无（无平衡问题、耳鸣或耳病）。",
+    "functional_impact": "噪声中言语理解困难；高度集中注意力时理解改善。",
+    "goals_motivation": "在既往医学检查未给出解释后寻求困难的原因。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告言语理解有模糊困难，尤其在噪声中。他感觉高度集中注意力时理解改善。此前看过一位医生但未得到解释。",
+        "otologic_history": "无耳病或颅骨外伤史。",
+        "noise_exposure_history": "无噪声暴露史。",
+        "medical_psych_history": "无平衡困难报告。",
+        "prior_management": "既往医学检查无定论。",
+        "patient_goals": "诊断和解释症状。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "听力图"
+          ],
+          "key_findings": "双耳听敏度正常。所有频率（250-8000 Hz）阈值稳定在0-10 dB HL之间。",
+          "numeric_results": {
+            "Right_Ear_Thresholds": "250-8000 Hz为0-10 dB HL",
+            "Left_Ear_Thresholds": "250-8000 Hz为0-10 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "言语识别阈（SRT）与纯音平均听阈一致。双耳言语识别率（SRS）优秀。",
+          "numeric_results": {
+            "Right_SRT": "0 dB HL",
+            "Right_SRS": "98%",
+            "Left_SRT": "5 dB HL",
+            "Left_SRS": "100%"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "同侧声反射在正常水平存在。双耳对侧声反射明显缺失。",
+          "numeric_results": {
+            "Right_Ipsilateral": "85 dB HL",
+            "Right_Contralateral": "缺失",
+            "Left_Ipsilateral": "90 dB HL",
+            "Left_Contralateral": "缺失"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "听力学数据表",
+            "鼓室图"
+          ],
+          "key_findings": "正常A型鼓室图，静态声导纳正常。",
+          "numeric_results": {
+            "Right_Static_Compliance": "0.72 cc",
+            "Left_Static_Compliance": "0.80 cc"
+          }
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "所有波正常；波间潜伏期正常；潜伏期-强度函数正常。",
+          "numeric_results": null
+        },
+        {
+          "name": "TEOAE",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "双耳瞬态诱发耳声发射存在。",
+          "numeric_results": {
+            "Result": "存在"
+          }
+        },
+        {
+          "name": "音衰试验",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "听力学数据表"
+          ],
+          "key_findings": "4000 Hz未观察到明显音衰。",
+          "numeric_results": {
+            "Right_Decay": "60秒内0 dB",
+            "Left_Decay": "60秒内5 dB"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双耳听敏度正常，安静环境言语识别率优秀，鼓室导抗正常，ABR正常，OAE存在。然而，有一个特殊发现：尽管同侧声反射正常，但双侧对侧声反射缺失。这种模式结合噪声中的困难，提示可能存在中枢听觉处理障碍或影响交叉通路的蜗后病变。",
+  "counseling_points": [
+    "您的标准听力测试结果优秀，显示您能听到很轻的声音，在安静环境中言语理解清晰。",
+    "然而，我们在声反射测试（对大声音的肌肉反应）中发现了特定异常。当声音和测量在同一侧时反射正常，但当从一耳交叉到另一耳时反射缺失。",
+    "这一发现结合您在噪声中的困难，提示问题可能位于脑干内连接双耳的通路，而非耳朵本身。",
+    "我们建议进行进一步的中枢听觉处理障碍专项测试，以更好地了解您的大脑如何处理复杂声音环境。",
+    "同时建议转诊神经内科，以排除任何影响这些听觉通路的医学问题。"
+  ],
+  "notes_for_actor": [
+    "您感到沮丧，因为以前的医生说您没问题，但您在嘈杂的地方确实有困难。",
+    "强调如果非常集中注意力您可以理解得更好，但很疲劳。",
+    "您没有传统意义上'音量'方面的'听力损失'；声音够响，只是在人群中不清晰。"
+  ]
+}

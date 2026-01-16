@@ -1,0 +1,128 @@
+{
+  "case_id": "case_5_18",
+  "title": "囊性纤维化伴耳毒性药物使用史",
+  "demographics": {
+    "age_years": 39,
+    "sex": "男性",
+    "primary_language": "英语",
+    "country_region": null
+  },
+  "chief_complaint": "我在交流方面没有大问题，但我的左耳听力一直不好，从我记事起就是这样。",
+  "problem_summary": {
+    "onset": "儿童期/长期存在",
+    "course": "稳定（患者对左耳正常听力没有记忆）",
+    "laterality": "左耳",
+    "associated_symptoms": "无（否认耳鸣或眩晕）",
+    "functional_impact": "未报告",
+    "goals_motivation": "移植术后和耳毒性药物暴露后状态监测。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2015-03-25",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告左耳长期听力不佳，对该侧正常听力没有记忆。无明显交流困难报告。",
+        "otologic_history": "无家族性听力损失、耳病或噪声暴露史。否认耳鸣或眩晕。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "5岁时诊断囊性纤维化。肺移植（1998年）和肾移植（2005年）。室上性心动过速史（药物治疗中）。",
+        "prior_management": "间歇性静脉注射妥布霉素和雾化庆大霉素约10年。",
+        "patient_goals": "评估和监测。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.18"
+          ],
+          "key_findings": "右耳听敏度正常（0-10 dB HL）。左耳低频轻度至中度感音神经性听力损失，2000 Hz及以上恢复正常。",
+          "numeric_results": {
+            "RE_AC_Thresholds": "250-8000 Hz为0-10 dB HL",
+            "LE_AC_Thresholds": "250Hz: 35, 500Hz: 40, 1000Hz: 35, 2000Hz: 15, 4000Hz: 10, 8000Hz: 10 dB HL",
+            "LE_BC_Thresholds": "与气导一致（感音神经性）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.18"
+          ],
+          "key_findings": "SRT与纯音结果一致。右耳言语识别率优秀，左耳良好。",
+          "numeric_results": {
+            "RE_SRT": "3 dB",
+            "RE_WRS": "92%（@ 55 dB HL）",
+            "LE_SRT": "37 dB",
+            "LE_WRS": "88%（@ 65 dB HL）"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.18"
+          ],
+          "key_findings": "双耳正常鼓室图（A型）。",
+          "numeric_results": {
+            "RE_Vol": "1.40 mL",
+            "RE_Static_Admittance": "0.60 mmho",
+            "RE_Peak_Pressure": "10 daPa",
+            "LE_Vol": "1.30 mL",
+            "LE_Static_Admittance": "0.60 mmho",
+            "LE_Peak_Pressure": "20 daPa"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.18"
+          ],
+          "key_findings": "同侧和对侧刺激时声反射阈值正常。衰减试验阴性。",
+          "numeric_results": {
+            "Reflex_Thresholds": "500-4000 Hz存在，85-100 dB HL之间",
+            "Decay": "500和1000 Hz阴性"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者右耳听敏度正常，左耳低频轻度至中度感音神经性听力损失，高频恢复正常。双耳言语识别率优秀，左耳因低频损失略有下降。双耳中耳功能正常。这种不对称似乎是长期存在的，与通常双侧影响高频的耳毒性药物史无关。",
+  "counseling_points": [
+    "您的听力测试证实右耳正常，左耳存在您所报告的低频听力损失。",
+    "因为您有一只正常耳朵，交流情况良好，但在噪声环境中保护听力非常重要。",
+    "鉴于您的药物使用史和左耳听力损失，我们建议每年进行听力检查以监测任何变化。",
+    "如果您将来注意到交流困难增加，我们可以讨论辅助听觉设备或助听放大。"
+  ],
+  "notes_for_actor": [
+    "您是一名39岁男性，有复杂的病史（囊性纤维化、两次移植）。",
+    "您对听力不焦虑；左耳问题对您来说是旧闻（'从我记事起'）。",
+    "您不觉得有交流问题。",
+    "您配合，是按医生建议来进行监测的。"
+  ]
+}

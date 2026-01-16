@@ -1,0 +1,139 @@
+{
+  "case_id": "case_12_7",
+  "title": "病例研究7：Lenny Labyrinth",
+  "demographics": {
+    "age_years": 45,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我在理解言语方面有困难，尤其是用左耳打电话时。那只耳朵还有高频耳鸣，而且自从摔倒后一直感觉不稳。",
+  "problem_summary": {
+    "onset": "摔倒后言语理解和平衡急性改变；耳鸣为既往存在。",
+    "course": "事故后稳定。",
+    "laterality": "左耳",
+    "associated_symptoms": "电话中言语理解困难、高频耳鸣、轻度不稳。",
+    "functional_impact": "电话交流困难。",
+    "goals_motivation": "希望了解头部外伤后症状的原因。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者从脚手架上摔落，头部左侧着地。此后报告言语理解困难（尤其是左耳打电话时）和轻度不稳。不确定摔倒的原因。",
+        "otologic_history": "事故前左耳已有高频耳鸣。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "近期头部外伤史（从脚手架摔落）。",
+        "prior_management": "未报告。",
+        "patient_goals": "评估听力和平衡症状。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "纯音听力图",
+            "PTA/SRT表"
+          ],
+          "key_findings": "右耳听敏度正常（0-5 dB HL）。左耳250-2000 Hz正常，4000-8000 Hz斜降至轻度感音神经性听力损失（40-45 dB HL）。",
+          "numeric_results": {
+            "PTA_Right": "7 dB HL",
+            "PTA_Left": "10 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "表"
+          ],
+          "key_findings": "SRT与PTA一致。右耳言语识别率优秀。左耳显示显著回跌现象（随强度增加识别率下降），提示蜗后病变。",
+          "numeric_results": {
+            "SRT_Right": "5 dB HL",
+            "SRT_Left": "10 dB HL",
+            "WRS_Right_65dB": "100%",
+            "WRS_Right_85dB": "88%",
+            "WRS_Left_65dB": "100%",
+            "WRS_Left_85dB": "60%",
+            "回跌指数_右": "0.12",
+            "回跌指数_左": "0.40"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "鼓室图表"
+          ],
+          "key_findings": "双耳鼓室图正常，A型。",
+          "numeric_results": {
+            "Vea_Right": "1.2",
+            "Vea_Left": "1.1",
+            "TPP_Right": "0",
+            "TPP_Left": "0"
+          }
+        },
+        {
+          "name": "耳声发射（DPOAE）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "DP-gram"
+          ],
+          "key_findings": "双耳1-8 kHz DPOAE存在且强健，表明尽管有主观主诉和左耳高频轻度听阈位移，外毛细胞功能完好。",
+          "numeric_results": null
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "ABR波形"
+          ],
+          "key_findings": "在80 dB nHL获得波形。右耳波形形态清晰，可辨认I、III、V波。尽管左耳听敏度相对保留，其波形与右耳相比形态差/异常。",
+          "numeric_results": null
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者双耳听敏度基本正常，仅左耳高频轻度下降。然而，左侧存在明显的蜗后（神经性）功能障碍征象，包括显著的言语识别率回跌（指数0.40）和尽管耳蜗功能完好（OAE正常）ABR波形仍异常。这种模式结合头部外伤史和不稳感，需要立即进行医学检查。",
+  "counseling_points": [
+    "您的听力测试显示听力'音量'基本正常，这解释了为什么您能听到声音但言语清晰度有困难。",
+    "我们发现您内耳的健康状况（看起来良好）与神经处理言语的方式之间存在不匹配，特别是在左耳。",
+    "具体来说，提高言语音量反而使您在左耳更难理解，这是听神经通路问题的征兆。",
+    "鉴于您近期的摔倒和这些测试结果，您必须去看耳鼻喉科或神经内科进行进一步评估，可能包括影像学检查（MRI）。"
+  ],
+  "notes_for_actor": [
+    "扮演一名困惑的患者，因为能'听到'声音（如耳鸣）但在电话中无法清楚'理解'言语。",
+    "强调时间线：耳鸣在摔倒前就有，但言语清晰度问题和头晕是摔倒后开始的。",
+    "您对不稳感和摔倒原因有些焦虑。"
+  ]
+}

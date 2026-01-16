@@ -1,0 +1,178 @@
+{
+  "case_id": "Case05_耳硬化症伴耳鸣",
+  "title": "病例05：耳硬化症伴耳鸣",
+  "demographics": {
+    "age_years": 81,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": "美国"
+  },
+  "chief_complaint": "两年来我的耳朵一直有令人困扰的耳鸣，主要在右侧。我对大声音也有困难，在背景噪声中听力也不好。",
+  "problem_summary": {
+    "onset": "2年前。",
+    "course": "持续性；一年前镫骨切除术后继续存在。",
+    "laterality": "双侧听力损失；耳鸣右耳更明显。",
+    "associated_symptoms": "声音敏感（听觉过敏），背景噪声中听力困难。",
+    "functional_impact": "中度耳鸣障碍（THI 56）；难以忽略耳鸣回归活动/睡眠。",
+    "goals_motivation": "在之前的助听器无效后寻求耳鸣缓解。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊（耳鸣专科）",
+      "history": {
+        "present_illness": "患者报告2年来反复出现困扰性耳鸣。此前从经销商处购买RIC设备（4,000美元），但6个月后耳鸣或听力均无改善。后经耳鼻喉科诊断为耳硬化症。",
+        "otologic_history": "诊断为耳硬化症。一年前右耳行镫骨切除术并植入假体。低频听力部分恢复但耳鸣持续。",
+        "noise_exposure_history": "否认明显噪声暴露史。",
+        "medical_psych_history": "高血压和甲状腺功能减退（药物控制中）。整体健康良好。",
+        "prior_management": "此前试用自有品牌RIC助听器（失败）。右耳镫骨切除术。",
+        "patient_goals": "耳鸣缓解和声音敏感管理。"
+      },
+      "tests": [
+        {
+          "name": "耳镜检查",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "左耳：外耳道通畅，鼓膜正常。右耳：鼓膜浑浊，符合手术史。",
+          "numeric_results": {}
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.1"
+          ],
+          "key_findings": "左耳：2000 Hz以内听力正常，3000 Hz及以上斜降至轻度至中度感音神经性听力损失。右耳：不对称性轻度至重度混合性听力损失（可见低频气骨导差）。",
+          "numeric_results": {
+            "Left_2000Hz": "正常范围内",
+            "Right_Low_Freq_Gap": "存在（气导阈值约30-50 dB HL）"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.1"
+          ],
+          "key_findings": "SRT与PTA一致。双耳在40 dB感觉级测试时言语识别率优秀。",
+          "numeric_results": {
+            "WRS_Right": "100% @ 40 dB SL",
+            "WRS_Left": "100% @ 40 dB SL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.2"
+          ],
+          "key_findings": "左耳活动度正常。右耳声导纳降低，符合镫骨切除术病史。",
+          "numeric_results": {
+            "Left_Type": "Jerger A型",
+            "Right_Type": "Jerger As型"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "因响度不适未评估纯音声反射阈。宽频噪声声反射左耳探头存在，右耳探头缺失。",
+          "numeric_results": {}
+        },
+        {
+          "name": "响度轮廓测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳纯音耐受度降低。",
+          "numeric_results": {
+            "LDLs": "80-90 dB HL"
+          }
+        },
+        {
+          "name": "耳鸣评估",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.3"
+          ],
+          "key_findings": "耳鸣匹配为高频纯音。残余抑制阳性（32秒）。",
+          "numeric_results": {
+            "Pitch_Match": "4000 Hz（左耳参考）",
+            "Loudness_Match": "13 dB SL",
+            "MML_White_Noise": "26 dB SL（44 dB HL）",
+            "Residual_Inhibition": "32秒"
+          }
+        },
+        {
+          "name": "自评量表",
+          "timepoint_label": "基线",
+          "ear": null,
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "THI显示中度障碍。TFI显示适合Levo系统。COAT显示对听力损失本身关注较少。",
+          "numeric_results": {
+            "THI_Score": "56",
+            "TFI_Score": "51",
+            "Subjective_Hearing": "7/10"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为不对称性听力损失：左耳轻度至中度高频感音神经性听力损失，右耳轻度至重度混合性听力损失（符合镫骨切除术后表现）。双耳言语识别率优秀。关键发现包括响度耐受度降低（LDL 80-90 dB HL）和困扰性耳鸣匹配至4000 Hz。耳鸣评估显示残余抑制阳性，最小掩蔽级为26 dB SL。",
+  "counseling_points": [
+    "解释虽然手术改善了低频听力，但残余听力损失和耳鸣是相关联的。",
+    "'响度轮廓'结果验证了您对大声音的敏感性（听觉过敏）。",
+    "建议重新试用结合声音治疗的助听放大，专门设计用于耳鸣管理（与之前的设备不同）。",
+    "介绍生物反馈练习（渐进性肌肉放松）以帮助管理对耳鸣的反应。",
+    "讨论根据TFI评分51分使用Levo系统进行夜间声音治疗的选择。"
+  ],
+  "notes_for_actor": [
+    "您81岁但身体健康。",
+    "您对助听器持怀疑态度，因为之前花了4,000美元但对耳鸣没有帮助。",
+    "您对大声音敏感；测试时如果声音太大会皱眉或表示不适。",
+    "您主要在右耳听到耳鸣。"
+  ]
+}

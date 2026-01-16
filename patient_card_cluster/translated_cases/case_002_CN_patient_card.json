@@ -1,0 +1,139 @@
+{
+  "case_id": "case41_轻度听力损失患者助听器验配",
+  "title": "轻度听力损失患者的助听器验配",
+  "demographics": {
+    "age_years": 67,
+    "sex": "女性",
+    "primary_language": "英语",
+    "country_region": null
+  },
+  "chief_complaint": "我最近注意到听力困难加重了，尤其是在有背景噪声的环境中。我发现自己更常让别人重复说话，我想可能是时候考虑配助听器了。",
+  "problem_summary": {
+    "onset": "渐进性；患者在注意到变化后前来进行年度复查。",
+    "course": "进行性；与上次检查相比，右耳4000和6000 Hz处听阈轻度下降（15 dB）。",
+    "laterality": "双侧",
+    "associated_symptoms": "双耳耳鸣（右耳更明显）；偶发头晕/眩晕（考虑与药物相关）。",
+    "functional_impact": "噪声环境下言语理解困难明显；经常需要让他人重复。",
+    "goals_motivation": "患者有兴趣了解助听器如何帮助她；有意愿考虑助听器放大。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2016-10-13",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者前来进行年度复查。此前已注意到噪声中听力困难，但尚未准备好接受干预。现报告困难加重，愿意考虑治疗方案。",
+        "otologic_history": "否认耳痛或耳闷感。偶发头晕/眩晕可能与药物相关。",
+        "noise_exposure_history": "否认噪声暴露史。",
+        "medical_psych_history": "已与全科医生讨论头晕问题。",
+        "prior_management": "年度监测；此前已讨论过助听器事宜。",
+        "patient_goals": "改善听力，尤其是噪声环境下的听力。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图41.1"
+          ],
+          "key_findings": "右耳：250-3000 Hz轻微感音神经性听力损失，4000 Hz轻度下降，6000 Hz轻微，8000 Hz轻度。左耳：250-2000 Hz正常至轻微感音神经性听力损失，3000-4000 Hz轻度，6000 Hz中度，8000 Hz轻度。",
+          "numeric_results": {
+            "RE_PTA": "25 dB HL",
+            "LE_PTA": "25 dB HL",
+            "RE_Thresholds": "低/中频20-25 dB，4k Hz处下降至35 dB，8k Hz 35 dB",
+            "LE_Thresholds": "低频15-20 dB，4k Hz处下降至35 dB，6k Hz 50 dB"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图41.1"
+          ],
+          "key_findings": "言语识别阈（SRT）显示与纯音一致的轻度损失。双耳言语识别率（WRS）优秀。",
+          "numeric_results": {
+            "RE_SRT": "25 dB HL",
+            "LE_SRT": "25 dB HL",
+            "RE_WRS": "96% @ 65 dB HL",
+            "LE_WRS": "100% @ 65 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图41.1"
+          ],
+          "key_findings": "双耳外耳道容积、静态声导纳及中耳压力均正常（A型）。",
+          "numeric_results": {
+            "RE_Volume": "1.2 mL",
+            "LE_Volume": "1.3 mL",
+            "RE_Compliance": "0.5 mL",
+            "LE_Compliance": "0.6 mL"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "500-4000 Hz同侧及对侧声反射均存在且正常。衰减试验阴性。",
+          "numeric_results": null
+        },
+        {
+          "name": "噪声下言语测试",
+          "timepoint_label": "基线",
+          "ear": "声场",
+          "condition": "裸耳",
+          "sources": [
+            "图像"
+          ],
+          "figure_refs": [
+            "图41.2"
+          ],
+          "key_findings": "QuickSIN测试显示裸耳状态下信噪比损失严重。",
+          "numeric_results": {
+            "Unaided_SNR_Loss_Avg": "18.17 dB",
+            "List_1_Score": "17.5 dB信噪比损失",
+            "List_2_Score": "17.5 dB信噪比损失",
+            "List_6_Score": "19.5 dB信噪比损失"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双侧总体轻度斜降型感音神经性听力损失。虽然安静环境下言语识别率优秀（96-100%），但QuickSIN测试显示信噪比损失严重（约18 dB），与其在噪声环境中听力困难的主诉相符。中耳功能正常。",
+  "counseling_points": [
+    "您的听力测试显示双耳存在轻度永久性听力损失，与上次就诊相比有轻微变化。",
+    "虽然您在安静环境中言语理解很好，但测试证实您在分辨言语和背景噪声方面存在明显困难。",
+    "助听器可以提供帮助，但鉴于噪声环境下困难的严重程度，我们可能还需要讨论使用附加配件（如远程麦克风）以应对嘈杂环境。",
+    "耳鸣常与听力损失相关；助听放大通常有助于减轻耳鸣的感知。"
+  ],
+  "notes_for_actor": [
+    "与上次就诊不同，您现在有意愿尝试助听器。",
+    "您对背景噪声环境特别感到沮丧。",
+    "您有耳鸣（耳内响铃），右侧更明显。"
+  ]
+}

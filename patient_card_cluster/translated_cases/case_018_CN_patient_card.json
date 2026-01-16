@@ -1,0 +1,127 @@
+{
+  "case_id": "case_5_20",
+  "title": "外伤史伴进行性双侧感音神经性听力损失",
+  "demographics": {
+    "age_years": 61,
+    "sex": "男性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我的听力损失已经好几年了，似乎越来越差。我的助听器已经用了10多年了。在安静的地方一对一交谈我还可以，所以我尽量把商务会议安排在安静的地方。",
+  "problem_summary": {
+    "onset": "长期存在，数年。",
+    "course": "进行性。",
+    "laterality": "双侧，不对称（右耳比左耳差）。",
+    "associated_symptoms": "右耳外伤史（滑水摔倒）。",
+    "functional_impact": "安静环境一对一交谈尚可；为了代偿将商务活动限制在安静环境中。",
+    "goals_motivation": "寻求评估；目前佩戴BTE助听器已超过10年。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": "2014-07-25",
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告长期进行性双侧听力损失。",
+        "otologic_history": "归因于家族史和右耳外伤（滑水时摔倒）。无其他耳科症状报告。",
+        "noise_exposure_history": "除外伤事件外无显著记录。",
+        "medical_psych_history": "未说明。",
+        "prior_management": "佩戴双耳BTE助听器（已超过10年）。",
+        "patient_goals": "在安静环境进行商务活动；希望评估目前状态。"
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.20"
+          ],
+          "key_findings": "右耳显示重度斜降至极重度感音神经性听力损失（SNHL）。左耳显示中度斜降至重度（250-1500 Hz）然后极重度（2000-8000 Hz）SNHL。双耳6-8 kHz无可测反应。右耳250-1000 Hz骨导阈值为振动触觉。",
+          "numeric_results": {
+            "Right_PTA": "105 dB HL",
+            "Left_PTA": "82 dB HL",
+            "Right_Configuration": "重度斜降至极重度",
+            "Left_Configuration": "中度斜降至极重度"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.20"
+          ],
+          "key_findings": "右耳因严重程度无法测试言语分辨率（CNT）；仅获得言语察觉阈（SAT）。左耳言语识别能力很差。",
+          "numeric_results": {
+            "Right_SAT": "95 dB HL",
+            "Right_WRS": "无法测试",
+            "Left_SRT": "70 dB HL",
+            "Left_WRS": "16% @ 105 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.20"
+          ],
+          "key_findings": "双耳正常A型鼓室图。",
+          "numeric_results": {
+            "Right_Vol": "2.0 mL",
+            "Right_Peak_Pressure": "5 daPa",
+            "Left_Vol": "1.1 mL",
+            "Left_Peak_Pressure": "10 daPa"
+          }
+        },
+        {
+          "name": "声反射测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5.20"
+          ],
+          "key_findings": "右耳同侧和对侧声反射缺失/伪迹。左耳同侧仅500 Hz存在；1000-4000 Hz缺失。左耳对侧缺失。",
+          "numeric_results": {
+            "Left_Ipsi_500Hz": "100 dB HL（存在）",
+            "Others": "缺失或伪迹"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为进行性双侧不对称感音神经性听力损失，右耳（重度至极重度）明显比左耳（中度至极重度）更差。言语理解能力严重受损；右耳无可测言语识别率（仅察觉），左耳识别率很低（16%）。中耳功能正常，但听力损失的严重程度排除了大多数声反射反应。",
+  "counseling_points": [
+    "您的听力损失是重度至极重度，特别是右耳的言语清晰度极度受限。",
+    "因为您好耳的言语识别率很低（16%），传统助听器可能提供音量但可能无法提供足够的言语理解清晰度。",
+    "鉴于听力损失的严重程度和言语评分差，我们应该讨论人工耳蜗评估作为潜在选择。",
+    "如果继续使用助听器，字幕电话和利用视觉线索等辅助设备对交流至关重要。",
+    "由于您经营企业，继续在安静环境中开会，因为背景噪声会使交流几乎不可能。"
+  ],
+  "notes_for_actor": [
+    "您是一位习惯掌控局面的企业主。您通过严格控制环境（只在安静的地方开会）来适应听力损失。",
+    "您可能对10年的助听器不管用感到沮丧，但最初可能对手术（人工耳蜗）有犹豫。",
+    "您严重依赖'好耳'（左耳），但现在连那只耳朵也在明显挣扎。"
+  ]
+}

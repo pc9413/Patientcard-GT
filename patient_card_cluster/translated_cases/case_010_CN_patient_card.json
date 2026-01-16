@@ -1,0 +1,162 @@
+{
+  "case_id": "case_5_10",
+  "title": "脑干病变：神经节胶质瘤",
+  "demographics": {
+    "age_years": 18,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": null
+  },
+  "chief_complaint": "我多年来一直头痛，但最近开始出现头晕发作、恶心和吞咽困难。我的右耳感觉闷，声音也变小了。",
+  "problem_summary": {
+    "onset": "头痛始于6年前；眩晕始于5个月前；听力改变和协调问题始于2-3个月前。",
+    "course": "进行性。头痛长期存在；眩晕最近频率增加。协调功能在最近几个月内迅速恶化。",
+    "laterality": "右侧头痛；右耳主观听力改变；右向眼震。",
+    "associated_symptoms": "发作性恶心、吞咽困难（固体食物）、协调差（有跌倒风险）、声音变小、眼震。",
+    "functional_impact": "无法在不冒跌倒风险的情况下下楼梯；吞咽固体食物困难。",
+    "goals_motivation": "诊断和处理恶化的神经和前庭症状。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "医学/神经内科门诊",
+      "history": {
+        "present_illness": "18岁女性，有6年头痛史（最初诊断为偏头痛），现有发作性恶心、眩晕和共济失调。阅读时偶尔诱发眩晕。声音变小。",
+        "otologic_history": "过去2个月右耳主观'闷'感。",
+        "noise_exposure_history": "未报告。",
+        "medical_psych_history": "头痛使用Cafergot和Advil治疗。无视觉主诉。",
+        "prior_management": "最初诊断为偏头痛。",
+        "patient_goals": "确定眩晕和协调丧失的原因。"
+      },
+      "tests": [
+        {
+          "name": "体格/神经系统检查",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "正视和右视时出现右向水平和旋转性眼震。右侧指鼻试验轻度辨距不良。其他无特殊。",
+          "numeric_results": {}
+        },
+        {
+          "name": "MRI",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [
+            "图5-35"
+          ],
+          "key_findings": "脑干内异常肿块，主要累及延髓右侧，伴第四脑室左下部变形。肿块呈囊性。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "前庭和听觉评估随访。",
+        "otologic_history": "重要家族史：父亲早年死于'脑干肿瘤'并有肺部肿瘤。",
+        "noise_exposure_history": null,
+        "medical_psych_history": null,
+        "prior_management": null,
+        "patient_goals": null
+      },
+      "tests": [
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-33"
+          ],
+          "key_findings": "双耳听敏度在正常范围内。尽管主观有右耳'闷'感，但阈值无明显不对称。",
+          "numeric_results": {
+            "RE_Thresholds": "250-8000 Hz为10-15 dB HL",
+            "LE_Thresholds": "250-8000 Hz为10-15 dB HL"
+          }
+        },
+        {
+          "name": "言语测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-33"
+          ],
+          "key_findings": "双耳言语识别率优秀。",
+          "numeric_results": {
+            "WRS_RE": "92%",
+            "WRS_LE": "92%"
+          }
+        },
+        {
+          "name": "眼震电图（ENG）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "所有体位均存在显著的自发性右向眼震。视觉固视可抑制但不能消除眼震。存在下跳性眼震。平滑追踪异常，叠加右向眼震。因眩晕患者拒绝冷热试验/位置试验。",
+          "numeric_results": {}
+        },
+        {
+          "name": "听性脑干反应（ABR）",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图5-34"
+          ],
+          "key_findings": "波形形态良好。85 dB nHL时双耳绝对潜伏期正常。波间期临界正常。考虑到病变大小，结果被认为'轻度敏感'或'临界'。",
+          "numeric_results": {
+            "Stimulus_Rate": "15.7次点击/秒",
+            "I-III_Interval": "2.36 ms（右耳？），2.32 ms（左耳？）- 文中称双侧临界正常",
+            "I-V_Interval_RE": "4.32 ms",
+            "ILD_V": "0.32 ms",
+            "RE_Wave_V_Latency": "6.9 ms（图5-34）",
+            "LE_Wave_V_Latency": "6.58 ms（图5-34）"
+          }
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "尽管主观有右耳闷感，患者双耳周围听敏度和言语识别率均正常。ENG测试显示明显的中枢前庭征象，包括自发性右向和下跳性眼震以及平滑追踪异常。ABR结果临界正常，绝对潜伏期保留，仅波间期临界，这在MRI确诊的大型脑干肿块情况下有些出乎意料。病变位于延髓上部，这可能解释了主要听觉结构保留和ABR发现轻微的原因。",
+  "counseling_points": [
+    "解释'闷'的听觉感受可能是由于神经系统受累而非耳朵本身的损伤，因为听力测试是正常的。",
+    "讨论眩晕/平衡问题与ENG发现（眼震）之间的关联。",
+    "回顾MRI发现（神经节胶质瘤）以及神经科指导下立即进行医学处理（活检/放疗）的必要性。",
+    "注意家族史（父亲的脑干肿瘤）对诊断的意义。"
+  ],
+  "notes_for_actor": [
+    "您是一名18岁女性。",
+    "您走路不稳，害怕跌倒，尤其是在楼梯上。",
+    "您经常感到头晕，阅读有时会诱发。",
+    "您担心自己的声音变小和吞咽困难。",
+    "提及您的父亲年轻时死于脑肿瘤。",
+    "您感觉右耳闷，尽管医生说听力测试正常。"
+  ]
+}

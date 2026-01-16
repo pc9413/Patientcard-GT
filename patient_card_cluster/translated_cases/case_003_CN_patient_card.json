@@ -1,0 +1,149 @@
+{
+  "case_id": "case47_青年恐声症患者",
+  "title": "青年恐声症患者",
+  "demographics": {
+    "age_years": 19,
+    "sex": "女性",
+    "primary_language": null,
+    "country_region": "英国"
+  },
+  "chief_complaint": "我对特定声音有强烈的厌恶和愤怒反应，尤其是咀嚼和啜饮等'湿润或拍打声'。这让我想要尖叫或伤害自己。",
+  "problem_summary": {
+    "onset": "14岁时注意到声音敏感，但可能更早就已存在。",
+    "course": "5年来逐渐恶化；恶化与首次重度抑郁双相发作同期出现。",
+    "laterality": "双侧（症状与中枢加工/反应相关）。",
+    "associated_symptoms": "愤怒、厌恶、焦虑、尖叫、自伤、攻击行为。",
+    "functional_impact": "患者基本与世隔绝；友谊破裂；社会隔离；为减少噪声在家中关闭电器和设备。",
+    "goals_motivation": "此前使用耳塞无效；寻求缓解声音不耐受的方法。"
+  },
+  "encounters": [
+    {
+      "visit_id": "V1",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "患者报告有超过100种问题声音。反应与刺激不成比例，包括愤怒和自伤行为。暴露于触发声音时感到被困/失控。",
+        "otologic_history": "无显著噪声暴露、耳部手术或外伤史。",
+        "medical_psych_history": "诊断有双相情感障碍、社交焦虑、惊恐障碍、广场恐惧症、强迫症和注意力缺陷多动障碍。正在接受自闭症评估。",
+        "prior_management": "曾使用耳塞（无效），用刺耳音乐掩盖声音。精神科治疗未涉及声音厌恶问题。",
+        "patient_goals": "控制声音不耐受。"
+      },
+      "tests": [
+        {
+          "name": "耳镜检查",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "未发现异常。",
+          "numeric_results": {}
+        },
+        {
+          "name": "纯音测听",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": "裸耳",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图47.1"
+          ],
+          "key_findings": "双耳听力在正常范围内。气导听阈正常，故未测骨导。",
+          "numeric_results": {
+            "Right_Ear_Thresholds": "250-8000 Hz为0-10 dB HL",
+            "Left_Ear_Thresholds": "250-8000 Hz为0-15 dB HL"
+          }
+        },
+        {
+          "name": "鼓室导抗测试",
+          "timepoint_label": "基线",
+          "ear": "双耳",
+          "condition": null,
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "双耳正常。",
+          "numeric_results": {}
+        }
+      ]
+    },
+    {
+      "visit_id": "V2",
+      "date": null,
+      "setting": "听力学门诊（提前预约）",
+      "history": {
+        "present_illness": "验配后2周随访。为避免候诊室焦虑/恐慌而提前预约。",
+        "prior_management": "V1时验配了GN ReSound I-Fit 71 TS（声音发生器）和Sound Oasis床头发声器。",
+        "patient_goals": "评估设备使用情况。"
+      },
+      "tests": [
+        {
+          "name": "设备随访",
+          "timepoint_label": "2周随访",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本",
+            "图像"
+          ],
+          "figure_refs": [
+            "图47.2"
+          ],
+          "key_findings": "患者尚未使用床头发声器。多次佩戴耳级声音发生器，主要在独处时使用。发现其有助于掩盖触发声音。多年来首次能够与宠物待在一起。情绪改善。",
+          "numeric_results": {
+            "Device_Output": "40 dB SPL",
+            "Volume_Range": "+6/-12 dB",
+            "Program_1": "低频截止最小 / 高频截止2000 Hz",
+            "Program_2": "低频截止最小 / 高频截止6000 Hz",
+            "Program_3": "低频截止2000 Hz / 高频截止6000 Hz",
+            "Program_4": "低频截止1000 Hz / 高频截止2000 Hz"
+          }
+        }
+      ]
+    },
+    {
+      "visit_id": "V3",
+      "date": null,
+      "setting": "听力学门诊",
+      "history": {
+        "present_illness": "6周后第二次随访。",
+        "medical_psych_history": "近期处方情绪稳定药物。",
+        "prior_management": "继续使用声音发生器。"
+      },
+      "tests": [
+        {
+          "name": "主观报告",
+          "timepoint_label": "6周随访",
+          "ear": "双耳",
+          "condition": "助听",
+          "sources": [
+            "文本"
+          ],
+          "figure_refs": [],
+          "key_findings": "情绪稳定剂联合声音治疗效果良好。能够让自己暴露于之前无法忍受的声音中（如与朋友一起吃饭）。行为改善，自伤和攻击行为减少。",
+          "numeric_results": {}
+        }
+      ]
+    }
+  ],
+  "overall_audiologic_summary": "患者表现为双耳纯音听敏度正常，中耳功能正常。主要诊断为恐声症，其特征为对特定触发声音产生严重的情绪和行为反应。治疗方案包括使用耳级声音发生器（无放大功能）提供掩盖作用和控制感，同时配合环境声音丰富化。",
+  "counseling_points": [
+    "恐声症涉及听觉系统与大脑情绪中枢之间的连接；您的反应是真实的，不是想象出来的。",
+    "使用声音发生器可以帮助'掩盖'或柔化触发声音，让您对环境有更多的控制感。",
+    "您可以根据当前的心情调节音量并选择最舒适的声音程序。",
+    "目标不是阻隔所有声音，而是引入中性声音以减少触发声音的突出性。",
+    "循序渐进的适应是关键；在您准备好时尝试在不同环境中使用这些设备。"
+  ],
+  "notes_for_actor": [
+    "表现出对声音的高度焦虑和警觉。",
+    "您在医疗场所有恐慌发作和自伤的历史；可能表现得紧张或焦虑。",
+    "当获得一个能给您控制感的工具（声音发生器）而非无效的耳塞时，表现出释然。",
+    "您对触发声音的反应不仅仅是烦恼；而是发自内心的愤怒和厌恶。"
+  ]
+}
